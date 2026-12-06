@@ -5,3 +5,18 @@ dist
 
 # Ignore the output video from Git but not videos you import into src/.
 out
+whisperx-env/
+rendus/
+
+# Clone temporaire et fichiers de travail
+hdanshistoire/
+*.log
+.claude/settings.local.json
+
+# Anciennes versions de la voix (la voix finale est voix-v5.wav)
+public/bir-hakeim/voix.wav
+public/bir-hakeim/voix-v2.wav
+public/bir-hakeim/voix-v3.wav
+public/bir-hakeim/voix-v4.wav
+bir-hakeim/voix-v3/N*.wav
+bir-hakeim/voix-v3/voix-v4-sauvegarde.*
