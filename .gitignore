@@ -20,3 +20,7 @@ public/bir-hakeim/voix-v3.wav
 public/bir-hakeim/voix-v4.wav
 bir-hakeim/voix-v3/N*.wav
 bir-hakeim/voix-v3/voix-v4-sauvegarde.*
+
+# Cocherel : copie de la voix déjà présente dans public/cocherel/voix/
+cocherel/voix/voix-cocherel.wav
+__pycache__/
