@@ -1,0 +1,444 @@
+{
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 2.82,
+   "text": "Deux ans plus tard, Davout devient duc d'Auerstadt."
+  },
+  {
+   "start": 3.12,
+   "end": 6.86,
+   "text": "Il deviendra le maréchal de fer, celui qu'on envoie quand tout va mal."
+  },
+  {
+   "start": 7.12,
+   "end": 10.78,
+   "text": "Et il restera le seul maréchal de Napoléon à n'avoir jamais perdu une bataille."
+  },
+  {
+   "start": 11.24,
+   "end": 15.76,
+   "text": "À Waterloo, Napoléon préférera s'entourer des maréchaux nés et grouchis"
+  },
+  {
+   "start": 15.76,
+   "end": 18.18,
+   "text": "et laissera Davout à Paris comme ministre de la guerre."
+  },
+  {
+   "start": 18.48,
+   "end": 20.74,
+   "text": "Un choix qui décidera du destin de l'Europe."
+  }
+ ],
+ "word_segments": [
+  {
+   "word": "Deux",
+   "start": 0.0,
+   "end": 0.8,
+   "score": 0.995
+  },
+  {
+   "word": "ans",
+   "start": 0.8,
+   "end": 0.88,
+   "score": 0.999
+  },
+  {
+   "word": "plus",
+   "start": 0.88,
+   "end": 1.06,
+   "score": 1.0
+  },
+  {
+   "word": "tard,",
+   "start": 1.06,
+   "end": 1.28,
+   "score": 1.0
+  },
+  {
+   "word": "Davout",
+   "start": 1.5,
+   "end": 1.7,
+   "score": 0.906
+  },
+  {
+   "word": "devient",
+   "start": 1.7,
+   "end": 1.98,
+   "score": 1.0
+  },
+  {
+   "word": "duc",
+   "start": 1.98,
+   "end": 2.26,
+   "score": 0.939
+  },
+  {
+   "word": "d",
+   "start": 2.26,
+   "end": 2.44,
+   "score": 0.993
+  },
+  {
+   "word": "'Auerstadt.",
+   "start": 2.44,
+   "end": 2.82,
+   "score": 0.973
+  },
+  {
+   "word": "Il",
+   "start": 3.12,
+   "end": 3.46,
+   "score": 1.0
+  },
+  {
+   "word": "deviendra",
+   "start": 3.46,
+   "end": 3.84,
+   "score": 1.0
+  },
+  {
+   "word": "le",
+   "start": 3.84,
+   "end": 3.96,
+   "score": 1.0
+  },
+  {
+   "word": "maréchal",
+   "start": 3.96,
+   "end": 4.34,
+   "score": 0.999
+  },
+  {
+   "word": "de",
+   "start": 4.34,
+   "end": 4.44,
+   "score": 1.0
+  },
+  {
+   "word": "fer,",
+   "start": 4.44,
+   "end": 4.7,
+   "score": 0.972
+  },
+  {
+   "word": "celui",
+   "start": 5.08,
+   "end": 5.48,
+   "score": 1.0
+  },
+  {
+   "word": "qu",
+   "start": 5.48,
+   "end": 5.62,
+   "score": 1.0
+  },
+  {
+   "word": "'on",
+   "start": 5.62,
+   "end": 5.7,
+   "score": 1.0
+  },
+  {
+   "word": "envoie",
+   "start": 5.7,
+   "end": 6.04,
+   "score": 0.992
+  },
+  {
+   "word": "quand",
+   "start": 6.04,
+   "end": 6.28,
+   "score": 1.0
+  },
+  {
+   "word": "tout",
+   "start": 6.28,
+   "end": 6.46,
+   "score": 1.0
+  },
+  {
+   "word": "va",
+   "start": 6.46,
+   "end": 6.6,
+   "score": 1.0
+  },
+  {
+   "word": "mal.",
+   "start": 6.6,
+   "end": 6.86,
+   "score": 1.0
+  },
+  {
+   "word": "Et",
+   "start": 7.12,
+   "end": 7.56,
+   "score": 0.997
+  },
+  {
+   "word": "il",
+   "start": 7.56,
+   "end": 7.66,
+   "score": 1.0
+  },
+  {
+   "word": "restera",
+   "start": 7.66,
+   "end": 8.0,
+   "score": 1.0
+  },
+  {
+   "word": "le",
+   "start": 8.0,
+   "end": 8.12,
+   "score": 1.0
+  },
+  {
+   "word": "seul",
+   "start": 8.12,
+   "end": 8.3,
+   "score": 1.0
+  },
+  {
+   "word": "maréchal",
+   "start": 8.3,
+   "end": 8.7,
+   "score": 1.0
+  },
+  {
+   "word": "de",
+   "start": 8.7,
+   "end": 8.8,
+   "score": 1.0
+  },
+  {
+   "word": "Napoléon",
+   "start": 8.8,
+   "end": 9.24,
+   "score": 0.999
+  },
+  {
+   "word": "à",
+   "start": 9.24,
+   "end": 9.6,
+   "score": 1.0
+  },
+  {
+   "word": "n",
+   "start": 9.6,
+   "end": 9.66,
+   "score": 1.0
+  },
+  {
+   "word": "'avoir",
+   "start": 9.66,
+   "end": 9.82,
+   "score": 1.0
+  },
+  {
+   "word": "jamais",
+   "start": 9.82,
+   "end": 10.06,
+   "score": 1.0
+  },
+  {
+   "word": "perdu",
+   "start": 10.06,
+   "end": 10.3,
+   "score": 1.0
+  },
+  {
+   "word": "une",
+   "start": 10.3,
+   "end": 10.42,
+   "score": 1.0
+  },
+  {
+   "word": "bataille.",
+   "start": 10.42,
+   "end": 10.78,
+   "score": 1.0
+  },
+  {
+   "word": "À",
+   "start": 11.24,
+   "end": 11.5,
+   "score": 0.855
+  },
+  {
+   "word": "Waterloo,",
+   "start": 11.5,
+   "end": 11.92,
+   "score": 0.997
+  },
+  {
+   "word": "Napoléon",
+   "start": 12.44,
+   "end": 12.9,
+   "score": 1.0
+  },
+  {
+   "word": "préférera",
+   "start": 12.9,
+   "end": 13.42,
+   "score": 0.995
+  },
+  {
+   "word": "s",
+   "start": 13.42,
+   "end": 13.56,
+   "score": 1.0
+  },
+  {
+   "word": "'entourer",
+   "start": 13.56,
+   "end": 13.9,
+   "score": 1.0
+  },
+  {
+   "word": "des",
+   "start": 13.9,
+   "end": 14.32,
+   "score": 1.0
+  },
+  {
+   "word": "maréchaux",
+   "start": 14.32,
+   "end": 14.78,
+   "score": 0.999
+  },
+  {
+   "word": "nés",
+   "start": 14.78,
+   "end": 15.06,
+   "score": 0.549
+  },
+  {
+   "word": "et",
+   "start": 15.06,
+   "end": 15.26,
+   "score": 1.0
+  },
+  {
+   "word": "grouchis",
+   "start": 15.26,
+   "end": 15.76,
+   "score": 0.988
+  },
+  {
+   "word": "et",
+   "start": 15.76,
+   "end": 16.22,
+   "score": 0.729
+  },
+  {
+   "word": "laissera",
+   "start": 16.22,
+   "end": 16.48,
+   "score": 0.999
+  },
+  {
+   "word": "Davout",
+   "start": 16.48,
+   "end": 16.82,
+   "score": 0.999
+  },
+  {
+   "word": "à",
+   "start": 16.82,
+   "end": 16.94,
+   "score": 1.0
+  },
+  {
+   "word": "Paris",
+   "start": 16.94,
+   "end": 17.16,
+   "score": 1.0
+  },
+  {
+   "word": "comme",
+   "start": 17.16,
+   "end": 17.36,
+   "score": 1.0
+  },
+  {
+   "word": "ministre",
+   "start": 17.36,
+   "end": 17.66,
+   "score": 0.998
+  },
+  {
+   "word": "de",
+   "start": 17.66,
+   "end": 17.8,
+   "score": 1.0
+  },
+  {
+   "word": "la",
+   "start": 17.8,
+   "end": 17.92,
+   "score": 1.0
+  },
+  {
+   "word": "guerre.",
+   "start": 17.92,
+   "end": 18.18,
+   "score": 0.987
+  },
+  {
+   "word": "Un",
+   "start": 18.48,
+   "end": 18.94,
+   "score": 1.0
+  },
+  {
+   "word": "choix",
+   "start": 18.94,
+   "end": 19.18,
+   "score": 1.0
+  },
+  {
+   "word": "qui",
+   "start": 19.18,
+   "end": 19.38,
+   "score": 1.0
+  },
+  {
+   "word": "décidera",
+   "start": 19.38,
+   "end": 19.86,
+   "score": 1.0
+  },
+  {
+   "word": "du",
+   "start": 19.86,
+   "end": 20.02,
+   "score": 0.999
+  },
+  {
+   "word": "destin",
+   "start": 20.02,
+   "end": 20.3,
+   "score": 1.0
+  },
+  {
+   "word": "de",
+   "start": 20.3,
+   "end": 20.42,
+   "score": 1.0
+  },
+  {
+   "word": "l",
+   "start": 20.42,
+   "end": 20.52,
+   "score": 1.0
+  },
+  {
+   "word": "'Europe.",
+   "start": 20.52,
+   "end": 20.74,
+   "score": 1.0
+  }
+ ]
+}

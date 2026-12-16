@@ -1,0 +1,386 @@
+{
+ "segments": [
+  {
+   "start": 0.5600000000000014,
+   "end": 3.7,
+   "text": "Alors, la prochaine fois qu'on vous dira que la victoire revient toujours au plus grand nombre,"
+  },
+  {
+   "start": 4.320000000000001,
+   "end": 7.8,
+   "text": "pensez à Auerstadt, à 26 000 hommes perdus dans le brouillard,"
+  },
+  {
+   "start": 8.08,
+   "end": 11.0,
+   "text": "à un maréchal myope qui leur a dit qu'ils étaient de ceux qui ne cèdent pas."
+  },
+  {
+   "start": 11.600000000000001,
+   "end": 15.98,
+   "text": "Et si vous voulez découvrir d'autres héros oubliés et des batailles renversantes, abonnez-vous."
+  }
+ ],
+ "word_segments": [
+  {
+   "word": "Alors,",
+   "start": 0.56,
+   "end": 0.96,
+   "score": 0.963
+  },
+  {
+   "word": "la",
+   "start": 1.12,
+   "end": 1.2,
+   "score": 0.993
+  },
+  {
+   "word": "prochaine",
+   "start": 1.2,
+   "end": 1.48,
+   "score": 1.0
+  },
+  {
+   "word": "fois",
+   "start": 1.48,
+   "end": 1.68,
+   "score": 1.0
+  },
+  {
+   "word": "qu",
+   "start": 1.68,
+   "end": 1.82,
+   "score": 0.998
+  },
+  {
+   "word": "'on",
+   "start": 1.82,
+   "end": 1.88,
+   "score": 1.0
+  },
+  {
+   "word": "vous",
+   "start": 1.88,
+   "end": 1.98,
+   "score": 1.0
+  },
+  {
+   "word": "dira",
+   "start": 1.98,
+   "end": 2.18,
+   "score": 1.0
+  },
+  {
+   "word": "que",
+   "start": 2.18,
+   "end": 2.32,
+   "score": 0.999
+  },
+  {
+   "word": "la",
+   "start": 2.32,
+   "end": 2.4,
+   "score": 1.0
+  },
+  {
+   "word": "victoire",
+   "start": 2.4,
+   "end": 2.68,
+   "score": 1.0
+  },
+  {
+   "word": "revient",
+   "start": 2.68,
+   "end": 2.9,
+   "score": 1.0
+  },
+  {
+   "word": "toujours",
+   "start": 2.9,
+   "end": 3.12,
+   "score": 0.999
+  },
+  {
+   "word": "au",
+   "start": 3.12,
+   "end": 3.24,
+   "score": 0.997
+  },
+  {
+   "word": "plus",
+   "start": 3.24,
+   "end": 3.32,
+   "score": 1.0
+  },
+  {
+   "word": "grand",
+   "start": 3.32,
+   "end": 3.46,
+   "score": 0.999
+  },
+  {
+   "word": "nombre,",
+   "start": 3.46,
+   "end": 3.7,
+   "score": 0.999
+  },
+  {
+   "word": "pensez",
+   "start": 4.32,
+   "end": 4.72,
+   "score": 0.999
+  },
+  {
+   "word": "à",
+   "start": 4.72,
+   "end": 4.9,
+   "score": 1.0
+  },
+  {
+   "word": "Auerstadt,",
+   "start": 4.9,
+   "end": 5.42,
+   "score": 0.792
+  },
+  {
+   "word": "à",
+   "start": 6.02,
+   "end": 6.28,
+   "score": 0.999
+  },
+  {
+   "word": "26",
+   "start": 6.28,
+   "end": 6.48,
+   "score": 0.999
+  },
+  {
+   "word": "000",
+   "start": 6.48,
+   "end": 6.64,
+   "score": 0.976
+  },
+  {
+   "word": "hommes",
+   "start": 6.64,
+   "end": 6.86,
+   "score": 1.0
+  },
+  {
+   "word": "perdus",
+   "start": 6.86,
+   "end": 7.16,
+   "score": 0.995
+  },
+  {
+   "word": "dans",
+   "start": 7.16,
+   "end": 7.24,
+   "score": 1.0
+  },
+  {
+   "word": "le",
+   "start": 7.24,
+   "end": 7.34,
+   "score": 1.0
+  },
+  {
+   "word": "brouillard,",
+   "start": 7.34,
+   "end": 7.8,
+   "score": 0.992
+  },
+  {
+   "word": "à",
+   "start": 8.08,
+   "end": 8.38,
+   "score": 0.994
+  },
+  {
+   "word": "un",
+   "start": 8.38,
+   "end": 8.5,
+   "score": 1.0
+  },
+  {
+   "word": "maréchal",
+   "start": 8.5,
+   "end": 8.86,
+   "score": 0.995
+  },
+  {
+   "word": "myope",
+   "start": 8.86,
+   "end": 9.2,
+   "score": 0.627
+  },
+  {
+   "word": "qui",
+   "start": 9.2,
+   "end": 9.38,
+   "score": 0.999
+  },
+  {
+   "word": "leur",
+   "start": 9.38,
+   "end": 9.52,
+   "score": 1.0
+  },
+  {
+   "word": "a",
+   "start": 9.52,
+   "end": 9.64,
+   "score": 1.0
+  },
+  {
+   "word": "dit",
+   "start": 9.64,
+   "end": 9.7,
+   "score": 1.0
+  },
+  {
+   "word": "qu",
+   "start": 9.7,
+   "end": 9.8,
+   "score": 1.0
+  },
+  {
+   "word": "'ils",
+   "start": 9.8,
+   "end": 9.9,
+   "score": 1.0
+  },
+  {
+   "word": "étaient",
+   "start": 9.9,
+   "end": 10.08,
+   "score": 0.999
+  },
+  {
+   "word": "de",
+   "start": 10.08,
+   "end": 10.24,
+   "score": 0.997
+  },
+  {
+   "word": "ceux",
+   "start": 10.24,
+   "end": 10.42,
+   "score": 0.995
+  },
+  {
+   "word": "qui",
+   "start": 10.42,
+   "end": 10.52,
+   "score": 1.0
+  },
+  {
+   "word": "ne",
+   "start": 10.52,
+   "end": 10.64,
+   "score": 1.0
+  },
+  {
+   "word": "cèdent",
+   "start": 10.64,
+   "end": 10.88,
+   "score": 0.988
+  },
+  {
+   "word": "pas.",
+   "start": 10.88,
+   "end": 11.0,
+   "score": 1.0
+  },
+  {
+   "word": "Et",
+   "start": 11.6,
+   "end": 12.0,
+   "score": 0.997
+  },
+  {
+   "word": "si",
+   "start": 12.0,
+   "end": 12.1,
+   "score": 1.0
+  },
+  {
+   "word": "vous",
+   "start": 12.1,
+   "end": 12.24,
+   "score": 1.0
+  },
+  {
+   "word": "voulez",
+   "start": 12.24,
+   "end": 12.44,
+   "score": 1.0
+  },
+  {
+   "word": "découvrir",
+   "start": 12.44,
+   "end": 12.78,
+   "score": 1.0
+  },
+  {
+   "word": "d",
+   "start": 12.78,
+   "end": 12.96,
+   "score": 1.0
+  },
+  {
+   "word": "'autres",
+   "start": 12.96,
+   "end": 13.1,
+   "score": 1.0
+  },
+  {
+   "word": "héros",
+   "start": 13.1,
+   "end": 13.36,
+   "score": 0.998
+  },
+  {
+   "word": "oubliés",
+   "start": 13.36,
+   "end": 13.78,
+   "score": 1.0
+  },
+  {
+   "word": "et",
+   "start": 13.78,
+   "end": 14.16,
+   "score": 0.655
+  },
+  {
+   "word": "des",
+   "start": 14.16,
+   "end": 14.28,
+   "score": 0.95
+  },
+  {
+   "word": "batailles",
+   "start": 14.28,
+   "end": 14.54,
+   "score": 0.999
+  },
+  {
+   "word": "renversantes,",
+   "start": 14.54,
+   "end": 15.04,
+   "score": 0.998
+  },
+  {
+   "word": "abonnez",
+   "start": 15.34,
+   "end": 15.86,
+   "score": 1.0
+  },
+  {
+   "word": "-vous.",
+   "start": 15.86,
+   "end": 15.98,
+   "score": 0.999
+  }
+ ]
+}

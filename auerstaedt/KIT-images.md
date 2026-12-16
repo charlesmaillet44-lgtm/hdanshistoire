@@ -19,7 +19,7 @@
 | Compte | Contenu | Images |
 |---|---|---|
 | **Compte 1** | Personnages sur fond gris (à détourer) | P1 à P9 (9 images) |
-| **Compte 2** | Décors et scènes | D1 à D27 (27 images) |
+| **Compte 2** | Décors et scènes | D1 à D31 (31 images) |
 | **Flow (Veo)** | Clips animés à partir d'images du compte 2 | V1 à V6 (6 clips) |
 
 Ordre conseillé : P1, P3, P5 et P7 d'abord, car d'autres images en ont besoin comme pièce jointe : P1 pour P2, D2, D16 et D27 ; P3 pour P4, D1 et D6 ; P5 pour D14 ; P7 pour D20. Générez-les sur le compte 1, téléchargez-les, puis joignez-les sur le compte 2.
@@ -37,6 +37,7 @@ Ordre conseillé : P1, P3, P5 et P7 d'abord, car d'autres images en ont besoin c
 | Le retournement | carte, D18, P8 (Friant), D19, P7 + D20, P8 (Morand), D12, D21 + V5, P7 (le roi), D22 + V6, D23, D24, compteurs |
 | Ce que ça a changé | P3/P4, D25 + bulletin, D26, P5, P2, D27 |
 | Sortie | D13, D9, P2 |
+| Ajouts (v2) | D28 (les charges se succèdent), D29 (charge du prince Guillaume), D30 (soldats épuisés), D31 (Prussiens sans chefs) |
 
 
 ## Compte 1 — personnages
@@ -351,6 +352,38 @@ No text, no letters, no eagles anywhere, flags plain without any emblem, no wate
 ```
 
 
+### D28 — Les charges se succèdent, tout échoue → `D28-charges-successives.png`
+
+```
+Crée une image : Ground-level view on a foggy open plateau at dawn, 1806. On the right, one side of a French infantry square holds firm: three ranks of French line infantry of 1806: dark blue coatee with broad white lapels, red collar and cuffs, white breeches, tall black gaiters, large black bicorne hat worn sideways with a red-white-blue cockade, white crossbelts, big brown backpacks with a grey rolled greatcoat on top, the front rank kneeling, a solid hedge of bayonets, white musket smoke drifting along the line. On the left, wave after wave of Prussian cuirassiers: OFF-WHITE coats, shiny steel breastplates, large black bicornes, heavy horses. The first wave pulls up and swerves away in front of the bayonets, horses rearing and turning; a second wave is already coming behind it; a third wave appears as grey silhouettes deeper in the fog. A Prussian officer waves his sabre to rally his men. Feeling of repeated, useless effort against an unbreakable wall. No blood, no fallen men.
+STYLE: Franco-Belgian "ligne claire" comic illustration, clean uniform black ink outlines, flat colors, one single hard-edged cel-shadow tone per color, dawn fog scene: pale grey-green, off-white and muted blue palette, distant shapes fading into flat layers of mist, serious and dignified mood, semi-realistic proportions, no gradients, no texture noise.
+No text, no letters, no eagles anywhere, flags plain without any emblem, no watermark. 16:9, wide cinematic framing.
+```
+
+### D29 — La charge du prince Guillaume se brise sur les carrés → `D29-charge-prince-guillaume.png`
+
+```
+Crée une image : Late morning, open stubble field under a pale autumn sky, 1806, the fog is gone. Eye-level view beside a French infantry square in the middle of the field: French line infantry of 1806: dark blue coatee with broad white lapels, red collar and cuffs, white breeches, tall black gaiters, large black bicorne hat worn sideways with a red-white-blue cockade, white crossbelts, big brown backpacks with a grey rolled greatcoat on top, all facing outward, front rank kneeling with bayonets out, rear ranks aiming, one plain red-white-blue flag in the centre, a small cannon at the corner of the square puffing white smoke. A great mass of Prussian cavalry hits the square like a wave on a rock and splits in two around it: dragoons in PALE BLUE coats with black bicornes and cuirassiers in OFF-WHITE coats with steel breastplates, horses rearing and wheeling away on both sides, the riders unable to break in, some already turning back toward the distance. Behind them, a second French square stands in the same field. Dust and white smoke. The French square is still and solid, the cavalry is chaos. No blood, no fallen men.
+STYLE: Franco-Belgian "ligne claire" comic illustration, clean uniform black ink outlines, flat colors, one single hard-edged cel-shadow tone per color, light coming from the upper left, muted and slightly desaturated palette (night blue, off-white, dark madder red, autumn ochre, misty grey-green, warm parchment, touches of old gold), serious and dignified mood, semi-realistic proportions, no gradients, no texture noise.
+No text, no letters, no eagles anywhere, flags plain without any emblem, no watermark. 16:9, wide cinematic framing.
+```
+
+### D30 — Les soldats épuisés, six heures de combat → `D30-soldats-epuises.png`
+
+```
+Crée une image : Midday, 1806, a thin French battle line on an open plateau after six hours of fighting, seen at eye level and close. French line infantry of 1806: dark blue coatee with broad white lapels, red collar and cuffs, white breeches, tall black gaiters, large black bicorne hat worn sideways with a red-white-blue cockade, white crossbelts, big brown backpacks with a grey rolled greatcoat on top. Their faces are blackened by powder smoke, eyes hollow with exhaustion, uniforms dusty and torn, some heads wrapped in simple white bandages, one bicorne missing. In the foreground a soldier bites open a cartridge to reload, another kneels to catch his breath leaning on his musket, a sergeant passes a water gourd along the line. Wide gaps in the ranks. Behind them, a village burns and grey smoke drifts over the field. They are worn out but they hold their place. Tired, grave, dignified. No blood, no dead bodies.
+STYLE: Franco-Belgian "ligne claire" comic illustration, clean uniform black ink outlines, flat colors, one single hard-edged cel-shadow tone per color, light coming from the upper left, muted and slightly desaturated palette (night blue, off-white, dark madder red, autumn ochre, misty grey-green, warm parchment, touches of old gold), serious and dignified mood, semi-realistic proportions, no gradients, no texture noise.
+No text, no letters, no eagles anywhere, flags plain without any emblem, no watermark. 16:9, wide cinematic framing.
+```
+
+### D31 — L'armée prussienne sans chefs ne sait plus quoi faire → `D31-prussiens-sans-chefs.png`
+
+```
+Crée une image : Midday, 1806, behind the Prussian lines on an open plateau, a scene of confusion. Prussian line infantry of 1806: very dark blue-black coats with bright orange lapels and cuffs, small black bicornes worn front-to-back with black-and-white cockades, powdered hair in short pigtails, no backpacks. Battalions stand idle in loose, broken ranks, muskets grounded, soldiers looking around with worried faces, waiting for orders that never come. In the centre, a group of Prussian staff officers in dark blue coats with silver embroidery argue and point in opposite directions over a map; an aide-de-camp on a sweating horse arrives with no one to report to; a riderless officer's horse with an empty saddle wanders among the men. Several large plain BLACK-AND-WHITE flags hang limp and lowered. In the background, long columns of reserve troops stand motionless, and grey smoke rises from the battle. Mood of hesitation and paralysis. No blood, no fallen men.
+STYLE: Franco-Belgian "ligne claire" comic illustration, clean uniform black ink outlines, flat colors, one single hard-edged cel-shadow tone per color, light coming from the upper left, muted and slightly desaturated palette (night blue, off-white, dark madder red, autumn ochre, misty grey-green, warm parchment, touches of old gold), serious and dignified mood, semi-realistic proportions, no gradients, no texture noise.
+No text, no letters, no eagles anywhere, flags plain without any emblem, no watermark. 16:9, wide cinematic framing.
+```
+
 ## Flow (Veo) — 6 clips
 
 Dans Flow, choisissez **« Frames to video »**, mettez l'image indiquée comme image de départ, puis collez le prompt.
@@ -441,7 +474,7 @@ STYLE: Franco-Belgian "ligne claire" illustration, clean black ink outlines, fla
 No text, no labels, no names, no numbers, no compass rose, no scale bar, no legend, no frame, no border, no troops, no arrows, no symbols, no watermark. 16:9, very high resolution.
 ```
 
-## Clips Veo supplémentaires (V7 à V11) (Flow, « Frames to video »)
+## Clips Veo supplémentaires (V7 à V14) (Flow, « Frames to video »)
 
 Par ordre d'importance. Les trois premiers servent les moments forts du script.
 
@@ -473,6 +506,30 @@ Flames flicker on the roofs, thick smoke rises and drifts with the wind, soldier
 
 ```
 The soldiers march in step through the monumental gate toward the camera, townspeople watch from the sidewalks, slow camera tracking backward, keep the exact flat-color comic illustration style and outlines, no text.
+```
+
+### V12 → `V12-soldats-epuises.mp4` (image de départ : D30)
+
+Pour « Il est midi passé… leurs rangs sont décimés » (5:26).
+
+```
+Very slow push-in, almost static camera. The exhausted soldiers barely move: the man in front bites the cartridge and slowly lifts his musket, the kneeling soldier breathes heavily and wipes his forehead, the sergeant passes the water gourd and the other soldier drinks, smoke from the burning village drifts slowly across the sky, the flag stirs in the wind. Heavy, tired rhythm. Keep the exact flat-color comic illustration style and outlines, no camera shake, no blood, no text.
+```
+
+### V13 → `V13-deroute.mp4` (image de départ : D23)
+
+Pour « Le roi ordonne la retraite et la retraite tourne à la débandade » (5:57).
+
+```
+The crowd of fleeing soldiers keeps hurrying along the road away from the camera, some drop their hats and muskets, a horseman pushes through the crowd, a wagon tilts on the roadside, dust rises in the golden low light, slow camera drift sideways. Keep the exact flat-color comic illustration style and outlines, no blood, no bodies, no text.
+```
+
+### V14 → `V14-bulletin.mp4` (image de départ : D25)
+
+Pour « Le lendemain, son bulletin, lu devant toute la Grande Armée, rend hommage au maréchal » (6:35).
+
+```
+The officer on the cart reads the sheet aloud, then lifts his eyes and raises his hand; the soldiers listen, then cheer, several raise their bicornes on the tips of their bayonets and wave them, a drummer beats his drum, slow push-in toward the officer. Keep the exact flat-color comic illustration style and outlines, no camera shake, no text.
 ```
 
 **Pas de Veo sur les cartes :** Veo déformerait le relief et déplacerait les villages. Les mouvements sur les cartes, je les anime moi-même.

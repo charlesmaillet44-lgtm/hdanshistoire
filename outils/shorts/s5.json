@@ -1,0 +1,4 @@
+{"id":"s5","morceaux":[
+ {"v3":[35.6,55.8]},
+ {"voix":"S25","coupe":[0.67,6.85],"fond":{"clip":"V6-assaut"},"musique":{"src":"4-heroic-glory.mp3","depuis":55,"lufs":-11.0}},
+ {"v3":[431.28,452.05],"image_des":431.75}]}

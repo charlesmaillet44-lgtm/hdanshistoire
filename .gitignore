@@ -20,3 +20,9 @@ public/bir-hakeim/voix-v3.wav
 public/bir-hakeim/voix-v4.wav
 bir-hakeim/voix-v3/N*.wav
 bir-hakeim/voix-v3/voix-v4-sauvegarde.*
+
+# Rendus Auerstaedt (vidéos finales, aperçus, shorts) et extraits de travail des shorts
+auerstaedt/*.mp4
+auerstaedt/shorts/*.mp4
+public/auerstaedt/shorts/
+__pycache__/

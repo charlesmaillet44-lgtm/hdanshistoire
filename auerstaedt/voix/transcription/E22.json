@@ -1,0 +1,178 @@
+{
+ "segments": [
+  {
+   "start": 0.4999999999999992,
+   "end": 2.24,
+   "text": "Pour ces hommes, cette phrase dit tout."
+  },
+  {
+   "start": 2.64,
+   "end": 6.9,
+   "text": "Ils ne sont pas les plus nombreux, ils ne le seront pas ce jour-là, mais ils ne cèderont pas."
+  }
+ ],
+ "word_segments": [
+  {
+   "word": "Pour",
+   "start": 0.5,
+   "end": 0.86,
+   "score": 0.94
+  },
+  {
+   "word": "ces",
+   "start": 0.86,
+   "end": 1.0,
+   "score": 0.995
+  },
+  {
+   "word": "hommes,",
+   "start": 1.0,
+   "end": 1.26,
+   "score": 0.998
+  },
+  {
+   "word": "cette",
+   "start": 1.54,
+   "end": 1.66,
+   "score": 0.998
+  },
+  {
+   "word": "phrase",
+   "start": 1.66,
+   "end": 1.9,
+   "score": 1.0
+  },
+  {
+   "word": "dit",
+   "start": 1.9,
+   "end": 2.06,
+   "score": 0.997
+  },
+  {
+   "word": "tout.",
+   "start": 2.06,
+   "end": 2.24,
+   "score": 0.997
+  },
+  {
+   "word": "Ils",
+   "start": 2.64,
+   "end": 3.0,
+   "score": 0.567
+  },
+  {
+   "word": "ne",
+   "start": 3.0,
+   "end": 3.12,
+   "score": 1.0
+  },
+  {
+   "word": "sont",
+   "start": 3.12,
+   "end": 3.26,
+   "score": 0.999
+  },
+  {
+   "word": "pas",
+   "start": 3.26,
+   "end": 3.4,
+   "score": 1.0
+  },
+  {
+   "word": "les",
+   "start": 3.4,
+   "end": 3.52,
+   "score": 1.0
+  },
+  {
+   "word": "plus",
+   "start": 3.52,
+   "end": 3.62,
+   "score": 1.0
+  },
+  {
+   "word": "nombreux,",
+   "start": 3.62,
+   "end": 3.9,
+   "score": 1.0
+  },
+  {
+   "word": "ils",
+   "start": 4.12,
+   "end": 4.4,
+   "score": 0.998
+  },
+  {
+   "word": "ne",
+   "start": 4.4,
+   "end": 4.54,
+   "score": 1.0
+  },
+  {
+   "word": "le",
+   "start": 4.54,
+   "end": 4.66,
+   "score": 1.0
+  },
+  {
+   "word": "seront",
+   "start": 4.66,
+   "end": 4.86,
+   "score": 0.986
+  },
+  {
+   "word": "pas",
+   "start": 4.86,
+   "end": 5.08,
+   "score": 1.0
+  },
+  {
+   "word": "ce",
+   "start": 5.08,
+   "end": 5.28,
+   "score": 0.998
+  },
+  {
+   "word": "jour",
+   "start": 5.28,
+   "end": 5.4,
+   "score": 1.0
+  },
+  {
+   "word": "-là,",
+   "start": 5.4,
+   "end": 5.56,
+   "score": 0.989
+  },
+  {
+   "word": "mais",
+   "start": 5.78,
+   "end": 6.12,
+   "score": 0.999
+  },
+  {
+   "word": "ils",
+   "start": 6.12,
+   "end": 6.26,
+   "score": 1.0
+  },
+  {
+   "word": "ne",
+   "start": 6.26,
+   "end": 6.4,
+   "score": 1.0
+  },
+  {
+   "word": "cèderont",
+   "start": 6.4,
+   "end": 6.72,
+   "score": 0.951
+  },
+  {
+   "word": "pas.",
+   "start": 6.72,
+   "end": 6.9,
+   "score": 1.0
+  }
+ ]
+}
