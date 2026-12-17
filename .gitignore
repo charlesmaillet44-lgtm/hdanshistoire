@@ -25,4 +25,6 @@ bir-hakeim/voix-v3/voix-v4-sauvegarde.*
 auerstaedt/*.mp4
 auerstaedt/shorts/*.mp4
 public/auerstaedt/shorts/
+# Cocherel : copie de la voix déjà présente dans public/cocherel/voix/
+cocherel/voix/voix-cocherel.wav
 __pycache__/

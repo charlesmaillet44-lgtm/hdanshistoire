@@ -6,6 +6,9 @@ import { Auerstaedt, DUREE_TOTALE as DUREE_AUERSTAEDT } from "./auerstaedt/Auers
 import { AuerstaedtTest, DUREE_TEST } from "./auerstaedt/AuerstaedtTest";
 import { Short1, SHORT1_DUREE, Short2, SHORT2_DUREE, Short3, SHORT3_DUREE, Short4, SHORT4_DUREE, Short5, SHORT5_DUREE } from "./auerstaedt/shorts/Shorts";
 import { MiniatureM1, MiniatureM2, MiniatureM3, MiniatureM3b } from "./auerstaedt/Miniatures";
+import { MINIATURES, MiniatureCocherel } from "./cocherel/Miniature";
+import { dureeShort, SHORT_CLES, SHORT_COLLINE, SHORT_LAID, ShortCles, ShortColline, ShortLaid } from "./cocherel/Shorts";
+import { Cocherel, DUREE_TOTALE as DUREE_COCHEREL } from "./cocherel/Cocherel";
 import { Banniere, BannierePersonnages, Profil } from "./bir-hakeim/Chaine";
 
 export const RemotionRoot: React.FC = () => {
@@ -15,6 +18,14 @@ export const RemotionRoot: React.FC = () => {
         id="BirHakeim"
         component={BirHakeim}
         durationInFrames={Math.ceil(DUREE_TOTALE * 24)}
+        fps={24}
+        width={1920}
+        height={1080}
+      />
+      <Composition
+        id="Cocherel"
+        component={Cocherel}
+        durationInFrames={Math.ceil(DUREE_COCHEREL * 24)}
         fps={24}
         width={1920}
         height={1080}
@@ -32,6 +43,12 @@ export const RemotionRoot: React.FC = () => {
       <Still id="MiniatureAuerstaedtM3b" component={MiniatureM3b} width={1280} height={720} />
       <Still id="Profil" component={Profil} width={800} height={800} />
       <Still id="Miniature" component={Miniature} width={1280} height={720} defaultProps={{ grand: "16 JOURS", petit: "À 1 CONTRE 10" }} />
+      <Composition id="Cocherel-Short-Laid" component={ShortLaid} durationInFrames={Math.ceil(dureeShort(SHORT_LAID) * 24)} fps={24} width={1080} height={1920} />
+      <Composition id="Cocherel-Short-Colline" component={ShortColline} durationInFrames={Math.ceil(dureeShort(SHORT_COLLINE) * 24)} fps={24} width={1080} height={1920} />
+      <Composition id="Cocherel-Short-Cles" component={ShortCles} durationInFrames={Math.ceil(dureeShort(SHORT_CLES) * 24)} fps={24} width={1080} height={1920} />
+      {Object.entries(MINIATURES).map(([id, p]) => (
+        <Still key={id} id={`Cocherel-${id}`} component={MiniatureCocherel} width={1280} height={720} defaultProps={p} />
+      ))}
       <Composition
         id="BirHakeimTest"
         component={BirHakeimTest}
