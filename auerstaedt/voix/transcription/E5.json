@@ -1,0 +1,160 @@
+{
+ "segments": [
+  {
+   "start": 0.7400000000000004,
+   "end": 5.4,
+   "text": "Devant eux, un plateau nu, qui monte doucement vers l'ouest, vers les hauteurs des Carlsbergas."
+  },
+  {
+   "start": 5.88,
+   "end": 8.32,
+   "text": "En tête marche la division du général Gudin."
+  }
+ ],
+ "word_segments": [
+  {
+   "word": "Devant",
+   "start": 0.74,
+   "end": 1.18,
+   "score": 0.948
+  },
+  {
+   "word": "eux,",
+   "start": 1.18,
+   "end": 1.32,
+   "score": 0.998
+  },
+  {
+   "word": "un",
+   "start": 1.48,
+   "end": 1.64,
+   "score": 0.999
+  },
+  {
+   "word": "plateau",
+   "start": 1.64,
+   "end": 1.84,
+   "score": 0.997
+  },
+  {
+   "word": "nu,",
+   "start": 1.84,
+   "end": 2.04,
+   "score": 0.981
+  },
+  {
+   "word": "qui",
+   "start": 2.18,
+   "end": 2.4,
+   "score": 0.997
+  },
+  {
+   "word": "monte",
+   "start": 2.4,
+   "end": 2.54,
+   "score": 0.993
+  },
+  {
+   "word": "doucement",
+   "start": 2.54,
+   "end": 2.88,
+   "score": 1.0
+  },
+  {
+   "word": "vers",
+   "start": 2.88,
+   "end": 3.02,
+   "score": 1.0
+  },
+  {
+   "word": "l",
+   "start": 3.02,
+   "end": 3.12,
+   "score": 1.0
+  },
+  {
+   "word": "'ouest,",
+   "start": 3.12,
+   "end": 3.36,
+   "score": 0.991
+  },
+  {
+   "word": "vers",
+   "start": 3.84,
+   "end": 4.14,
+   "score": 0.99
+  },
+  {
+   "word": "les",
+   "start": 4.14,
+   "end": 4.28,
+   "score": 0.997
+  },
+  {
+   "word": "hauteurs",
+   "start": 4.28,
+   "end": 4.58,
+   "score": 0.996
+  },
+  {
+   "word": "des",
+   "start": 4.58,
+   "end": 4.74,
+   "score": 0.781
+  },
+  {
+   "word": "Carlsbergas.",
+   "start": 4.74,
+   "end": 5.4,
+   "score": 0.599
+  },
+  {
+   "word": "En",
+   "start": 5.88,
+   "end": 6.26,
+   "score": 0.999
+  },
+  {
+   "word": "tête",
+   "start": 6.26,
+   "end": 6.54,
+   "score": 1.0
+  },
+  {
+   "word": "marche",
+   "start": 6.54,
+   "end": 7.12,
+   "score": 0.711
+  },
+  {
+   "word": "la",
+   "start": 7.12,
+   "end": 7.28,
+   "score": 1.0
+  },
+  {
+   "word": "division",
+   "start": 7.28,
+   "end": 7.52,
+   "score": 0.999
+  },
+  {
+   "word": "du",
+   "start": 7.52,
+   "end": 7.72,
+   "score": 0.999
+  },
+  {
+   "word": "général",
+   "start": 7.72,
+   "end": 7.94,
+   "score": 0.839
+  },
+  {
+   "word": "Gudin.",
+   "start": 7.94,
+   "end": 8.32,
+   "score": 0.874
+  }
+ ]
+}

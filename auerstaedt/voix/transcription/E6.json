@@ -1,0 +1,250 @@
+{
+ "segments": [
+  {
+   "start": 1.1199999999999997,
+   "end": 7.22,
+   "text": "Soudain, des silhouettes surgissent du brouillard, des milliers de cavaliers prussiens, avec à leur tête le général Blutcher."
+  },
+  {
+   "start": 7.94,
+   "end": 13.0,
+   "text": "Gudin n'a pas le temps de réfléchir, il fait former les carrés. Un carré, c'est un mur de baïonnette."
+  }
+ ],
+ "word_segments": [
+  {
+   "word": "Soudain,",
+   "start": 1.12,
+   "end": 1.6,
+   "score": 0.992
+  },
+  {
+   "word": "des",
+   "start": 1.9,
+   "end": 2.06,
+   "score": 0.999
+  },
+  {
+   "word": "silhouettes",
+   "start": 2.06,
+   "end": 2.42,
+   "score": 0.997
+  },
+  {
+   "word": "surgissent",
+   "start": 2.42,
+   "end": 2.76,
+   "score": 0.999
+  },
+  {
+   "word": "du",
+   "start": 2.76,
+   "end": 2.84,
+   "score": 1.0
+  },
+  {
+   "word": "brouillard,",
+   "start": 2.84,
+   "end": 3.28,
+   "score": 0.999
+  },
+  {
+   "word": "des",
+   "start": 3.56,
+   "end": 4.06,
+   "score": 0.997
+  },
+  {
+   "word": "milliers",
+   "start": 4.06,
+   "end": 4.36,
+   "score": 1.0
+  },
+  {
+   "word": "de",
+   "start": 4.36,
+   "end": 4.44,
+   "score": 1.0
+  },
+  {
+   "word": "cavaliers",
+   "start": 4.44,
+   "end": 4.76,
+   "score": 0.999
+  },
+  {
+   "word": "prussiens,",
+   "start": 4.76,
+   "end": 5.14,
+   "score": 0.991
+  },
+  {
+   "word": "avec",
+   "start": 5.3,
+   "end": 5.54,
+   "score": 0.999
+  },
+  {
+   "word": "à",
+   "start": 5.54,
+   "end": 5.66,
+   "score": 1.0
+  },
+  {
+   "word": "leur",
+   "start": 5.66,
+   "end": 5.74,
+   "score": 0.983
+  },
+  {
+   "word": "tête",
+   "start": 5.74,
+   "end": 5.98,
+   "score": 1.0
+  },
+  {
+   "word": "le",
+   "start": 5.98,
+   "end": 6.5,
+   "score": 0.979
+  },
+  {
+   "word": "général",
+   "start": 6.5,
+   "end": 6.72,
+   "score": 0.97
+  },
+  {
+   "word": "Blutcher.",
+   "start": 6.72,
+   "end": 7.22,
+   "score": 0.715
+  },
+  {
+   "word": "Gudin",
+   "start": 7.94,
+   "end": 8.26,
+   "score": 0.868
+  },
+  {
+   "word": "n",
+   "start": 8.26,
+   "end": 8.34,
+   "score": 1.0
+  },
+  {
+   "word": "'a",
+   "start": 8.34,
+   "end": 8.4,
+   "score": 1.0
+  },
+  {
+   "word": "pas",
+   "start": 8.4,
+   "end": 8.5,
+   "score": 1.0
+  },
+  {
+   "word": "le",
+   "start": 8.5,
+   "end": 8.52,
+   "score": 1.0
+  },
+  {
+   "word": "temps",
+   "start": 8.52,
+   "end": 8.6,
+   "score": 1.0
+  },
+  {
+   "word": "de",
+   "start": 8.6,
+   "end": 8.68,
+   "score": 1.0
+  },
+  {
+   "word": "réfléchir,",
+   "start": 8.68,
+   "end": 9.2,
+   "score": 1.0
+  },
+  {
+   "word": "il",
+   "start": 9.42,
+   "end": 9.7,
+   "score": 1.0
+  },
+  {
+   "word": "fait",
+   "start": 9.7,
+   "end": 9.84,
+   "score": 0.999
+  },
+  {
+   "word": "former",
+   "start": 9.84,
+   "end": 10.1,
+   "score": 0.999
+  },
+  {
+   "word": "les",
+   "start": 10.1,
+   "end": 10.28,
+   "score": 1.0
+  },
+  {
+   "word": "carrés.",
+   "start": 10.28,
+   "end": 10.52,
+   "score": 0.992
+  },
+  {
+   "word": "Un",
+   "start": 11.06,
+   "end": 11.5,
+   "score": 0.999
+  },
+  {
+   "word": "carré,",
+   "start": 11.5,
+   "end": 11.78,
+   "score": 0.985
+  },
+  {
+   "word": "c",
+   "start": 11.88,
+   "end": 12.16,
+   "score": 1.0
+  },
+  {
+   "word": "'est",
+   "start": 12.16,
+   "end": 12.24,
+   "score": 1.0
+  },
+  {
+   "word": "un",
+   "start": 12.24,
+   "end": 12.32,
+   "score": 1.0
+  },
+  {
+   "word": "mur",
+   "start": 12.32,
+   "end": 12.46,
+   "score": 1.0
+  },
+  {
+   "word": "de",
+   "start": 12.46,
+   "end": 12.56,
+   "score": 1.0
+  },
+  {
+   "word": "baïonnette.",
+   "start": 12.56,
+   "end": 13.0,
+   "score": 0.91
+  }
+ ]
+}

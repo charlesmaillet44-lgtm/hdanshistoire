@@ -1,0 +1,794 @@
+{
+ "segments": [
+  {
+   "start": 0.4399999999999996,
+   "end": 4.72,
+   "text": "Le premier rang met un genou à terre, la baïonnette pointée vers le poitrail des chevaux."
+  },
+  {
+   "start": 5.46,
+   "end": 7.8,
+   "text": "Les rangs derrière attendent, puis tirent à 30 pas."
+  },
+  {
+   "start": 8.18,
+   "end": 13.7,
+   "text": "Les chevaux refusent de s'empaler sur un mur de fer, et la charge se brise en deux, de chaque côté du carré, sous les balles."
+  },
+  {
+   "start": 14.26,
+   "end": 16.84,
+   "text": "Aux angles, les canons de Gudin tirent à la mitraille."
+  },
+  {
+   "start": 17.14,
+   "end": 19.44,
+   "text": "Les cavaliers tournent autour des carrés sans pouvoir les entamer."
+  },
+  {
+   "start": 19.84,
+   "end": 21.96,
+   "text": "Le cheval de Blutcher est tué sous lui."
+  },
+  {
+   "start": 22.380000000000003,
+   "end": 24.4,
+   "text": "Les charges se succèdent, tout échoue."
+  },
+  {
+   "start": 24.82,
+   "end": 30.24,
+   "text": "Les cavaliers finissent par refluer, mais quand le brouillard se lève, Davout découvre qu'il a en face de lui l'armée prussienne."
+  },
+  {
+   "start": 30.56,
+   "end": 32.34,
+   "text": "Et il n'a qu'une seule division en ligne."
+  },
+  {
+   "start": 32.34,
+   "end": 33.08,
+   "text": "Sous-titrage Société Radio-Canada"
+  }
+ ],
+ "word_segments": [
+  {
+   "word": "Le",
+   "start": 0.44,
+   "end": 0.84,
+   "score": 0.922
+  },
+  {
+   "word": "premier",
+   "start": 0.84,
+   "end": 1.1,
+   "score": 0.993
+  },
+  {
+   "word": "rang",
+   "start": 1.1,
+   "end": 1.28,
+   "score": 0.987
+  },
+  {
+   "word": "met",
+   "start": 1.28,
+   "end": 1.42,
+   "score": 0.985
+  },
+  {
+   "word": "un",
+   "start": 1.42,
+   "end": 1.56,
+   "score": 0.997
+  },
+  {
+   "word": "genou",
+   "start": 1.56,
+   "end": 1.74,
+   "score": 0.989
+  },
+  {
+   "word": "à",
+   "start": 1.74,
+   "end": 1.86,
+   "score": 1.0
+  },
+  {
+   "word": "terre,",
+   "start": 1.86,
+   "end": 2.06,
+   "score": 1.0
+  },
+  {
+   "word": "la",
+   "start": 2.2,
+   "end": 2.32,
+   "score": 0.999
+  },
+  {
+   "word": "baïonnette",
+   "start": 2.32,
+   "end": 2.78,
+   "score": 0.983
+  },
+  {
+   "word": "pointée",
+   "start": 2.78,
+   "end": 3.5,
+   "score": 0.994
+  },
+  {
+   "word": "vers",
+   "start": 3.5,
+   "end": 3.66,
+   "score": 1.0
+  },
+  {
+   "word": "le",
+   "start": 3.66,
+   "end": 3.78,
+   "score": 0.996
+  },
+  {
+   "word": "poitrail",
+   "start": 3.78,
+   "end": 4.24,
+   "score": 0.931
+  },
+  {
+   "word": "des",
+   "start": 4.24,
+   "end": 4.42,
+   "score": 0.999
+  },
+  {
+   "word": "chevaux.",
+   "start": 4.42,
+   "end": 4.72,
+   "score": 1.0
+  },
+  {
+   "word": "Les",
+   "start": 5.46,
+   "end": 5.86,
+   "score": 0.999
+  },
+  {
+   "word": "rangs",
+   "start": 5.86,
+   "end": 6.02,
+   "score": 0.995
+  },
+  {
+   "word": "derrière",
+   "start": 6.02,
+   "end": 6.26,
+   "score": 0.995
+  },
+  {
+   "word": "attendent,",
+   "start": 6.26,
+   "end": 6.94,
+   "score": 1.0
+  },
+  {
+   "word": "puis",
+   "start": 7.0,
+   "end": 7.16,
+   "score": 1.0
+  },
+  {
+   "word": "tirent",
+   "start": 7.16,
+   "end": 7.38,
+   "score": 0.982
+  },
+  {
+   "word": "à",
+   "start": 7.38,
+   "end": 7.46,
+   "score": 1.0
+  },
+  {
+   "word": "30",
+   "start": 7.46,
+   "end": 7.6,
+   "score": 0.707
+  },
+  {
+   "word": "pas.",
+   "start": 7.6,
+   "end": 7.8,
+   "score": 0.994
+  },
+  {
+   "word": "Les",
+   "start": 8.18,
+   "end": 8.48,
+   "score": 1.0
+  },
+  {
+   "word": "chevaux",
+   "start": 8.48,
+   "end": 8.72,
+   "score": 1.0
+  },
+  {
+   "word": "refusent",
+   "start": 8.72,
+   "end": 9.06,
+   "score": 0.999
+  },
+  {
+   "word": "de",
+   "start": 9.06,
+   "end": 9.14,
+   "score": 1.0
+  },
+  {
+   "word": "s",
+   "start": 9.14,
+   "end": 9.24,
+   "score": 1.0
+  },
+  {
+   "word": "'empaler",
+   "start": 9.24,
+   "end": 9.46,
+   "score": 0.983
+  },
+  {
+   "word": "sur",
+   "start": 9.46,
+   "end": 9.64,
+   "score": 1.0
+  },
+  {
+   "word": "un",
+   "start": 9.64,
+   "end": 9.74,
+   "score": 1.0
+  },
+  {
+   "word": "mur",
+   "start": 9.74,
+   "end": 9.84,
+   "score": 1.0
+  },
+  {
+   "word": "de",
+   "start": 9.84,
+   "end": 9.96,
+   "score": 1.0
+  },
+  {
+   "word": "fer,",
+   "start": 9.96,
+   "end": 10.22,
+   "score": 0.999
+  },
+  {
+   "word": "et",
+   "start": 10.4,
+   "end": 10.78,
+   "score": 0.999
+  },
+  {
+   "word": "la",
+   "start": 10.78,
+   "end": 10.88,
+   "score": 1.0
+  },
+  {
+   "word": "charge",
+   "start": 10.88,
+   "end": 11.08,
+   "score": 0.999
+  },
+  {
+   "word": "se",
+   "start": 11.08,
+   "end": 11.28,
+   "score": 1.0
+  },
+  {
+   "word": "brise",
+   "start": 11.28,
+   "end": 11.5,
+   "score": 0.999
+  },
+  {
+   "word": "en",
+   "start": 11.5,
+   "end": 11.6,
+   "score": 1.0
+  },
+  {
+   "word": "deux,",
+   "start": 11.6,
+   "end": 11.72,
+   "score": 0.999
+  },
+  {
+   "word": "de",
+   "start": 11.9,
+   "end": 12.16,
+   "score": 1.0
+  },
+  {
+   "word": "chaque",
+   "start": 12.16,
+   "end": 12.36,
+   "score": 1.0
+  },
+  {
+   "word": "côté",
+   "start": 12.36,
+   "end": 12.54,
+   "score": 0.999
+  },
+  {
+   "word": "du",
+   "start": 12.54,
+   "end": 12.7,
+   "score": 1.0
+  },
+  {
+   "word": "carré,",
+   "start": 12.7,
+   "end": 12.98,
+   "score": 0.997
+  },
+  {
+   "word": "sous",
+   "start": 13.14,
+   "end": 13.26,
+   "score": 1.0
+  },
+  {
+   "word": "les",
+   "start": 13.26,
+   "end": 13.4,
+   "score": 1.0
+  },
+  {
+   "word": "balles.",
+   "start": 13.4,
+   "end": 13.7,
+   "score": 0.995
+  },
+  {
+   "word": "Aux",
+   "start": 14.26,
+   "end": 14.62,
+   "score": 0.999
+  },
+  {
+   "word": "angles,",
+   "start": 14.62,
+   "end": 14.84,
+   "score": 0.999
+  },
+  {
+   "word": "les",
+   "start": 15.16,
+   "end": 15.32,
+   "score": 0.999
+  },
+  {
+   "word": "canons",
+   "start": 15.32,
+   "end": 15.56,
+   "score": 0.996
+  },
+  {
+   "word": "de",
+   "start": 15.56,
+   "end": 15.68,
+   "score": 0.999
+  },
+  {
+   "word": "Gudin",
+   "start": 15.68,
+   "end": 15.96,
+   "score": 0.885
+  },
+  {
+   "word": "tirent",
+   "start": 15.96,
+   "end": 16.3,
+   "score": 0.997
+  },
+  {
+   "word": "à",
+   "start": 16.3,
+   "end": 16.34,
+   "score": 1.0
+  },
+  {
+   "word": "la",
+   "start": 16.34,
+   "end": 16.42,
+   "score": 1.0
+  },
+  {
+   "word": "mitraille.",
+   "start": 16.42,
+   "end": 16.84,
+   "score": 0.999
+  },
+  {
+   "word": "Les",
+   "start": 17.14,
+   "end": 17.42,
+   "score": 0.998
+  },
+  {
+   "word": "cavaliers",
+   "start": 17.42,
+   "end": 17.78,
+   "score": 0.998
+  },
+  {
+   "word": "tournent",
+   "start": 17.78,
+   "end": 18.04,
+   "score": 1.0
+  },
+  {
+   "word": "autour",
+   "start": 18.04,
+   "end": 18.2,
+   "score": 1.0
+  },
+  {
+   "word": "des",
+   "start": 18.2,
+   "end": 18.32,
+   "score": 1.0
+  },
+  {
+   "word": "carrés",
+   "start": 18.32,
+   "end": 18.56,
+   "score": 0.933
+  },
+  {
+   "word": "sans",
+   "start": 18.56,
+   "end": 18.74,
+   "score": 0.993
+  },
+  {
+   "word": "pouvoir",
+   "start": 18.74,
+   "end": 18.98,
+   "score": 1.0
+  },
+  {
+   "word": "les",
+   "start": 18.98,
+   "end": 19.1,
+   "score": 1.0
+  },
+  {
+   "word": "entamer.",
+   "start": 19.1,
+   "end": 19.44,
+   "score": 0.999
+  },
+  {
+   "word": "Le",
+   "start": 19.84,
+   "end": 20.24,
+   "score": 0.998
+  },
+  {
+   "word": "cheval",
+   "start": 20.24,
+   "end": 20.48,
+   "score": 1.0
+  },
+  {
+   "word": "de",
+   "start": 20.48,
+   "end": 20.6,
+   "score": 1.0
+  },
+  {
+   "word": "Blutcher",
+   "start": 20.6,
+   "end": 21.0,
+   "score": 0.755
+  },
+  {
+   "word": "est",
+   "start": 21.0,
+   "end": 21.3,
+   "score": 0.999
+  },
+  {
+   "word": "tué",
+   "start": 21.3,
+   "end": 21.58,
+   "score": 1.0
+  },
+  {
+   "word": "sous",
+   "start": 21.58,
+   "end": 21.76,
+   "score": 0.999
+  },
+  {
+   "word": "lui.",
+   "start": 21.76,
+   "end": 21.96,
+   "score": 0.998
+  },
+  {
+   "word": "Les",
+   "start": 22.38,
+   "end": 22.78,
+   "score": 0.999
+  },
+  {
+   "word": "charges",
+   "start": 22.78,
+   "end": 22.98,
+   "score": 0.995
+  },
+  {
+   "word": "se",
+   "start": 22.98,
+   "end": 23.12,
+   "score": 0.999
+  },
+  {
+   "word": "succèdent,",
+   "start": 23.12,
+   "end": 23.56,
+   "score": 0.999
+  },
+  {
+   "word": "tout",
+   "start": 23.86,
+   "end": 24.06,
+   "score": 0.998
+  },
+  {
+   "word": "échoue.",
+   "start": 24.06,
+   "end": 24.4,
+   "score": 0.997
+  },
+  {
+   "word": "Les",
+   "start": 24.82,
+   "end": 25.18,
+   "score": 0.969
+  },
+  {
+   "word": "cavaliers",
+   "start": 25.18,
+   "end": 25.52,
+   "score": 0.999
+  },
+  {
+   "word": "finissent",
+   "start": 25.52,
+   "end": 25.82,
+   "score": 1.0
+  },
+  {
+   "word": "par",
+   "start": 25.82,
+   "end": 25.98,
+   "score": 0.999
+  },
+  {
+   "word": "refluer,",
+   "start": 25.98,
+   "end": 26.34,
+   "score": 0.993
+  },
+  {
+   "word": "mais",
+   "start": 26.46,
+   "end": 26.84,
+   "score": 0.999
+  },
+  {
+   "word": "quand",
+   "start": 26.84,
+   "end": 26.96,
+   "score": 1.0
+  },
+  {
+   "word": "le",
+   "start": 26.96,
+   "end": 27.08,
+   "score": 0.999
+  },
+  {
+   "word": "brouillard",
+   "start": 27.08,
+   "end": 27.38,
+   "score": 0.991
+  },
+  {
+   "word": "se",
+   "start": 27.38,
+   "end": 27.52,
+   "score": 1.0
+  },
+  {
+   "word": "lève,",
+   "start": 27.52,
+   "end": 27.78,
+   "score": 0.999
+  },
+  {
+   "word": "Davout",
+   "start": 28.12,
+   "end": 28.4,
+   "score": 0.777
+  },
+  {
+   "word": "découvre",
+   "start": 28.4,
+   "end": 28.78,
+   "score": 1.0
+  },
+  {
+   "word": "qu",
+   "start": 28.78,
+   "end": 28.9,
+   "score": 1.0
+  },
+  {
+   "word": "'il",
+   "start": 28.9,
+   "end": 29.0,
+   "score": 1.0
+  },
+  {
+   "word": "a",
+   "start": 29.0,
+   "end": 29.0,
+   "score": 0.956
+  },
+  {
+   "word": "en",
+   "start": 29.0,
+   "end": 29.1,
+   "score": 1.0
+  },
+  {
+   "word": "face",
+   "start": 29.1,
+   "end": 29.26,
+   "score": 1.0
+  },
+  {
+   "word": "de",
+   "start": 29.26,
+   "end": 29.36,
+   "score": 1.0
+  },
+  {
+   "word": "lui",
+   "start": 29.36,
+   "end": 29.48,
+   "score": 1.0
+  },
+  {
+   "word": "l",
+   "start": 29.48,
+   "end": 29.6,
+   "score": 0.999
+  },
+  {
+   "word": "'armée",
+   "start": 29.6,
+   "end": 29.8,
+   "score": 1.0
+  },
+  {
+   "word": "prussienne.",
+   "start": 29.8,
+   "end": 30.24,
+   "score": 0.997
+  },
+  {
+   "word": "Et",
+   "start": 30.56,
+   "end": 30.92,
+   "score": 0.998
+  },
+  {
+   "word": "il",
+   "start": 30.92,
+   "end": 31.04,
+   "score": 1.0
+  },
+  {
+   "word": "n",
+   "start": 31.04,
+   "end": 31.12,
+   "score": 1.0
+  },
+  {
+   "word": "'a",
+   "start": 31.12,
+   "end": 31.18,
+   "score": 1.0
+  },
+  {
+   "word": "qu",
+   "start": 31.18,
+   "end": 31.32,
+   "score": 1.0
+  },
+  {
+   "word": "'une",
+   "start": 31.32,
+   "end": 31.42,
+   "score": 1.0
+  },
+  {
+   "word": "seule",
+   "start": 31.42,
+   "end": 31.62,
+   "score": 1.0
+  },
+  {
+   "word": "division",
+   "start": 31.62,
+   "end": 31.94,
+   "score": 0.999
+  },
+  {
+   "word": "en",
+   "start": 31.94,
+   "end": 32.14,
+   "score": 1.0
+  },
+  {
+   "word": "ligne.",
+   "start": 32.14,
+   "end": 32.34,
+   "score": 1.0
+  },
+  {
+   "word": "Sous",
+   "start": 32.34,
+   "end": 32.34,
+   "score": 0.528
+  },
+  {
+   "word": "-titrage",
+   "start": 32.34,
+   "end": 32.44,
+   "score": 0.993
+  },
+  {
+   "word": "Société",
+   "start": 32.44,
+   "end": 33.08,
+   "score": 0.602
+  },
+  {
+   "word": "Radio",
+   "start": 33.08,
+   "end": 33.08,
+   "score": 0.999
+  },
+  {
+   "word": "-Canada",
+   "start": 33.08,
+   "end": 33.08,
+   "score": 1.0
+  }
+ ]
+}

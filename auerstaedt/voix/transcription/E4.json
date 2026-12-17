@@ -1,0 +1,450 @@
+{
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 3.36,
+   "text": "Le 14 octobre, à l'aube, un épais brouillard couvre le terrain."
+  },
+  {
+   "start": 3.76,
+   "end": 8.34,
+   "text": "Les hommes de Davout franchissent la salle, sur un pont étroit, celui de Kauzen,"
+  },
+  {
+   "start": 8.92,
+   "end": 11.6,
+   "text": "au fond d'une vallée encaissée, puis grimpe sur le plateau."
+  },
+  {
+   "start": 12.2,
+   "end": 13.38,
+   "text": "Derrière eux, la rivière."
+  },
+  {
+   "start": 13.72,
+   "end": 16.4,
+   "text": "S'ils reculent, ils seront écrasés au fond de la vallée."
+  },
+  {
+   "start": 16.98,
+   "end": 22.44,
+   "text": "Devant eux, un plateau nu qui monte doucement vers l'ouest, vers les hauteurs d'Ecta Berchtat."
+  }
+ ],
+ "word_segments": [
+  {
+   "word": "Le",
+   "start": 0.0,
+   "end": 0.9,
+   "score": 0.995
+  },
+  {
+   "word": "14",
+   "start": 0.9,
+   "end": 1.16,
+   "score": 0.999
+  },
+  {
+   "word": "octobre,",
+   "start": 1.16,
+   "end": 1.56,
+   "score": 1.0
+  },
+  {
+   "word": "à",
+   "start": 1.6,
+   "end": 1.64,
+   "score": 0.999
+  },
+  {
+   "word": "l",
+   "start": 1.64,
+   "end": 1.74,
+   "score": 1.0
+  },
+  {
+   "word": "'aube,",
+   "start": 1.74,
+   "end": 1.86,
+   "score": 0.999
+  },
+  {
+   "word": "un",
+   "start": 2.04,
+   "end": 2.16,
+   "score": 1.0
+  },
+  {
+   "word": "épais",
+   "start": 2.16,
+   "end": 2.38,
+   "score": 0.999
+  },
+  {
+   "word": "brouillard",
+   "start": 2.38,
+   "end": 2.72,
+   "score": 0.999
+  },
+  {
+   "word": "couvre",
+   "start": 2.72,
+   "end": 3.02,
+   "score": 0.999
+  },
+  {
+   "word": "le",
+   "start": 3.02,
+   "end": 3.14,
+   "score": 1.0
+  },
+  {
+   "word": "terrain.",
+   "start": 3.14,
+   "end": 3.36,
+   "score": 1.0
+  },
+  {
+   "word": "Les",
+   "start": 3.76,
+   "end": 4.22,
+   "score": 0.998
+  },
+  {
+   "word": "hommes",
+   "start": 4.22,
+   "end": 4.38,
+   "score": 1.0
+  },
+  {
+   "word": "de",
+   "start": 4.38,
+   "end": 4.48,
+   "score": 1.0
+  },
+  {
+   "word": "Davout",
+   "start": 4.48,
+   "end": 4.74,
+   "score": 0.892
+  },
+  {
+   "word": "franchissent",
+   "start": 4.74,
+   "end": 5.24,
+   "score": 1.0
+  },
+  {
+   "word": "la",
+   "start": 5.24,
+   "end": 5.4,
+   "score": 0.978
+  },
+  {
+   "word": "salle,",
+   "start": 5.4,
+   "end": 5.78,
+   "score": 0.949
+  },
+  {
+   "word": "sur",
+   "start": 5.94,
+   "end": 6.5,
+   "score": 1.0
+  },
+  {
+   "word": "un",
+   "start": 6.5,
+   "end": 6.7,
+   "score": 1.0
+  },
+  {
+   "word": "pont",
+   "start": 6.7,
+   "end": 6.84,
+   "score": 1.0
+  },
+  {
+   "word": "étroit,",
+   "start": 6.84,
+   "end": 7.3,
+   "score": 1.0
+  },
+  {
+   "word": "celui",
+   "start": 7.58,
+   "end": 7.78,
+   "score": 1.0
+  },
+  {
+   "word": "de",
+   "start": 7.78,
+   "end": 7.92,
+   "score": 1.0
+  },
+  {
+   "word": "Kauzen,",
+   "start": 7.92,
+   "end": 8.34,
+   "score": 0.544
+  },
+  {
+   "word": "au",
+   "start": 8.92,
+   "end": 9.16,
+   "score": 1.0
+  },
+  {
+   "word": "fond",
+   "start": 9.16,
+   "end": 9.34,
+   "score": 1.0
+  },
+  {
+   "word": "d",
+   "start": 9.34,
+   "end": 9.48,
+   "score": 1.0
+  },
+  {
+   "word": "'une",
+   "start": 9.48,
+   "end": 9.56,
+   "score": 1.0
+  },
+  {
+   "word": "vallée",
+   "start": 9.56,
+   "end": 9.84,
+   "score": 1.0
+  },
+  {
+   "word": "encaissée,",
+   "start": 9.84,
+   "end": 10.42,
+   "score": 0.999
+  },
+  {
+   "word": "puis",
+   "start": 10.66,
+   "end": 10.76,
+   "score": 1.0
+  },
+  {
+   "word": "grimpe",
+   "start": 10.76,
+   "end": 11.1,
+   "score": 0.62
+  },
+  {
+   "word": "sur",
+   "start": 11.1,
+   "end": 11.26,
+   "score": 0.999
+  },
+  {
+   "word": "le",
+   "start": 11.26,
+   "end": 11.36,
+   "score": 1.0
+  },
+  {
+   "word": "plateau.",
+   "start": 11.36,
+   "end": 11.6,
+   "score": 1.0
+  },
+  {
+   "word": "Derrière",
+   "start": 12.2,
+   "end": 12.68,
+   "score": 0.999
+  },
+  {
+   "word": "eux,",
+   "start": 12.68,
+   "end": 12.82,
+   "score": 1.0
+  },
+  {
+   "word": "la",
+   "start": 12.9,
+   "end": 12.98,
+   "score": 1.0
+  },
+  {
+   "word": "rivière.",
+   "start": 12.98,
+   "end": 13.38,
+   "score": 1.0
+  },
+  {
+   "word": "S",
+   "start": 13.72,
+   "end": 14.06,
+   "score": 0.909
+  },
+  {
+   "word": "'ils",
+   "start": 14.06,
+   "end": 14.12,
+   "score": 0.982
+  },
+  {
+   "word": "reculent,",
+   "start": 14.12,
+   "end": 14.5,
+   "score": 0.799
+  },
+  {
+   "word": "ils",
+   "start": 14.78,
+   "end": 15.06,
+   "score": 1.0
+  },
+  {
+   "word": "seront",
+   "start": 15.06,
+   "end": 15.3,
+   "score": 0.998
+  },
+  {
+   "word": "écrasés",
+   "start": 15.3,
+   "end": 15.7,
+   "score": 1.0
+  },
+  {
+   "word": "au",
+   "start": 15.7,
+   "end": 15.82,
+   "score": 1.0
+  },
+  {
+   "word": "fond",
+   "start": 15.82,
+   "end": 15.94,
+   "score": 1.0
+  },
+  {
+   "word": "de",
+   "start": 15.94,
+   "end": 16.04,
+   "score": 1.0
+  },
+  {
+   "word": "la",
+   "start": 16.04,
+   "end": 16.14,
+   "score": 1.0
+  },
+  {
+   "word": "vallée.",
+   "start": 16.14,
+   "end": 16.4,
+   "score": 1.0
+  },
+  {
+   "word": "Devant",
+   "start": 16.98,
+   "end": 17.42,
+   "score": 0.999
+  },
+  {
+   "word": "eux,",
+   "start": 17.42,
+   "end": 17.58,
+   "score": 1.0
+  },
+  {
+   "word": "un",
+   "start": 17.72,
+   "end": 17.98,
+   "score": 1.0
+  },
+  {
+   "word": "plateau",
+   "start": 17.98,
+   "end": 18.24,
+   "score": 1.0
+  },
+  {
+   "word": "nu",
+   "start": 18.24,
+   "end": 18.44,
+   "score": 0.965
+  },
+  {
+   "word": "qui",
+   "start": 18.44,
+   "end": 18.8,
+   "score": 0.757
+  },
+  {
+   "word": "monte",
+   "start": 18.8,
+   "end": 19.02,
+   "score": 0.999
+  },
+  {
+   "word": "doucement",
+   "start": 19.02,
+   "end": 19.48,
+   "score": 1.0
+  },
+  {
+   "word": "vers",
+   "start": 19.48,
+   "end": 19.66,
+   "score": 1.0
+  },
+  {
+   "word": "l",
+   "start": 19.66,
+   "end": 19.78,
+   "score": 1.0
+  },
+  {
+   "word": "'ouest,",
+   "start": 19.78,
+   "end": 20.02,
+   "score": 0.999
+  },
+  {
+   "word": "vers",
+   "start": 20.24,
+   "end": 20.64,
+   "score": 1.0
+  },
+  {
+   "word": "les",
+   "start": 20.64,
+   "end": 20.74,
+   "score": 0.985
+  },
+  {
+   "word": "hauteurs",
+   "start": 20.74,
+   "end": 21.2,
+   "score": 0.997
+  },
+  {
+   "word": "d",
+   "start": 21.2,
+   "end": 21.72,
+   "score": 0.971
+  },
+  {
+   "word": "'Ecta",
+   "start": 21.72,
+   "end": 22.0,
+   "score": 0.787
+  },
+  {
+   "word": "Berchtat.",
+   "start": 22.0,
+   "end": 22.44,
+   "score": 0.707
+  }
+ ]
+}

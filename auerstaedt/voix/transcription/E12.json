@@ -1,0 +1,551 @@
+{
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 4.56,
+   "text": "Il est midi passé, les hommes de Davout se battent depuis 6 heures et leurs rangs sont décimés."
+  },
+  {
+   "start": 5.14,
+   "end": 9.14,
+   "text": "N'importe quel général se contenterait de tenir. Davout, lui, regarde en face."
+  },
+  {
+   "start": 9.66,
+   "end": 11.8,
+   "text": "Brunswick est à terre, Schmetto est mourant."
+  },
+  {
+   "start": 12.16,
+   "end": 15.8,
+   "text": "Le roi de Prusse hésite, ne reprend pas le commandement et garde en arrière sa réserve."
+  },
+  {
+   "start": 16.06,
+   "end": 18.5,
+   "text": "Des milliers d'hommes qui n'ont pas encore tiré un coup de fusil."
+  },
+  {
+   "start": 19.1,
+   "end": 21.68,
+   "text": "Privé de ses chefs, l'armée prussienne ne sait plus quoi faire."
+  },
+  {
+   "start": 22.479999999999997,
+   "end": 23.88,
+   "text": "Alors, Davout fait un pari."
+  }
+ ],
+ "word_segments": [
+  {
+   "word": "Il",
+   "start": 0.0,
+   "end": 0.72,
+   "score": 0.992
+  },
+  {
+   "word": "est",
+   "start": 0.72,
+   "end": 0.82,
+   "score": 1.0
+  },
+  {
+   "word": "midi",
+   "start": 0.82,
+   "end": 1.04,
+   "score": 1.0
+  },
+  {
+   "word": "passé,",
+   "start": 1.04,
+   "end": 1.26,
+   "score": 1.0
+  },
+  {
+   "word": "les",
+   "start": 1.5,
+   "end": 1.68,
+   "score": 1.0
+  },
+  {
+   "word": "hommes",
+   "start": 1.68,
+   "end": 1.84,
+   "score": 1.0
+  },
+  {
+   "word": "de",
+   "start": 1.84,
+   "end": 1.96,
+   "score": 1.0
+  },
+  {
+   "word": "Davout",
+   "start": 1.96,
+   "end": 2.24,
+   "score": 0.872
+  },
+  {
+   "word": "se",
+   "start": 2.24,
+   "end": 2.42,
+   "score": 1.0
+  },
+  {
+   "word": "battent",
+   "start": 2.42,
+   "end": 2.7,
+   "score": 1.0
+  },
+  {
+   "word": "depuis",
+   "start": 2.7,
+   "end": 2.92,
+   "score": 1.0
+  },
+  {
+   "word": "6",
+   "start": 2.92,
+   "end": 3.16,
+   "score": 0.616
+  },
+  {
+   "word": "heures",
+   "start": 3.16,
+   "end": 3.46,
+   "score": 0.828
+  },
+  {
+   "word": "et",
+   "start": 3.46,
+   "end": 3.62,
+   "score": 0.858
+  },
+  {
+   "word": "leurs",
+   "start": 3.62,
+   "end": 3.78,
+   "score": 0.962
+  },
+  {
+   "word": "rangs",
+   "start": 3.78,
+   "end": 4.0,
+   "score": 0.976
+  },
+  {
+   "word": "sont",
+   "start": 4.0,
+   "end": 4.12,
+   "score": 1.0
+  },
+  {
+   "word": "décimés.",
+   "start": 4.12,
+   "end": 4.56,
+   "score": 0.999
+  },
+  {
+   "word": "N",
+   "start": 5.14,
+   "end": 5.26,
+   "score": 1.0
+  },
+  {
+   "word": "'importe",
+   "start": 5.26,
+   "end": 5.44,
+   "score": 1.0
+  },
+  {
+   "word": "quel",
+   "start": 5.44,
+   "end": 5.64,
+   "score": 0.999
+  },
+  {
+   "word": "général",
+   "start": 5.64,
+   "end": 5.9,
+   "score": 0.999
+  },
+  {
+   "word": "se",
+   "start": 5.9,
+   "end": 6.08,
+   "score": 1.0
+  },
+  {
+   "word": "contenterait",
+   "start": 6.08,
+   "end": 6.52,
+   "score": 0.998
+  },
+  {
+   "word": "de",
+   "start": 6.52,
+   "end": 6.62,
+   "score": 1.0
+  },
+  {
+   "word": "tenir.",
+   "start": 6.62,
+   "end": 6.88,
+   "score": 1.0
+  },
+  {
+   "word": "Davout,",
+   "start": 7.32,
+   "end": 7.76,
+   "score": 1.0
+  },
+  {
+   "word": "lui,",
+   "start": 7.82,
+   "end": 7.94,
+   "score": 1.0
+  },
+  {
+   "word": "regarde",
+   "start": 8.28,
+   "end": 8.64,
+   "score": 1.0
+  },
+  {
+   "word": "en",
+   "start": 8.64,
+   "end": 8.8,
+   "score": 1.0
+  },
+  {
+   "word": "face.",
+   "start": 8.8,
+   "end": 9.14,
+   "score": 1.0
+  },
+  {
+   "word": "Brunswick",
+   "start": 9.66,
+   "end": 10.08,
+   "score": 0.986
+  },
+  {
+   "word": "est",
+   "start": 10.08,
+   "end": 10.2,
+   "score": 1.0
+  },
+  {
+   "word": "à",
+   "start": 10.2,
+   "end": 10.34,
+   "score": 1.0
+  },
+  {
+   "word": "terre,",
+   "start": 10.34,
+   "end": 10.6,
+   "score": 0.999
+  },
+  {
+   "word": "Schmetto",
+   "start": 11.08,
+   "end": 11.42,
+   "score": 0.691
+  },
+  {
+   "word": "est",
+   "start": 11.42,
+   "end": 11.5,
+   "score": 0.992
+  },
+  {
+   "word": "mourant.",
+   "start": 11.5,
+   "end": 11.8,
+   "score": 0.999
+  },
+  {
+   "word": "Le",
+   "start": 12.16,
+   "end": 12.5,
+   "score": 1.0
+  },
+  {
+   "word": "roi",
+   "start": 12.5,
+   "end": 12.64,
+   "score": 0.999
+  },
+  {
+   "word": "de",
+   "start": 12.64,
+   "end": 12.72,
+   "score": 1.0
+  },
+  {
+   "word": "Prusse",
+   "start": 12.72,
+   "end": 12.96,
+   "score": 0.982
+  },
+  {
+   "word": "hésite,",
+   "start": 12.96,
+   "end": 13.28,
+   "score": 0.995
+  },
+  {
+   "word": "ne",
+   "start": 13.54,
+   "end": 13.66,
+   "score": 1.0
+  },
+  {
+   "word": "reprend",
+   "start": 13.66,
+   "end": 13.9,
+   "score": 1.0
+  },
+  {
+   "word": "pas",
+   "start": 13.9,
+   "end": 14.02,
+   "score": 1.0
+  },
+  {
+   "word": "le",
+   "start": 14.02,
+   "end": 14.1,
+   "score": 1.0
+  },
+  {
+   "word": "commandement",
+   "start": 14.1,
+   "end": 14.42,
+   "score": 1.0
+  },
+  {
+   "word": "et",
+   "start": 14.42,
+   "end": 14.56,
+   "score": 1.0
+  },
+  {
+   "word": "garde",
+   "start": 14.56,
+   "end": 14.76,
+   "score": 1.0
+  },
+  {
+   "word": "en",
+   "start": 14.76,
+   "end": 14.9,
+   "score": 1.0
+  },
+  {
+   "word": "arrière",
+   "start": 14.9,
+   "end": 15.2,
+   "score": 1.0
+  },
+  {
+   "word": "sa",
+   "start": 15.2,
+   "end": 15.38,
+   "score": 1.0
+  },
+  {
+   "word": "réserve.",
+   "start": 15.38,
+   "end": 15.8,
+   "score": 1.0
+  },
+  {
+   "word": "Des",
+   "start": 16.06,
+   "end": 16.5,
+   "score": 0.999
+  },
+  {
+   "word": "milliers",
+   "start": 16.5,
+   "end": 16.76,
+   "score": 1.0
+  },
+  {
+   "word": "d",
+   "start": 16.76,
+   "end": 16.86,
+   "score": 1.0
+  },
+  {
+   "word": "'hommes",
+   "start": 16.86,
+   "end": 16.98,
+   "score": 1.0
+  },
+  {
+   "word": "qui",
+   "start": 16.98,
+   "end": 17.1,
+   "score": 0.999
+  },
+  {
+   "word": "n",
+   "start": 17.1,
+   "end": 17.18,
+   "score": 1.0
+  },
+  {
+   "word": "'ont",
+   "start": 17.18,
+   "end": 17.24,
+   "score": 1.0
+  },
+  {
+   "word": "pas",
+   "start": 17.24,
+   "end": 17.36,
+   "score": 1.0
+  },
+  {
+   "word": "encore",
+   "start": 17.36,
+   "end": 17.56,
+   "score": 1.0
+  },
+  {
+   "word": "tiré",
+   "start": 17.56,
+   "end": 17.84,
+   "score": 1.0
+  },
+  {
+   "word": "un",
+   "start": 17.84,
+   "end": 17.96,
+   "score": 1.0
+  },
+  {
+   "word": "coup",
+   "start": 17.96,
+   "end": 18.12,
+   "score": 1.0
+  },
+  {
+   "word": "de",
+   "start": 18.12,
+   "end": 18.22,
+   "score": 1.0
+  },
+  {
+   "word": "fusil.",
+   "start": 18.22,
+   "end": 18.5,
+   "score": 0.998
+  },
+  {
+   "word": "Privé",
+   "start": 19.1,
+   "end": 19.36,
+   "score": 0.806
+  },
+  {
+   "word": "de",
+   "start": 19.36,
+   "end": 19.44,
+   "score": 1.0
+  },
+  {
+   "word": "ses",
+   "start": 19.44,
+   "end": 19.54,
+   "score": 0.939
+  },
+  {
+   "word": "chefs,",
+   "start": 19.54,
+   "end": 19.76,
+   "score": 0.988
+  },
+  {
+   "word": "l",
+   "start": 20.2,
+   "end": 20.3,
+   "score": 1.0
+  },
+  {
+   "word": "'armée",
+   "start": 20.3,
+   "end": 20.5,
+   "score": 1.0
+  },
+  {
+   "word": "prussienne",
+   "start": 20.5,
+   "end": 20.84,
+   "score": 0.998
+  },
+  {
+   "word": "ne",
+   "start": 20.84,
+   "end": 20.96,
+   "score": 1.0
+  },
+  {
+   "word": "sait",
+   "start": 20.96,
+   "end": 21.08,
+   "score": 0.999
+  },
+  {
+   "word": "plus",
+   "start": 21.08,
+   "end": 21.2,
+   "score": 1.0
+  },
+  {
+   "word": "quoi",
+   "start": 21.2,
+   "end": 21.36,
+   "score": 1.0
+  },
+  {
+   "word": "faire.",
+   "start": 21.36,
+   "end": 21.68,
+   "score": 1.0
+  },
+  {
+   "word": "Alors,",
+   "start": 22.48,
+   "end": 22.92,
+   "score": 0.999
+  },
+  {
+   "word": "Davout",
+   "start": 22.92,
+   "end": 23.36,
+   "score": 1.0
+  },
+  {
+   "word": "fait",
+   "start": 23.36,
+   "end": 23.5,
+   "score": 1.0
+  },
+  {
+   "word": "un",
+   "start": 23.5,
+   "end": 23.64,
+   "score": 1.0
+  },
+  {
+   "word": "pari.",
+   "start": 23.64,
+   "end": 23.88,
+   "score": 0.998
+  }
+ ]
+}
