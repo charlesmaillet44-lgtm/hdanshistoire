@@ -15,8 +15,11 @@ Toujours répondre **en français**.
 
 ## Règles à respecter
 - Prompts d'images : commencer par « Crée une image : », écrire le prompt en anglais, reprendre le bloc de style commun. Fournir un .docx ou un .pdf, car l'utilisateur ne peut pas ouvrir les .md.
-- Gemini refuse les scènes violentes (exemple : avions qui attaquent des soldats). Il faut alors scinder la scène en plans moins explicites. Il refuse aussi les prompts avec des pièces jointes (« can't edit images ») : écrire un prompt sans référence.
-- **Aucun symbole nazi** à l'image (risque de démonétisation). Les aigles et les croix gammées sont à effacer ou à cadrer hors champ.
+- Gemini refuse les scènes violentes (exemple : avions qui attaquent des soldats). Il faut alors scinder la scène en plans moins explicites.
+- Gemini accepte les pièces jointes : joindre la fiche d'un personnage (indiquer « **Joindre :** P1 » au-dessus du prompt) pour garder le même visage d'une image à l'autre.
+- Personnages historiques : écrire leur nom dans le prompt Gemini (par exemple « General Charles de Gaulle »), en plus de la description physique, pour un visage plus ressemblant.
+- Cartes : fournir à l'utilisateur un prompt Gemini pour le **fond de carte** (parchemin, sans texte ni flèches), pour une carte plus personnalisée. Claude ajoute ensuite dans Remotion les zones, flèches, noms et chiffres.
+- **Aucun symbole nazi** à l'image (risque de démonétisation). Les aigles et les croix gammées sont à effacer ou à cadrer hors champ. Ne jamais écrire « swastika » ni nommer un symbole nazi dans un prompt Gemini : il refuse le prompt. Écrire seulement « no insignia, no political symbols ».
 - Musique : aucun crédit à ajouter dans la description.
 - Ne pas commiter ni pousser sans accord.
 - Avant de relancer un rendu complet pour un changement visuel, proposer un court test dédié.
