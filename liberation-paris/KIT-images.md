@@ -34,7 +34,7 @@ Ordre conseillé : les fiches d'abord (P1, P3, P5, P7), puis leurs expressions. 
 | Accroche | D1, V1, D2, D3, V2, D4 |
 | Le vrai enjeu | P9 (Roosevelt), D5, P10 (Churchill), D6, P5/P6 (de Gaulle) |
 | Paris se soulève | C1 (carte France), D7, D8, D9, D10, D11, P12 (insurgés), D12, V3, D13 |
-| 21 août | P7/P8 (Eisenhower), D14, P3/P4 (Leclerc), D15 |
+| 21 août | P7/P8 (Eisenhower), D14, P3 bis/P4 bis (Leclerc), D15 |
 | 22 août | C2 (route vers Paris), D16, D17 |
 | 24 août | D18, D19, D1 (rappel), D20, P1/P2 (Dronne) |
 | Les hommes de la Nueve | P11 (visages), C4 (Retirada), D21, D22, D23, D24, D25, D26 |
@@ -230,6 +230,44 @@ STYLE: an old military map drawn on aged warm parchment paper, clean thin black 
 No text, no letters, no place names, no numbers, no arrows, no symbols, no flags, no watermark. 16:9.
 ```
 
+## Compte 2 — fonds de carte, versions bis « carte d'état-major 1944 » (essai)
+
+**Retenu (17 décembre 2026) : les versions bis pour les 4 cartes.** V2 bis, V3 bis et V4 bis remplacent aussi V2, V3 et V4 ; V4 bis est gardé entier.
+
+Essai : le même fond de carte, mais sous l'aspect d'une vraie carte imprimée de l'époque, comme celles de l'IGN ou de l'armée britannique utilisées par les Alliés en 1944 : papier jauni, plis, quadrillage, courbes de niveau brunes, routes rouges, forêts vertes. Garde la version qui te plaît le plus, l'ancienne ou la bis. Si Gemini dessine la carte en perspective ou posée sur une table, redemande « même carte, vue parfaitement à plat, remplissant toute l'image ». S'il écrit des noms, demande « même carte, sans aucun texte ».
+
+### C1 bis — La France début août 1944 → `C1bis-carte-france.png`
+
+```
+Crée une image : A map sheet of France and its neighbours with accurate outlines: southern England at the top left, the Channel, Brittany, the Atlantic coast, the Pyrenees and northern Spain at the bottom, the Alps and northern Italy on the right, Corsica, Belgium and western Germany at the top right; main rivers (Seine, Loire, Rhône, Rhine), main roads and railways, small circles for cities, a larger circle for Paris.
+STYLE: a genuine printed military topographic map sheet from the 1940s, the kind of survey map used by the Allied armies in 1944, photographed perfectly flat from directly above and filling the whole frame: off-white printed paper slightly yellowed with age, printed in a few flat inks only (black for coastlines, borders and railways, brown contour lines and hachures for relief, blue for rivers and water with fine parallel blue lines along the coasts, green tint for forests, red and orange for main roads), a fine square grid of thin printed lines over the whole map, a thin double frame border, visible fold creases dividing the sheet into rectangles, slightly worn and rubbed folds, a few faint brown stains and light handling marks, crisp and precise cartographic linework, realistic and historical. Large calm areas so that arrows and labels can be added later. No perspective, no table, no hands, no objects on the map.
+All place names, labels and map legend omitted: no text, no letters, no numbers, no arrows, no symbols, no flags, no watermark. 16:9.
+```
+
+### C2 bis — De la Normandie à Paris → `C2bis-carte-normandie-paris.png`
+
+```
+Crée une image : A regional map sheet of north-western France with accurate outlines, from the Normandy coast and the Cotentin peninsula on the left to Paris on the right: the Channel Islands, the Seine winding from Paris to the sea, the Loire at the bottom, forests in green tint, main roads in red, railways, small circles for towns, a larger circle for Paris.
+STYLE: a genuine printed military topographic map sheet from the 1940s, the kind of survey map used by the Allied armies in 1944, photographed perfectly flat from directly above and filling the whole frame: off-white printed paper slightly yellowed with age, printed in a few flat inks only (black for coastlines, borders and railways, brown contour lines and hachures for relief, blue for rivers and water with fine parallel blue lines along the coasts, green tint for forests, red and orange for main roads), a fine square grid of thin printed lines over the whole map, a thin double frame border, visible fold creases dividing the sheet into rectangles, slightly worn and rubbed folds, a few faint brown stains and light handling marks, crisp and precise cartographic linework, realistic and historical. Large calm areas so that arrows and labels can be added later. No perspective, no table, no hands, no objects on the map.
+All place names, labels and map legend omitted: no text, no letters, no numbers, no arrows, no symbols, no flags, no watermark. 16:9.
+```
+
+### C3 bis — L'entrée dans Paris → `C3bis-carte-paris.png`
+
+```
+Crée une image : A detailed city map sheet of Paris in 1944 with accurate shapes: the winding Seine crossing the city from south-east to west with the Île de la Cité and the Île Saint-Louis, the loop of the river around Boulogne, the ring of the old fortifications and city gates, the Bois de Boulogne on the left and the Bois de Vincennes on the right in green tint, main avenues and boulevards, railway lines and stations, blocks of buildings in pale pink-grey, the southern suburbs at the bottom edge.
+STYLE: a genuine printed military topographic map sheet from the 1940s, the kind of survey map used by the Allied armies in 1944, photographed perfectly flat from directly above and filling the whole frame: off-white printed paper slightly yellowed with age, printed in a few flat inks only (black for coastlines, borders and railways, brown contour lines and hachures for relief, blue for rivers and water with fine parallel blue lines along the coasts, green tint for forests, red and orange for main roads), a fine square grid of thin printed lines over the whole map, a thin double frame border, visible fold creases dividing the sheet into rectangles, slightly worn and rubbed folds, a few faint brown stains and light handling marks, crisp and precise cartographic linework, realistic and historical. Large calm areas so that arrows and labels can be added later. No perspective, no table, no hands, no objects on the map.
+All place names, labels and map legend omitted: no text, no letters, no numbers, no arrows, no symbols, no flags, no watermark. 16:9.
+```
+
+### C4 bis — La Retirada : de la Catalogne au Roussillon → `C4bis-carte-retirada.png`
+
+```
+Crée une image : A regional map sheet of the eastern Pyrenees with accurate outlines: Catalonia in the south with the coast down to Barcelona, the Pyrenees mountains across the middle drawn with brown contour lines and hachures, the dotted Franco-Spanish border along the ridge, the French Roussillon plain with its coastal lagoons and long Mediterranean beaches in the north, main roads in red, railways, small circles for towns.
+STYLE: a genuine printed military topographic map sheet from the 1940s, the kind of survey map used by the Allied armies in 1944, photographed perfectly flat from directly above and filling the whole frame: off-white printed paper slightly yellowed with age, printed in a few flat inks only (black for coastlines, borders and railways, brown contour lines and hachures for relief, blue for rivers and water with fine parallel blue lines along the coasts, green tint for forests, red and orange for main roads), a fine square grid of thin printed lines over the whole map, a thin double frame border, visible fold creases dividing the sheet into rectangles, slightly worn and rubbed folds, a few faint brown stains and light handling marks, crisp and precise cartographic linework, realistic and historical. Large calm areas so that arrows and labels can be added later. No perspective, no table, no hands, no objects on the map.
+All place names, labels and map legend omitted: no text, no letters, no numbers, no arrows, no symbols, no flags, no watermark. 16:9.
+```
+
 ## Compte 2 — décors et scènes
 
 ### Accroche
@@ -410,10 +448,10 @@ No text, no letters, no insignia, no political symbols, no watermark. 16:9, wide
 
 ### D20 — Le soir : Leclerc appelle Dronne → `D20-leclerc-dronne.png`
 
-**Joindre :** P1 et P3
+**Joindre :** P1 et P3 bis
 
 ```
-Crée une image : Using the attached character image(s) as the exact reference for the faces, uniforms and drawing style. Dusk on a suburban road south of Paris, 24 August 1944: General Philippe Leclerc de Hauteclocque, a tall, thin French general, August 1944, about forty-two, lean face, thin moustache, piercing eyes, very upright posture. He wears a French general's kepi with gold oak-leaf embroidery, an American-made khaki field jacket, khaki trousers, leather gaiters, and always holds a simple wooden walking cane (his distinctive sign), pointing his cane toward the north where Paris is; facing him, Captain Raymond Dronne, a French infantry captain of the Free French armoured division, August 1944, about thirty-six, sturdy build, a thick full dark beard (his distinctive sign), bushy eyebrows, warm but tough eyes. He wears an American-made olive drab M1 steel helmet, an olive drab field jacket with sleeves rolled up, khaki trousers, canvas gaiters, a small Cross of Lorraine patch on the shoulder, listening and nodding; half-tracks waiting behind them, the sky turning orange.
+Crée une image : Using the attached character image(s) as the exact reference for the faces, uniforms and drawing style. Dusk on a suburban road south of Paris, 24 August 1944: General Philippe Leclerc de Hauteclocque, a tall, wiry French general, August 1944, aged forty-two, sharp angular face, hollow cheeks, deeply sun-tanned skin, thin straight moustache, narrow intense eyes. He wears a French general's kepi with three stars, an American olive-drab tanker field jacket with a zipper, olive-drab trousers, brown leather boots, and holds a simple wooden walking cane (his distinctive sign), pointing his cane toward the north where Paris is; facing him, Captain Raymond Dronne, a French infantry captain of the Free French armoured division, August 1944, about thirty-six, sturdy build, a thick full dark beard (his distinctive sign), bushy eyebrows, warm but tough eyes. He wears an American-made olive drab M1 steel helmet, an olive drab field jacket with sleeves rolled up, khaki trousers, canvas gaiters, a small Cross of Lorraine patch on the shoulder, listening and nodding; half-tracks waiting behind them, the sky turning orange.
 STYLE: Franco-Belgian "ligne claire" comic illustration, clean uniform black ink outlines, flat colors, one single hard-edged cel-shadow tone per color, light coming from the upper left, muted and slightly desaturated palette (steel grey, sepia, warm parchment, olive drab, slate blue, brick red), serious and dignified mood, semi-realistic proportions, no gradients, no texture noise.
 No text, no letters, no other symbol than the Cross of Lorraine, no watermark. 16:9, wide cinematic framing.
 ```
@@ -512,10 +550,10 @@ No text, no letters, no other symbol than the Cross of Lorraine, no watermark. 1
 
 ### D31 — La reddition à la préfecture → `D31-reddition.png`
 
-**Joindre :** P3
+**Joindre :** P3 bis
 
 ```
-Crée une image : Using the attached character image(s) as the exact reference for the faces, uniforms and drawing style. A dim office in a Paris government building, afternoon of 25 August 1944: General Dietrich von Choltitz, a stout German general in a plain grey uniform with no insignia at all, seated, signing a document at a table; standing opposite him, General Philippe Leclerc de Hauteclocque, a tall, thin French general, August 1944, about forty-two, lean face, thin moustache, piercing eyes, very upright posture. He wears a French general's kepi with gold oak-leaf embroidery, an American-made khaki field jacket, khaki trousers, leather gaiters, and always holds a simple wooden walking cane (his distinctive sign); French officers watching. Cold light on the German, warm light on the French. Calm, historic moment.
+Crée une image : Using the attached character image(s) as the exact reference for the faces, uniforms and drawing style. A dim office in a Paris government building, afternoon of 25 August 1944: General Dietrich von Choltitz, a stout German general in a plain grey uniform with no insignia at all, seated, signing a document at a table; standing opposite him, General Philippe Leclerc de Hauteclocque, a tall, wiry French general, August 1944, aged forty-two, sharp angular face, hollow cheeks, deeply sun-tanned skin, thin straight moustache, narrow intense eyes. He wears a French general's kepi with three stars, an American olive-drab tanker field jacket with a zipper, olive-drab trousers, brown leather boots, and holds a simple wooden walking cane (his distinctive sign); French officers watching. Cold light on the German, warm light on the French. Calm, historic moment.
 STYLE: Franco-Belgian "ligne claire" comic illustration, clean uniform black ink outlines, flat colors, one single hard-edged cel-shadow tone per color, light coming from the upper left, muted and slightly desaturated palette (steel grey, sepia, warm parchment, olive drab, slate blue, brick red), serious and dignified mood, semi-realistic proportions, no gradients, no texture noise.
 No text, no letters, no insignia on the German uniform, no watermark. 16:9, wide cinematic framing.
 ```
@@ -598,6 +636,14 @@ The huge bell swings slowly back and forth, the ropes and beams vibrate, dust fa
 
 ```
 The flower-covered tanks roll slowly forward through the cheering crowd, flags wave, people throw flowers, keep the exact flat-color comic illustration style and outlines, no text.
+```
+
+### V6 bis → `V6bis-foule.mp4` (image de départ : D30)
+
+Le premier essai était trop « unanime » : toute la foule levait les bras et lançait drapeaux et fleurs au même instant. Ce prompt demande des réactions variées et décalées.
+
+```
+The flower-covered tanks roll slowly forward through the crowd. Every person reacts differently and at a different moment, never in sync: some wave small French flags from side to side, some clap, a woman hugs a soldier, a child is lifted onto a man's shoulders, an old man stands still and wipes his eyes, people at the windows wave handkerchiefs. Only a few flowers are tossed one at a time toward the tanks; the flags stay in people's hands, nothing is thrown in the air all at once. Natural, joyful, varied movements, a steady slow pace from start to end. Keep the exact flat-color comic illustration style, outlines and colors of the image, no new characters, no text.
 ```
 
 ## M'envoyer les fichiers
