@@ -1,0 +1,536 @@
+{
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 6.54,
+   "text": "Le 24 décembre au soir, particulièrement en Flandre et face aux Britanniques, des lanternes apparaissent sur les parapets allemands.",
+   "words": [
+    {
+     "word": "Le",
+     "start": 0.0,
+     "end": 0.88,
+     "score": 0.957
+    },
+    {
+     "word": "24",
+     "start": 0.88,
+     "end": 1.16,
+     "score": 0.999
+    },
+    {
+     "word": "décembre",
+     "start": 1.16,
+     "end": 1.54,
+     "score": 0.999
+    },
+    {
+     "word": "au",
+     "start": 1.54,
+     "end": 1.62,
+     "score": 0.948
+    },
+    {
+     "word": "soir,",
+     "start": 1.62,
+     "end": 1.88,
+     "score": 0.999
+    },
+    {
+     "word": "particulièrement",
+     "start": 2.12,
+     "end": 2.84,
+     "score": 0.997
+    },
+    {
+     "word": "en",
+     "start": 2.84,
+     "end": 3.02,
+     "score": 1.0
+    },
+    {
+     "word": "Flandre",
+     "start": 3.02,
+     "end": 3.38,
+     "score": 0.984
+    },
+    {
+     "word": "et",
+     "start": 3.38,
+     "end": 3.52,
+     "score": 0.975
+    },
+    {
+     "word": "face",
+     "start": 3.52,
+     "end": 3.74,
+     "score": 0.999
+    },
+    {
+     "word": "aux",
+     "start": 3.74,
+     "end": 3.82,
+     "score": 0.994
+    },
+    {
+     "word": "Britanniques,",
+     "start": 3.82,
+     "end": 4.3,
+     "score": 0.916
+    },
+    {
+     "word": "des",
+     "start": 4.76,
+     "end": 4.94,
+     "score": 0.999
+    },
+    {
+     "word": "lanternes",
+     "start": 4.94,
+     "end": 5.4,
+     "score": 1.0
+    },
+    {
+     "word": "apparaissent",
+     "start": 5.4,
+     "end": 5.68,
+     "score": 0.999
+    },
+    {
+     "word": "sur",
+     "start": 5.68,
+     "end": 5.8,
+     "score": 0.998
+    },
+    {
+     "word": "les",
+     "start": 5.8,
+     "end": 5.9,
+     "score": 0.999
+    },
+    {
+     "word": "parapets",
+     "start": 5.9,
+     "end": 6.3,
+     "score": 0.969
+    },
+    {
+     "word": "allemands.",
+     "start": 6.3,
+     "end": 6.54,
+     "score": 0.993
+    }
+   ]
+  },
+  {
+   "start": 6.88,
+   "end": 13.54,
+   "text": "Les sapins sont allumés et on chante. Les Britanniques répondent par leur chant de Noël. On s'interpelle d'une tranchée à l'autre.",
+   "words": [
+    {
+     "word": "Les",
+     "start": 6.88,
+     "end": 7.32,
+     "score": 0.99
+    },
+    {
+     "word": "sapins",
+     "start": 7.32,
+     "end": 7.56,
+     "score": 0.999
+    },
+    {
+     "word": "sont",
+     "start": 7.56,
+     "end": 7.72,
+     "score": 1.0
+    },
+    {
+     "word": "allumés",
+     "start": 7.72,
+     "end": 8.08,
+     "score": 1.0
+    },
+    {
+     "word": "et",
+     "start": 8.08,
+     "end": 8.3,
+     "score": 0.983
+    },
+    {
+     "word": "on",
+     "start": 8.3,
+     "end": 8.44,
+     "score": 0.999
+    },
+    {
+     "word": "chante.",
+     "start": 8.44,
+     "end": 8.78,
+     "score": 0.999
+    },
+    {
+     "word": "Les",
+     "start": 9.16,
+     "end": 9.54,
+     "score": 0.999
+    },
+    {
+     "word": "Britanniques",
+     "start": 9.54,
+     "end": 10.06,
+     "score": 0.985
+    },
+    {
+     "word": "répondent",
+     "start": 10.06,
+     "end": 10.56,
+     "score": 0.999
+    },
+    {
+     "word": "par",
+     "start": 10.56,
+     "end": 10.68,
+     "score": 0.998
+    },
+    {
+     "word": "leur",
+     "start": 10.68,
+     "end": 10.82,
+     "score": 0.872
+    },
+    {
+     "word": "chant",
+     "start": 10.82,
+     "end": 11.0,
+     "score": 0.982
+    },
+    {
+     "word": "de",
+     "start": 11.0,
+     "end": 11.1,
+     "score": 0.999
+    },
+    {
+     "word": "Noël.",
+     "start": 11.1,
+     "end": 11.38,
+     "score": 0.996
+    },
+    {
+     "word": "On",
+     "start": 11.68,
+     "end": 12.14,
+     "score": 0.999
+    },
+    {
+     "word": "s",
+     "start": 12.14,
+     "end": 12.26,
+     "score": 1.0
+    },
+    {
+     "word": "'interpelle",
+     "start": 12.26,
+     "end": 12.68,
+     "score": 0.999
+    },
+    {
+     "word": "d",
+     "start": 12.68,
+     "end": 12.78,
+     "score": 1.0
+    },
+    {
+     "word": "'une",
+     "start": 12.78,
+     "end": 12.86,
+     "score": 0.999
+    },
+    {
+     "word": "tranchée",
+     "start": 12.86,
+     "end": 13.24,
+     "score": 0.992
+    },
+    {
+     "word": "à",
+     "start": 13.24,
+     "end": 13.3,
+     "score": 1.0
+    },
+    {
+     "word": "l",
+     "start": 13.3,
+     "end": 13.36,
+     "score": 0.999
+    },
+    {
+     "word": "'autre.",
+     "start": 13.36,
+     "end": 13.54,
+     "score": 1.0
+    }
+   ]
+  }
+ ],
+ "word_segments": [
+  {
+   "word": "Le",
+   "start": 0.0,
+   "end": 0.88,
+   "score": 0.957
+  },
+  {
+   "word": "24",
+   "start": 0.88,
+   "end": 1.16,
+   "score": 0.999
+  },
+  {
+   "word": "décembre",
+   "start": 1.16,
+   "end": 1.54,
+   "score": 0.999
+  },
+  {
+   "word": "au",
+   "start": 1.54,
+   "end": 1.62,
+   "score": 0.948
+  },
+  {
+   "word": "soir,",
+   "start": 1.62,
+   "end": 1.88,
+   "score": 0.999
+  },
+  {
+   "word": "particulièrement",
+   "start": 2.12,
+   "end": 2.84,
+   "score": 0.997
+  },
+  {
+   "word": "en",
+   "start": 2.84,
+   "end": 3.02,
+   "score": 1.0
+  },
+  {
+   "word": "Flandre",
+   "start": 3.02,
+   "end": 3.38,
+   "score": 0.984
+  },
+  {
+   "word": "et",
+   "start": 3.38,
+   "end": 3.52,
+   "score": 0.975
+  },
+  {
+   "word": "face",
+   "start": 3.52,
+   "end": 3.74,
+   "score": 0.999
+  },
+  {
+   "word": "aux",
+   "start": 3.74,
+   "end": 3.82,
+   "score": 0.994
+  },
+  {
+   "word": "Britanniques,",
+   "start": 3.82,
+   "end": 4.3,
+   "score": 0.916
+  },
+  {
+   "word": "des",
+   "start": 4.76,
+   "end": 4.94,
+   "score": 0.999
+  },
+  {
+   "word": "lanternes",
+   "start": 4.94,
+   "end": 5.4,
+   "score": 1.0
+  },
+  {
+   "word": "apparaissent",
+   "start": 5.4,
+   "end": 5.68,
+   "score": 0.999
+  },
+  {
+   "word": "sur",
+   "start": 5.68,
+   "end": 5.8,
+   "score": 0.998
+  },
+  {
+   "word": "les",
+   "start": 5.8,
+   "end": 5.9,
+   "score": 0.999
+  },
+  {
+   "word": "parapets",
+   "start": 5.9,
+   "end": 6.3,
+   "score": 0.969
+  },
+  {
+   "word": "allemands.",
+   "start": 6.3,
+   "end": 6.54,
+   "score": 0.993
+  },
+  {
+   "word": "Les",
+   "start": 6.88,
+   "end": 7.32,
+   "score": 0.99
+  },
+  {
+   "word": "sapins",
+   "start": 7.32,
+   "end": 7.56,
+   "score": 0.999
+  },
+  {
+   "word": "sont",
+   "start": 7.56,
+   "end": 7.72,
+   "score": 1.0
+  },
+  {
+   "word": "allumés",
+   "start": 7.72,
+   "end": 8.08,
+   "score": 1.0
+  },
+  {
+   "word": "et",
+   "start": 8.08,
+   "end": 8.3,
+   "score": 0.983
+  },
+  {
+   "word": "on",
+   "start": 8.3,
+   "end": 8.44,
+   "score": 0.999
+  },
+  {
+   "word": "chante.",
+   "start": 8.44,
+   "end": 8.78,
+   "score": 0.999
+  },
+  {
+   "word": "Les",
+   "start": 9.16,
+   "end": 9.54,
+   "score": 0.999
+  },
+  {
+   "word": "Britanniques",
+   "start": 9.54,
+   "end": 10.06,
+   "score": 0.985
+  },
+  {
+   "word": "répondent",
+   "start": 10.06,
+   "end": 10.56,
+   "score": 0.999
+  },
+  {
+   "word": "par",
+   "start": 10.56,
+   "end": 10.68,
+   "score": 0.998
+  },
+  {
+   "word": "leur",
+   "start": 10.68,
+   "end": 10.82,
+   "score": 0.872
+  },
+  {
+   "word": "chant",
+   "start": 10.82,
+   "end": 11.0,
+   "score": 0.982
+  },
+  {
+   "word": "de",
+   "start": 11.0,
+   "end": 11.1,
+   "score": 0.999
+  },
+  {
+   "word": "Noël.",
+   "start": 11.1,
+   "end": 11.38,
+   "score": 0.996
+  },
+  {
+   "word": "On",
+   "start": 11.68,
+   "end": 12.14,
+   "score": 0.999
+  },
+  {
+   "word": "s",
+   "start": 12.14,
+   "end": 12.26,
+   "score": 1.0
+  },
+  {
+   "word": "'interpelle",
+   "start": 12.26,
+   "end": 12.68,
+   "score": 0.999
+  },
+  {
+   "word": "d",
+   "start": 12.68,
+   "end": 12.78,
+   "score": 1.0
+  },
+  {
+   "word": "'une",
+   "start": 12.78,
+   "end": 12.86,
+   "score": 0.999
+  },
+  {
+   "word": "tranchée",
+   "start": 12.86,
+   "end": 13.24,
+   "score": 0.992
+  },
+  {
+   "word": "à",
+   "start": 13.24,
+   "end": 13.3,
+   "score": 1.0
+  },
+  {
+   "word": "l",
+   "start": 13.3,
+   "end": 13.36,
+   "score": 0.999
+  },
+  {
+   "word": "'autre.",
+   "start": 13.36,
+   "end": 13.54,
+   "score": 1.0
+  }
+ ]
+}

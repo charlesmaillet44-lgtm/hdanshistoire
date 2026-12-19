@@ -20,3 +20,12 @@ public/bir-hakeim/voix-v3.wav
 public/bir-hakeim/voix-v4.wav
 bir-hakeim/voix-v3/N*.wav
 bir-hakeim/voix-v3/voix-v4-sauvegarde.*
+fw-env/
+
+# Trêve de Noël : seule la voix finale (voix-v3.wav) est versionnée.
+public/treve-noel-1914/voix-v1.wav
+public/treve-noel-1914/voix-v2.wav
+treve-noel-1914/voix*/*.wav
+treve-noel-1914/voix*/norm/
+treve-noel-1914/voix*/*-complete.mp3
+treve-noel-1914/tests/

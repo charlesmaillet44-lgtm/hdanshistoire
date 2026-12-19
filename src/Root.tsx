@@ -1,6 +1,7 @@
 import { Composition, Still } from "remotion";
 import { BirHakeim, DUREE_TOTALE } from "./bir-hakeim/BirHakeim";
 import { BirHakeimTest } from "./bir-hakeim/BirHakeimTest";
+import { TreveNoel, DUREE_TOTALE as DUREE_TREVE } from "./treve-noel-1914/TreveNoel";
 import { Miniature } from "./bir-hakeim/Miniature";
 import { Banniere, BannierePersonnages, Profil } from "./bir-hakeim/Chaine";
 
@@ -11,6 +12,14 @@ export const RemotionRoot: React.FC = () => {
         id="BirHakeim"
         component={BirHakeim}
         durationInFrames={Math.ceil(DUREE_TOTALE * 24)}
+        fps={24}
+        width={1920}
+        height={1080}
+      />
+      <Composition
+        id="TreveNoel"
+        component={TreveNoel}
+        durationInFrames={Math.ceil(DUREE_TREVE * 24)}
         fps={24}
         width={1920}
         height={1080}

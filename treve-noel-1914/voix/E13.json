@@ -1,0 +1,598 @@
+{
+ "segments": [
+  {
+   "start": 0.5799999999999987,
+   "end": 5.68,
+   "text": "Le 17 décembre 2015, 100 ans presque jour pour jour après les fraternisations qu'il avait racontées,",
+   "words": [
+    {
+     "word": "Le",
+     "start": 0.58,
+     "end": 1.02,
+     "score": 0.985
+    },
+    {
+     "word": "17",
+     "start": 1.02,
+     "end": 1.24,
+     "score": 0.999
+    },
+    {
+     "word": "décembre",
+     "start": 1.24,
+     "end": 1.68,
+     "score": 1.0
+    },
+    {
+     "word": "2015,",
+     "start": 1.68,
+     "end": 2.24,
+     "score": 0.999
+    },
+    {
+     "word": "100",
+     "start": 2.68,
+     "end": 2.9,
+     "score": 0.401
+    },
+    {
+     "word": "ans",
+     "start": 2.9,
+     "end": 3.0,
+     "score": 0.998
+    },
+    {
+     "word": "presque",
+     "start": 3.0,
+     "end": 3.24,
+     "score": 0.979
+    },
+    {
+     "word": "jour",
+     "start": 3.24,
+     "end": 3.48,
+     "score": 0.994
+    },
+    {
+     "word": "pour",
+     "start": 3.48,
+     "end": 3.66,
+     "score": 1.0
+    },
+    {
+     "word": "jour",
+     "start": 3.66,
+     "end": 3.84,
+     "score": 1.0
+    },
+    {
+     "word": "après",
+     "start": 3.84,
+     "end": 4.1,
+     "score": 0.992
+    },
+    {
+     "word": "les",
+     "start": 4.1,
+     "end": 4.24,
+     "score": 1.0
+    },
+    {
+     "word": "fraternisations",
+     "start": 4.24,
+     "end": 4.92,
+     "score": 0.975
+    },
+    {
+     "word": "qu",
+     "start": 4.92,
+     "end": 5.04,
+     "score": 0.999
+    },
+    {
+     "word": "'il",
+     "start": 5.04,
+     "end": 5.12,
+     "score": 1.0
+    },
+    {
+     "word": "avait",
+     "start": 5.12,
+     "end": 5.26,
+     "score": 1.0
+    },
+    {
+     "word": "racontées,",
+     "start": 5.26,
+     "end": 5.68,
+     "score": 0.996
+    }
+   ]
+  },
+  {
+   "start": 6.08,
+   "end": 9.54,
+   "text": "un monument est inauguré à Neuville-Saint-Vaste, en présence de son petit-fils.",
+   "words": [
+    {
+     "word": "un",
+     "start": 6.08,
+     "end": 6.4,
+     "score": 0.999
+    },
+    {
+     "word": "monument",
+     "start": 6.4,
+     "end": 6.66,
+     "score": 1.0
+    },
+    {
+     "word": "est",
+     "start": 6.66,
+     "end": 6.84,
+     "score": 1.0
+    },
+    {
+     "word": "inauguré",
+     "start": 6.84,
+     "end": 7.3,
+     "score": 1.0
+    },
+    {
+     "word": "à",
+     "start": 7.3,
+     "end": 7.4,
+     "score": 1.0
+    },
+    {
+     "word": "Neuville",
+     "start": 7.4,
+     "end": 7.66,
+     "score": 0.986
+    },
+    {
+     "word": "-Saint",
+     "start": 7.66,
+     "end": 7.86,
+     "score": 0.946
+    },
+    {
+     "word": "-Vaste,",
+     "start": 7.86,
+     "end": 8.12,
+     "score": 0.881
+    },
+    {
+     "word": "en",
+     "start": 8.3,
+     "end": 8.42,
+     "score": 1.0
+    },
+    {
+     "word": "présence",
+     "start": 8.42,
+     "end": 8.78,
+     "score": 1.0
+    },
+    {
+     "word": "de",
+     "start": 8.78,
+     "end": 8.88,
+     "score": 1.0
+    },
+    {
+     "word": "son",
+     "start": 8.88,
+     "end": 9.0,
+     "score": 1.0
+    },
+    {
+     "word": "petit",
+     "start": 9.0,
+     "end": 9.22,
+     "score": 1.0
+    },
+    {
+     "word": "-fils.",
+     "start": 9.22,
+     "end": 9.54,
+     "score": 0.998
+    }
+   ]
+  },
+  {
+   "start": 9.88,
+   "end": 12.06,
+   "text": "Il est dédié aux fraternisations de la Grande Guerre.",
+   "words": [
+    {
+     "word": "Il",
+     "start": 9.88,
+     "end": 10.32,
+     "score": 1.0
+    },
+    {
+     "word": "est",
+     "start": 10.32,
+     "end": 10.42,
+     "score": 1.0
+    },
+    {
+     "word": "dédié",
+     "start": 10.42,
+     "end": 10.68,
+     "score": 1.0
+    },
+    {
+     "word": "aux",
+     "start": 10.68,
+     "end": 10.74,
+     "score": 1.0
+    },
+    {
+     "word": "fraternisations",
+     "start": 10.74,
+     "end": 11.34,
+     "score": 0.889
+    },
+    {
+     "word": "de",
+     "start": 11.34,
+     "end": 11.42,
+     "score": 1.0
+    },
+    {
+     "word": "la",
+     "start": 11.42,
+     "end": 11.52,
+     "score": 1.0
+    },
+    {
+     "word": "Grande",
+     "start": 11.52,
+     "end": 11.68,
+     "score": 0.923
+    },
+    {
+     "word": "Guerre.",
+     "start": 11.68,
+     "end": 12.06,
+     "score": 0.995
+    }
+   ]
+  },
+  {
+   "start": 12.3,
+   "end": 14.3,
+   "text": "Le vœu du tonnelier a été exaucé.",
+   "words": [
+    {
+     "word": "Le",
+     "start": 12.3,
+     "end": 12.72,
+     "score": 0.999
+    },
+    {
+     "word": "vœu",
+     "start": 12.72,
+     "end": 12.88,
+     "score": 0.968
+    },
+    {
+     "word": "du",
+     "start": 12.88,
+     "end": 13.0,
+     "score": 1.0
+    },
+    {
+     "word": "tonnelier",
+     "start": 13.0,
+     "end": 13.42,
+     "score": 0.917
+    },
+    {
+     "word": "a",
+     "start": 13.42,
+     "end": 13.62,
+     "score": 1.0
+    },
+    {
+     "word": "été",
+     "start": 13.62,
+     "end": 13.82,
+     "score": 1.0
+    },
+    {
+     "word": "exaucé.",
+     "start": 13.82,
+     "end": 14.3,
+     "score": 0.993
+    }
+   ]
+  }
+ ],
+ "word_segments": [
+  {
+   "word": "Le",
+   "start": 0.58,
+   "end": 1.02,
+   "score": 0.985
+  },
+  {
+   "word": "17",
+   "start": 1.02,
+   "end": 1.24,
+   "score": 0.999
+  },
+  {
+   "word": "décembre",
+   "start": 1.24,
+   "end": 1.68,
+   "score": 1.0
+  },
+  {
+   "word": "2015,",
+   "start": 1.68,
+   "end": 2.24,
+   "score": 0.999
+  },
+  {
+   "word": "100",
+   "start": 2.68,
+   "end": 2.9,
+   "score": 0.401
+  },
+  {
+   "word": "ans",
+   "start": 2.9,
+   "end": 3.0,
+   "score": 0.998
+  },
+  {
+   "word": "presque",
+   "start": 3.0,
+   "end": 3.24,
+   "score": 0.979
+  },
+  {
+   "word": "jour",
+   "start": 3.24,
+   "end": 3.48,
+   "score": 0.994
+  },
+  {
+   "word": "pour",
+   "start": 3.48,
+   "end": 3.66,
+   "score": 1.0
+  },
+  {
+   "word": "jour",
+   "start": 3.66,
+   "end": 3.84,
+   "score": 1.0
+  },
+  {
+   "word": "après",
+   "start": 3.84,
+   "end": 4.1,
+   "score": 0.992
+  },
+  {
+   "word": "les",
+   "start": 4.1,
+   "end": 4.24,
+   "score": 1.0
+  },
+  {
+   "word": "fraternisations",
+   "start": 4.24,
+   "end": 4.92,
+   "score": 0.975
+  },
+  {
+   "word": "qu",
+   "start": 4.92,
+   "end": 5.04,
+   "score": 0.999
+  },
+  {
+   "word": "'il",
+   "start": 5.04,
+   "end": 5.12,
+   "score": 1.0
+  },
+  {
+   "word": "avait",
+   "start": 5.12,
+   "end": 5.26,
+   "score": 1.0
+  },
+  {
+   "word": "racontées,",
+   "start": 5.26,
+   "end": 5.68,
+   "score": 0.996
+  },
+  {
+   "word": "un",
+   "start": 6.08,
+   "end": 6.4,
+   "score": 0.999
+  },
+  {
+   "word": "monument",
+   "start": 6.4,
+   "end": 6.66,
+   "score": 1.0
+  },
+  {
+   "word": "est",
+   "start": 6.66,
+   "end": 6.84,
+   "score": 1.0
+  },
+  {
+   "word": "inauguré",
+   "start": 6.84,
+   "end": 7.3,
+   "score": 1.0
+  },
+  {
+   "word": "à",
+   "start": 7.3,
+   "end": 7.4,
+   "score": 1.0
+  },
+  {
+   "word": "Neuville",
+   "start": 7.4,
+   "end": 7.66,
+   "score": 0.986
+  },
+  {
+   "word": "-Saint",
+   "start": 7.66,
+   "end": 7.86,
+   "score": 0.946
+  },
+  {
+   "word": "-Vaste,",
+   "start": 7.86,
+   "end": 8.12,
+   "score": 0.881
+  },
+  {
+   "word": "en",
+   "start": 8.3,
+   "end": 8.42,
+   "score": 1.0
+  },
+  {
+   "word": "présence",
+   "start": 8.42,
+   "end": 8.78,
+   "score": 1.0
+  },
+  {
+   "word": "de",
+   "start": 8.78,
+   "end": 8.88,
+   "score": 1.0
+  },
+  {
+   "word": "son",
+   "start": 8.88,
+   "end": 9.0,
+   "score": 1.0
+  },
+  {
+   "word": "petit",
+   "start": 9.0,
+   "end": 9.22,
+   "score": 1.0
+  },
+  {
+   "word": "-fils.",
+   "start": 9.22,
+   "end": 9.54,
+   "score": 0.998
+  },
+  {
+   "word": "Il",
+   "start": 9.88,
+   "end": 10.32,
+   "score": 1.0
+  },
+  {
+   "word": "est",
+   "start": 10.32,
+   "end": 10.42,
+   "score": 1.0
+  },
+  {
+   "word": "dédié",
+   "start": 10.42,
+   "end": 10.68,
+   "score": 1.0
+  },
+  {
+   "word": "aux",
+   "start": 10.68,
+   "end": 10.74,
+   "score": 1.0
+  },
+  {
+   "word": "fraternisations",
+   "start": 10.74,
+   "end": 11.34,
+   "score": 0.889
+  },
+  {
+   "word": "de",
+   "start": 11.34,
+   "end": 11.42,
+   "score": 1.0
+  },
+  {
+   "word": "la",
+   "start": 11.42,
+   "end": 11.52,
+   "score": 1.0
+  },
+  {
+   "word": "Grande",
+   "start": 11.52,
+   "end": 11.68,
+   "score": 0.923
+  },
+  {
+   "word": "Guerre.",
+   "start": 11.68,
+   "end": 12.06,
+   "score": 0.995
+  },
+  {
+   "word": "Le",
+   "start": 12.3,
+   "end": 12.72,
+   "score": 0.999
+  },
+  {
+   "word": "vœu",
+   "start": 12.72,
+   "end": 12.88,
+   "score": 0.968
+  },
+  {
+   "word": "du",
+   "start": 12.88,
+   "end": 13.0,
+   "score": 1.0
+  },
+  {
+   "word": "tonnelier",
+   "start": 13.0,
+   "end": 13.42,
+   "score": 0.917
+  },
+  {
+   "word": "a",
+   "start": 13.42,
+   "end": 13.62,
+   "score": 1.0
+  },
+  {
+   "word": "été",
+   "start": 13.62,
+   "end": 13.82,
+   "score": 1.0
+  },
+  {
+   "word": "exaucé.",
+   "start": 13.82,
+   "end": 14.3,
+   "score": 0.993
+  }
+ ]
+}

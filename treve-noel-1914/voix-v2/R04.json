@@ -1,0 +1,996 @@
+{
+ "segments": [
+  {
+   "start": 0.8199999999999992,
+   "end": 5.02,
+   "text": "Puis, les deux armées essayent de se contourner, toujours plus au nord, jusqu'à la mer.",
+   "words": [
+    {
+     "word": "Puis,",
+     "start": 0.82,
+     "end": 1.28,
+     "score": 0.935
+    },
+    {
+     "word": "les",
+     "start": 1.52,
+     "end": 1.76,
+     "score": 0.999
+    },
+    {
+     "word": "deux",
+     "start": 1.76,
+     "end": 1.88,
+     "score": 0.993
+    },
+    {
+     "word": "armées",
+     "start": 1.88,
+     "end": 2.2,
+     "score": 0.998
+    },
+    {
+     "word": "essayent",
+     "start": 2.2,
+     "end": 2.56,
+     "score": 0.945
+    },
+    {
+     "word": "de",
+     "start": 2.56,
+     "end": 2.64,
+     "score": 0.999
+    },
+    {
+     "word": "se",
+     "start": 2.64,
+     "end": 2.76,
+     "score": 0.998
+    },
+    {
+     "word": "contourner,",
+     "start": 2.76,
+     "end": 3.2,
+     "score": 1.0
+    },
+    {
+     "word": "toujours",
+     "start": 3.34,
+     "end": 3.6,
+     "score": 1.0
+    },
+    {
+     "word": "plus",
+     "start": 3.6,
+     "end": 3.8,
+     "score": 1.0
+    },
+    {
+     "word": "au",
+     "start": 3.8,
+     "end": 3.98,
+     "score": 0.999
+    },
+    {
+     "word": "nord,",
+     "start": 3.98,
+     "end": 4.18,
+     "score": 0.95
+    },
+    {
+     "word": "jusqu",
+     "start": 4.42,
+     "end": 4.54,
+     "score": 0.998
+    },
+    {
+     "word": "'à",
+     "start": 4.54,
+     "end": 4.7,
+     "score": 1.0
+    },
+    {
+     "word": "la",
+     "start": 4.7,
+     "end": 4.8,
+     "score": 0.998
+    },
+    {
+     "word": "mer.",
+     "start": 4.8,
+     "end": 5.02,
+     "score": 0.998
+    }
+   ]
+  },
+  {
+   "start": 5.56,
+   "end": 7.9,
+   "text": "A l'automne, plus personne ne peut avancer.",
+   "words": [
+    {
+     "word": "A",
+     "start": 5.56,
+     "end": 5.9,
+     "score": 0.667
+    },
+    {
+     "word": "l",
+     "start": 5.9,
+     "end": 6.0,
+     "score": 1.0
+    },
+    {
+     "word": "'automne,",
+     "start": 6.0,
+     "end": 6.32,
+     "score": 1.0
+    },
+    {
+     "word": "plus",
+     "start": 6.52,
+     "end": 6.82,
+     "score": 0.999
+    },
+    {
+     "word": "personne",
+     "start": 6.82,
+     "end": 7.18,
+     "score": 1.0
+    },
+    {
+     "word": "ne",
+     "start": 7.18,
+     "end": 7.36,
+     "score": 1.0
+    },
+    {
+     "word": "peut",
+     "start": 7.36,
+     "end": 7.5,
+     "score": 0.999
+    },
+    {
+     "word": "avancer.",
+     "start": 7.5,
+     "end": 7.9,
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "start": 8.3,
+   "end": 10.76,
+   "text": "La guerre de mouvement fait place à la guerre des tranchées.",
+   "words": [
+    {
+     "word": "La",
+     "start": 8.3,
+     "end": 8.7,
+     "score": 0.999
+    },
+    {
+     "word": "guerre",
+     "start": 8.7,
+     "end": 8.84,
+     "score": 0.99
+    },
+    {
+     "word": "de",
+     "start": 8.84,
+     "end": 8.96,
+     "score": 0.998
+    },
+    {
+     "word": "mouvement",
+     "start": 8.96,
+     "end": 9.24,
+     "score": 0.937
+    },
+    {
+     "word": "fait",
+     "start": 9.24,
+     "end": 9.48,
+     "score": 0.999
+    },
+    {
+     "word": "place",
+     "start": 9.48,
+     "end": 9.74,
+     "score": 0.999
+    },
+    {
+     "word": "à",
+     "start": 9.74,
+     "end": 9.84,
+     "score": 1.0
+    },
+    {
+     "word": "la",
+     "start": 9.84,
+     "end": 9.98,
+     "score": 1.0
+    },
+    {
+     "word": "guerre",
+     "start": 9.98,
+     "end": 10.2,
+     "score": 0.989
+    },
+    {
+     "word": "des",
+     "start": 10.2,
+     "end": 10.36,
+     "score": 0.999
+    },
+    {
+     "word": "tranchées.",
+     "start": 10.36,
+     "end": 10.76,
+     "score": 0.995
+    }
+   ]
+  },
+  {
+   "start": 11.44,
+   "end": 16.32,
+   "text": "Fin novembre, une ligne continue de trancher coupe l'Europe en deux, de la mer du nord jusqu'à la Suisse.",
+   "words": [
+    {
+     "word": "Fin",
+     "start": 11.44,
+     "end": 11.74,
+     "score": 0.998
+    },
+    {
+     "word": "novembre,",
+     "start": 11.74,
+     "end": 12.1,
+     "score": 0.999
+    },
+    {
+     "word": "une",
+     "start": 12.34,
+     "end": 12.56,
+     "score": 0.999
+    },
+    {
+     "word": "ligne",
+     "start": 12.56,
+     "end": 12.78,
+     "score": 1.0
+    },
+    {
+     "word": "continue",
+     "start": 12.78,
+     "end": 13.14,
+     "score": 0.996
+    },
+    {
+     "word": "de",
+     "start": 13.14,
+     "end": 13.28,
+     "score": 1.0
+    },
+    {
+     "word": "trancher",
+     "start": 13.28,
+     "end": 13.6,
+     "score": 0.887
+    },
+    {
+     "word": "coupe",
+     "start": 13.6,
+     "end": 13.86,
+     "score": 0.987
+    },
+    {
+     "word": "l",
+     "start": 13.86,
+     "end": 14.0,
+     "score": 0.999
+    },
+    {
+     "word": "'Europe",
+     "start": 14.0,
+     "end": 14.12,
+     "score": 0.999
+    },
+    {
+     "word": "en",
+     "start": 14.12,
+     "end": 14.3,
+     "score": 1.0
+    },
+    {
+     "word": "deux,",
+     "start": 14.3,
+     "end": 14.42,
+     "score": 0.999
+    },
+    {
+     "word": "de",
+     "start": 14.58,
+     "end": 14.82,
+     "score": 1.0
+    },
+    {
+     "word": "la",
+     "start": 14.82,
+     "end": 14.92,
+     "score": 1.0
+    },
+    {
+     "word": "mer",
+     "start": 14.92,
+     "end": 15.08,
+     "score": 0.999
+    },
+    {
+     "word": "du",
+     "start": 15.08,
+     "end": 15.2,
+     "score": 1.0
+    },
+    {
+     "word": "nord",
+     "start": 15.2,
+     "end": 15.44,
+     "score": 0.825
+    },
+    {
+     "word": "jusqu",
+     "start": 15.44,
+     "end": 15.72,
+     "score": 0.997
+    },
+    {
+     "word": "'à",
+     "start": 15.72,
+     "end": 15.92,
+     "score": 1.0
+    },
+    {
+     "word": "la",
+     "start": 15.92,
+     "end": 15.98,
+     "score": 1.0
+    },
+    {
+     "word": "Suisse.",
+     "start": 15.98,
+     "end": 16.32,
+     "score": 0.997
+    }
+   ]
+  },
+  {
+   "start": 16.78,
+   "end": 19.96,
+   "text": "En cinq mois, la France a déjà perdu environ 300 000 hommes.",
+   "words": [
+    {
+     "word": "En",
+     "start": 16.78,
+     "end": 17.1,
+     "score": 0.999
+    },
+    {
+     "word": "cinq",
+     "start": 17.1,
+     "end": 17.3,
+     "score": 0.813
+    },
+    {
+     "word": "mois,",
+     "start": 17.3,
+     "end": 17.5,
+     "score": 1.0
+    },
+    {
+     "word": "la",
+     "start": 17.92,
+     "end": 18.0,
+     "score": 1.0
+    },
+    {
+     "word": "France",
+     "start": 18.0,
+     "end": 18.24,
+     "score": 1.0
+    },
+    {
+     "word": "a",
+     "start": 18.24,
+     "end": 18.38,
+     "score": 1.0
+    },
+    {
+     "word": "déjà",
+     "start": 18.38,
+     "end": 18.54,
+     "score": 1.0
+    },
+    {
+     "word": "perdu",
+     "start": 18.54,
+     "end": 18.82,
+     "score": 0.997
+    },
+    {
+     "word": "environ",
+     "start": 18.82,
+     "end": 19.14,
+     "score": 1.0
+    },
+    {
+     "word": "300",
+     "start": 19.14,
+     "end": 19.56,
+     "score": 0.997
+    },
+    {
+     "word": "000",
+     "start": 19.56,
+     "end": 19.74,
+     "score": 0.953
+    },
+    {
+     "word": "hommes.",
+     "start": 19.74,
+     "end": 19.96,
+     "score": 0.999
+    }
+   ]
+  },
+  {
+   "start": 20.2,
+   "end": 23.58,
+   "text": "Et la guerre, qui devait être courte, ne fait que commencer.",
+   "words": [
+    {
+     "word": "Et",
+     "start": 20.2,
+     "end": 20.58,
+     "score": 0.992
+    },
+    {
+     "word": "la",
+     "start": 20.58,
+     "end": 20.68,
+     "score": 1.0
+    },
+    {
+     "word": "guerre,",
+     "start": 20.68,
+     "end": 20.98,
+     "score": 1.0
+    },
+    {
+     "word": "qui",
+     "start": 21.16,
+     "end": 21.58,
+     "score": 1.0
+    },
+    {
+     "word": "devait",
+     "start": 21.58,
+     "end": 21.88,
+     "score": 1.0
+    },
+    {
+     "word": "être",
+     "start": 21.88,
+     "end": 22.12,
+     "score": 1.0
+    },
+    {
+     "word": "courte,",
+     "start": 22.12,
+     "end": 22.56,
+     "score": 1.0
+    },
+    {
+     "word": "ne",
+     "start": 22.66,
+     "end": 22.74,
+     "score": 1.0
+    },
+    {
+     "word": "fait",
+     "start": 22.74,
+     "end": 22.92,
+     "score": 1.0
+    },
+    {
+     "word": "que",
+     "start": 22.92,
+     "end": 23.1,
+     "score": 1.0
+    },
+    {
+     "word": "commencer.",
+     "start": 23.1,
+     "end": 23.58,
+     "score": 1.0
+    }
+   ]
+  }
+ ],
+ "word_segments": [
+  {
+   "word": "Puis,",
+   "start": 0.82,
+   "end": 1.28,
+   "score": 0.935
+  },
+  {
+   "word": "les",
+   "start": 1.52,
+   "end": 1.76,
+   "score": 0.999
+  },
+  {
+   "word": "deux",
+   "start": 1.76,
+   "end": 1.88,
+   "score": 0.993
+  },
+  {
+   "word": "armées",
+   "start": 1.88,
+   "end": 2.2,
+   "score": 0.998
+  },
+  {
+   "word": "essayent",
+   "start": 2.2,
+   "end": 2.56,
+   "score": 0.945
+  },
+  {
+   "word": "de",
+   "start": 2.56,
+   "end": 2.64,
+   "score": 0.999
+  },
+  {
+   "word": "se",
+   "start": 2.64,
+   "end": 2.76,
+   "score": 0.998
+  },
+  {
+   "word": "contourner,",
+   "start": 2.76,
+   "end": 3.2,
+   "score": 1.0
+  },
+  {
+   "word": "toujours",
+   "start": 3.34,
+   "end": 3.6,
+   "score": 1.0
+  },
+  {
+   "word": "plus",
+   "start": 3.6,
+   "end": 3.8,
+   "score": 1.0
+  },
+  {
+   "word": "au",
+   "start": 3.8,
+   "end": 3.98,
+   "score": 0.999
+  },
+  {
+   "word": "nord,",
+   "start": 3.98,
+   "end": 4.18,
+   "score": 0.95
+  },
+  {
+   "word": "jusqu",
+   "start": 4.42,
+   "end": 4.54,
+   "score": 0.998
+  },
+  {
+   "word": "'à",
+   "start": 4.54,
+   "end": 4.7,
+   "score": 1.0
+  },
+  {
+   "word": "la",
+   "start": 4.7,
+   "end": 4.8,
+   "score": 0.998
+  },
+  {
+   "word": "mer.",
+   "start": 4.8,
+   "end": 5.02,
+   "score": 0.998
+  },
+  {
+   "word": "A",
+   "start": 5.56,
+   "end": 5.9,
+   "score": 0.667
+  },
+  {
+   "word": "l",
+   "start": 5.9,
+   "end": 6.0,
+   "score": 1.0
+  },
+  {
+   "word": "'automne,",
+   "start": 6.0,
+   "end": 6.32,
+   "score": 1.0
+  },
+  {
+   "word": "plus",
+   "start": 6.52,
+   "end": 6.82,
+   "score": 0.999
+  },
+  {
+   "word": "personne",
+   "start": 6.82,
+   "end": 7.18,
+   "score": 1.0
+  },
+  {
+   "word": "ne",
+   "start": 7.18,
+   "end": 7.36,
+   "score": 1.0
+  },
+  {
+   "word": "peut",
+   "start": 7.36,
+   "end": 7.5,
+   "score": 0.999
+  },
+  {
+   "word": "avancer.",
+   "start": 7.5,
+   "end": 7.9,
+   "score": 1.0
+  },
+  {
+   "word": "La",
+   "start": 8.3,
+   "end": 8.7,
+   "score": 0.999
+  },
+  {
+   "word": "guerre",
+   "start": 8.7,
+   "end": 8.84,
+   "score": 0.99
+  },
+  {
+   "word": "de",
+   "start": 8.84,
+   "end": 8.96,
+   "score": 0.998
+  },
+  {
+   "word": "mouvement",
+   "start": 8.96,
+   "end": 9.24,
+   "score": 0.937
+  },
+  {
+   "word": "fait",
+   "start": 9.24,
+   "end": 9.48,
+   "score": 0.999
+  },
+  {
+   "word": "place",
+   "start": 9.48,
+   "end": 9.74,
+   "score": 0.999
+  },
+  {
+   "word": "à",
+   "start": 9.74,
+   "end": 9.84,
+   "score": 1.0
+  },
+  {
+   "word": "la",
+   "start": 9.84,
+   "end": 9.98,
+   "score": 1.0
+  },
+  {
+   "word": "guerre",
+   "start": 9.98,
+   "end": 10.2,
+   "score": 0.989
+  },
+  {
+   "word": "des",
+   "start": 10.2,
+   "end": 10.36,
+   "score": 0.999
+  },
+  {
+   "word": "tranchées.",
+   "start": 10.36,
+   "end": 10.76,
+   "score": 0.995
+  },
+  {
+   "word": "Fin",
+   "start": 11.44,
+   "end": 11.74,
+   "score": 0.998
+  },
+  {
+   "word": "novembre,",
+   "start": 11.74,
+   "end": 12.1,
+   "score": 0.999
+  },
+  {
+   "word": "une",
+   "start": 12.34,
+   "end": 12.56,
+   "score": 0.999
+  },
+  {
+   "word": "ligne",
+   "start": 12.56,
+   "end": 12.78,
+   "score": 1.0
+  },
+  {
+   "word": "continue",
+   "start": 12.78,
+   "end": 13.14,
+   "score": 0.996
+  },
+  {
+   "word": "de",
+   "start": 13.14,
+   "end": 13.28,
+   "score": 1.0
+  },
+  {
+   "word": "trancher",
+   "start": 13.28,
+   "end": 13.6,
+   "score": 0.887
+  },
+  {
+   "word": "coupe",
+   "start": 13.6,
+   "end": 13.86,
+   "score": 0.987
+  },
+  {
+   "word": "l",
+   "start": 13.86,
+   "end": 14.0,
+   "score": 0.999
+  },
+  {
+   "word": "'Europe",
+   "start": 14.0,
+   "end": 14.12,
+   "score": 0.999
+  },
+  {
+   "word": "en",
+   "start": 14.12,
+   "end": 14.3,
+   "score": 1.0
+  },
+  {
+   "word": "deux,",
+   "start": 14.3,
+   "end": 14.42,
+   "score": 0.999
+  },
+  {
+   "word": "de",
+   "start": 14.58,
+   "end": 14.82,
+   "score": 1.0
+  },
+  {
+   "word": "la",
+   "start": 14.82,
+   "end": 14.92,
+   "score": 1.0
+  },
+  {
+   "word": "mer",
+   "start": 14.92,
+   "end": 15.08,
+   "score": 0.999
+  },
+  {
+   "word": "du",
+   "start": 15.08,
+   "end": 15.2,
+   "score": 1.0
+  },
+  {
+   "word": "nord",
+   "start": 15.2,
+   "end": 15.44,
+   "score": 0.825
+  },
+  {
+   "word": "jusqu",
+   "start": 15.44,
+   "end": 15.72,
+   "score": 0.997
+  },
+  {
+   "word": "'à",
+   "start": 15.72,
+   "end": 15.92,
+   "score": 1.0
+  },
+  {
+   "word": "la",
+   "start": 15.92,
+   "end": 15.98,
+   "score": 1.0
+  },
+  {
+   "word": "Suisse.",
+   "start": 15.98,
+   "end": 16.32,
+   "score": 0.997
+  },
+  {
+   "word": "En",
+   "start": 16.78,
+   "end": 17.1,
+   "score": 0.999
+  },
+  {
+   "word": "cinq",
+   "start": 17.1,
+   "end": 17.3,
+   "score": 0.813
+  },
+  {
+   "word": "mois,",
+   "start": 17.3,
+   "end": 17.5,
+   "score": 1.0
+  },
+  {
+   "word": "la",
+   "start": 17.92,
+   "end": 18.0,
+   "score": 1.0
+  },
+  {
+   "word": "France",
+   "start": 18.0,
+   "end": 18.24,
+   "score": 1.0
+  },
+  {
+   "word": "a",
+   "start": 18.24,
+   "end": 18.38,
+   "score": 1.0
+  },
+  {
+   "word": "déjà",
+   "start": 18.38,
+   "end": 18.54,
+   "score": 1.0
+  },
+  {
+   "word": "perdu",
+   "start": 18.54,
+   "end": 18.82,
+   "score": 0.997
+  },
+  {
+   "word": "environ",
+   "start": 18.82,
+   "end": 19.14,
+   "score": 1.0
+  },
+  {
+   "word": "300",
+   "start": 19.14,
+   "end": 19.56,
+   "score": 0.997
+  },
+  {
+   "word": "000",
+   "start": 19.56,
+   "end": 19.74,
+   "score": 0.953
+  },
+  {
+   "word": "hommes.",
+   "start": 19.74,
+   "end": 19.96,
+   "score": 0.999
+  },
+  {
+   "word": "Et",
+   "start": 20.2,
+   "end": 20.58,
+   "score": 0.992
+  },
+  {
+   "word": "la",
+   "start": 20.58,
+   "end": 20.68,
+   "score": 1.0
+  },
+  {
+   "word": "guerre,",
+   "start": 20.68,
+   "end": 20.98,
+   "score": 1.0
+  },
+  {
+   "word": "qui",
+   "start": 21.16,
+   "end": 21.58,
+   "score": 1.0
+  },
+  {
+   "word": "devait",
+   "start": 21.58,
+   "end": 21.88,
+   "score": 1.0
+  },
+  {
+   "word": "être",
+   "start": 21.88,
+   "end": 22.12,
+   "score": 1.0
+  },
+  {
+   "word": "courte,",
+   "start": 22.12,
+   "end": 22.56,
+   "score": 1.0
+  },
+  {
+   "word": "ne",
+   "start": 22.66,
+   "end": 22.74,
+   "score": 1.0
+  },
+  {
+   "word": "fait",
+   "start": 22.74,
+   "end": 22.92,
+   "score": 1.0
+  },
+  {
+   "word": "que",
+   "start": 22.92,
+   "end": 23.1,
+   "score": 1.0
+  },
+  {
+   "word": "commencer.",
+   "start": 23.1,
+   "end": 23.58,
+   "score": 1.0
+  }
+ ]
+}

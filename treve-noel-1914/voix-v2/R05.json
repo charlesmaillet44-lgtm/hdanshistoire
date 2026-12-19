@@ -1,0 +1,1141 @@
+{
+ "segments": [
+  {
+   "start": 0.8000000000000009,
+   "end": 25.78,
+   "text": "Décembre 1914, il pleut presque sans arrêt. Les tranchées se remplissent d'eau. Les hommes vivent dans la boue jusqu'aux genoux, parfois jusqu'à la taille. Les piégés les pourrissent dans des chaussures qui ne sèchent jamais. Il y a les rats, gros comme des chats qui se nourrissent des morts, et les poux, que les français appellent les totaux. Il y a le froid, la faim, la soupe qui arrive froide des cuisines à l'arrière, et le vin, le pinard pour tenir. La grande guerre fait vivre un enfer aux hommes.",
+   "words": [
+    {
+     "word": "Décembre",
+     "start": 0.8,
+     "end": 1.24,
+     "score": 0.975
+    },
+    {
+     "word": "1914,",
+     "start": 1.24,
+     "end": 1.68,
+     "score": 0.998
+    },
+    {
+     "word": "il",
+     "start": 2.32,
+     "end": 2.72,
+     "score": 0.997
+    },
+    {
+     "word": "pleut",
+     "start": 2.72,
+     "end": 2.96,
+     "score": 0.998
+    },
+    {
+     "word": "presque",
+     "start": 2.96,
+     "end": 3.3,
+     "score": 1.0
+    },
+    {
+     "word": "sans",
+     "start": 3.3,
+     "end": 3.54,
+     "score": 1.0
+    },
+    {
+     "word": "arrêt.",
+     "start": 3.54,
+     "end": 3.86,
+     "score": 0.999
+    },
+    {
+     "word": "Les",
+     "start": 4.14,
+     "end": 4.58,
+     "score": 1.0
+    },
+    {
+     "word": "tranchées",
+     "start": 4.58,
+     "end": 4.88,
+     "score": 0.997
+    },
+    {
+     "word": "se",
+     "start": 4.88,
+     "end": 5.02,
+     "score": 1.0
+    },
+    {
+     "word": "remplissent",
+     "start": 5.02,
+     "end": 5.32,
+     "score": 0.999
+    },
+    {
+     "word": "d",
+     "start": 5.32,
+     "end": 5.4,
+     "score": 1.0
+    },
+    {
+     "word": "'eau.",
+     "start": 5.4,
+     "end": 5.48,
+     "score": 1.0
+    },
+    {
+     "word": "Les",
+     "start": 5.74,
+     "end": 6.04,
+     "score": 1.0
+    },
+    {
+     "word": "hommes",
+     "start": 6.04,
+     "end": 6.22,
+     "score": 1.0
+    },
+    {
+     "word": "vivent",
+     "start": 6.22,
+     "end": 6.46,
+     "score": 0.999
+    },
+    {
+     "word": "dans",
+     "start": 6.46,
+     "end": 6.56,
+     "score": 1.0
+    },
+    {
+     "word": "la",
+     "start": 6.56,
+     "end": 6.68,
+     "score": 1.0
+    },
+    {
+     "word": "boue",
+     "start": 6.68,
+     "end": 6.86,
+     "score": 0.998
+    },
+    {
+     "word": "jusqu",
+     "start": 6.86,
+     "end": 7.0,
+     "score": 0.999
+    },
+    {
+     "word": "'aux",
+     "start": 7.0,
+     "end": 7.16,
+     "score": 0.745
+    },
+    {
+     "word": "genoux,",
+     "start": 7.16,
+     "end": 7.42,
+     "score": 0.999
+    },
+    {
+     "word": "parfois",
+     "start": 7.56,
+     "end": 7.76,
+     "score": 1.0
+    },
+    {
+     "word": "jusqu",
+     "start": 7.76,
+     "end": 7.96,
+     "score": 1.0
+    },
+    {
+     "word": "'à",
+     "start": 7.96,
+     "end": 8.08,
+     "score": 1.0
+    },
+    {
+     "word": "la",
+     "start": 8.08,
+     "end": 8.2,
+     "score": 1.0
+    },
+    {
+     "word": "taille.",
+     "start": 8.2,
+     "end": 8.44,
+     "score": 1.0
+    },
+    {
+     "word": "Les",
+     "start": 8.76,
+     "end": 9.14,
+     "score": 1.0
+    },
+    {
+     "word": "piégés",
+     "start": 9.14,
+     "end": 9.48,
+     "score": 0.936
+    },
+    {
+     "word": "les",
+     "start": 9.48,
+     "end": 9.62,
+     "score": 0.994
+    },
+    {
+     "word": "pourrissent",
+     "start": 9.62,
+     "end": 10.04,
+     "score": 0.832
+    },
+    {
+     "word": "dans",
+     "start": 10.04,
+     "end": 10.16,
+     "score": 0.999
+    },
+    {
+     "word": "des",
+     "start": 10.16,
+     "end": 10.28,
+     "score": 1.0
+    },
+    {
+     "word": "chaussures",
+     "start": 10.28,
+     "end": 10.58,
+     "score": 1.0
+    },
+    {
+     "word": "qui",
+     "start": 10.58,
+     "end": 10.7,
+     "score": 0.999
+    },
+    {
+     "word": "ne",
+     "start": 10.7,
+     "end": 10.78,
+     "score": 1.0
+    },
+    {
+     "word": "sèchent",
+     "start": 10.78,
+     "end": 10.96,
+     "score": 0.91
+    },
+    {
+     "word": "jamais.",
+     "start": 10.96,
+     "end": 11.2,
+     "score": 1.0
+    },
+    {
+     "word": "Il",
+     "start": 11.6,
+     "end": 11.96,
+     "score": 0.995
+    },
+    {
+     "word": "y",
+     "start": 11.96,
+     "end": 12.04,
+     "score": 1.0
+    },
+    {
+     "word": "a",
+     "start": 12.04,
+     "end": 12.1,
+     "score": 1.0
+    },
+    {
+     "word": "les",
+     "start": 12.1,
+     "end": 12.2,
+     "score": 1.0
+    },
+    {
+     "word": "rats,",
+     "start": 12.2,
+     "end": 12.42,
+     "score": 0.999
+    },
+    {
+     "word": "gros",
+     "start": 12.62,
+     "end": 13.04,
+     "score": 0.999
+    },
+    {
+     "word": "comme",
+     "start": 13.04,
+     "end": 13.24,
+     "score": 1.0
+    },
+    {
+     "word": "des",
+     "start": 13.24,
+     "end": 13.36,
+     "score": 0.999
+    },
+    {
+     "word": "chats",
+     "start": 13.36,
+     "end": 13.54,
+     "score": 0.999
+    },
+    {
+     "word": "qui",
+     "start": 13.54,
+     "end": 13.72,
+     "score": 0.645
+    },
+    {
+     "word": "se",
+     "start": 13.72,
+     "end": 13.86,
+     "score": 1.0
+    },
+    {
+     "word": "nourrissent",
+     "start": 13.86,
+     "end": 14.14,
+     "score": 1.0
+    },
+    {
+     "word": "des",
+     "start": 14.14,
+     "end": 14.26,
+     "score": 1.0
+    },
+    {
+     "word": "morts,",
+     "start": 14.26,
+     "end": 14.52,
+     "score": 0.997
+    },
+    {
+     "word": "et",
+     "start": 14.64,
+     "end": 15.06,
+     "score": 1.0
+    },
+    {
+     "word": "les",
+     "start": 15.06,
+     "end": 15.18,
+     "score": 0.999
+    },
+    {
+     "word": "poux,",
+     "start": 15.18,
+     "end": 15.46,
+     "score": 0.962
+    },
+    {
+     "word": "que",
+     "start": 15.52,
+     "end": 15.68,
+     "score": 1.0
+    },
+    {
+     "word": "les",
+     "start": 15.68,
+     "end": 15.8,
+     "score": 1.0
+    },
+    {
+     "word": "français",
+     "start": 15.8,
+     "end": 16.04,
+     "score": 0.637
+    },
+    {
+     "word": "appellent",
+     "start": 16.04,
+     "end": 16.4,
+     "score": 0.999
+    },
+    {
+     "word": "les",
+     "start": 16.4,
+     "end": 16.52,
+     "score": 0.999
+    },
+    {
+     "word": "totaux.",
+     "start": 16.52,
+     "end": 16.9,
+     "score": 0.702
+    },
+    {
+     "word": "Il",
+     "start": 17.18,
+     "end": 17.56,
+     "score": 0.999
+    },
+    {
+     "word": "y",
+     "start": 17.56,
+     "end": 17.6,
+     "score": 1.0
+    },
+    {
+     "word": "a",
+     "start": 17.6,
+     "end": 17.64,
+     "score": 0.999
+    },
+    {
+     "word": "le",
+     "start": 17.64,
+     "end": 17.74,
+     "score": 1.0
+    },
+    {
+     "word": "froid,",
+     "start": 17.74,
+     "end": 18.06,
+     "score": 0.999
+    },
+    {
+     "word": "la",
+     "start": 18.32,
+     "end": 18.5,
+     "score": 1.0
+    },
+    {
+     "word": "faim,",
+     "start": 18.5,
+     "end": 18.76,
+     "score": 0.983
+    },
+    {
+     "word": "la",
+     "start": 19.08,
+     "end": 19.26,
+     "score": 1.0
+    },
+    {
+     "word": "soupe",
+     "start": 19.26,
+     "end": 19.52,
+     "score": 0.999
+    },
+    {
+     "word": "qui",
+     "start": 19.52,
+     "end": 19.64,
+     "score": 1.0
+    },
+    {
+     "word": "arrive",
+     "start": 19.64,
+     "end": 19.8,
+     "score": 0.992
+    },
+    {
+     "word": "froide",
+     "start": 19.8,
+     "end": 20.06,
+     "score": 0.999
+    },
+    {
+     "word": "des",
+     "start": 20.06,
+     "end": 20.18,
+     "score": 0.997
+    },
+    {
+     "word": "cuisines",
+     "start": 20.18,
+     "end": 20.48,
+     "score": 0.996
+    },
+    {
+     "word": "à",
+     "start": 20.48,
+     "end": 20.6,
+     "score": 1.0
+    },
+    {
+     "word": "l",
+     "start": 20.6,
+     "end": 20.64,
+     "score": 1.0
+    },
+    {
+     "word": "'arrière,",
+     "start": 20.64,
+     "end": 20.96,
+     "score": 1.0
+    },
+    {
+     "word": "et",
+     "start": 21.16,
+     "end": 21.36,
+     "score": 1.0
+    },
+    {
+     "word": "le",
+     "start": 21.36,
+     "end": 21.46,
+     "score": 1.0
+    },
+    {
+     "word": "vin,",
+     "start": 21.46,
+     "end": 21.62,
+     "score": 0.999
+    },
+    {
+     "word": "le",
+     "start": 21.88,
+     "end": 22.22,
+     "score": 1.0
+    },
+    {
+     "word": "pinard",
+     "start": 22.22,
+     "end": 22.64,
+     "score": 0.996
+    },
+    {
+     "word": "pour",
+     "start": 22.64,
+     "end": 22.86,
+     "score": 0.825
+    },
+    {
+     "word": "tenir.",
+     "start": 22.86,
+     "end": 23.1,
+     "score": 1.0
+    },
+    {
+     "word": "La",
+     "start": 23.64,
+     "end": 24.06,
+     "score": 1.0
+    },
+    {
+     "word": "grande",
+     "start": 24.06,
+     "end": 24.28,
+     "score": 0.901
+    },
+    {
+     "word": "guerre",
+     "start": 24.28,
+     "end": 24.54,
+     "score": 1.0
+    },
+    {
+     "word": "fait",
+     "start": 24.54,
+     "end": 24.72,
+     "score": 1.0
+    },
+    {
+     "word": "vivre",
+     "start": 24.72,
+     "end": 24.96,
+     "score": 1.0
+    },
+    {
+     "word": "un",
+     "start": 24.96,
+     "end": 25.1,
+     "score": 1.0
+    },
+    {
+     "word": "enfer",
+     "start": 25.1,
+     "end": 25.38,
+     "score": 0.998
+    },
+    {
+     "word": "aux",
+     "start": 25.38,
+     "end": 25.6,
+     "score": 1.0
+    },
+    {
+     "word": "hommes.",
+     "start": 25.6,
+     "end": 25.78,
+     "score": 1.0
+    }
+   ]
+  }
+ ],
+ "word_segments": [
+  {
+   "word": "Décembre",
+   "start": 0.8,
+   "end": 1.24,
+   "score": 0.975
+  },
+  {
+   "word": "1914,",
+   "start": 1.24,
+   "end": 1.68,
+   "score": 0.998
+  },
+  {
+   "word": "il",
+   "start": 2.32,
+   "end": 2.72,
+   "score": 0.997
+  },
+  {
+   "word": "pleut",
+   "start": 2.72,
+   "end": 2.96,
+   "score": 0.998
+  },
+  {
+   "word": "presque",
+   "start": 2.96,
+   "end": 3.3,
+   "score": 1.0
+  },
+  {
+   "word": "sans",
+   "start": 3.3,
+   "end": 3.54,
+   "score": 1.0
+  },
+  {
+   "word": "arrêt.",
+   "start": 3.54,
+   "end": 3.86,
+   "score": 0.999
+  },
+  {
+   "word": "Les",
+   "start": 4.14,
+   "end": 4.58,
+   "score": 1.0
+  },
+  {
+   "word": "tranchées",
+   "start": 4.58,
+   "end": 4.88,
+   "score": 0.997
+  },
+  {
+   "word": "se",
+   "start": 4.88,
+   "end": 5.02,
+   "score": 1.0
+  },
+  {
+   "word": "remplissent",
+   "start": 5.02,
+   "end": 5.32,
+   "score": 0.999
+  },
+  {
+   "word": "d",
+   "start": 5.32,
+   "end": 5.4,
+   "score": 1.0
+  },
+  {
+   "word": "'eau.",
+   "start": 5.4,
+   "end": 5.48,
+   "score": 1.0
+  },
+  {
+   "word": "Les",
+   "start": 5.74,
+   "end": 6.04,
+   "score": 1.0
+  },
+  {
+   "word": "hommes",
+   "start": 6.04,
+   "end": 6.22,
+   "score": 1.0
+  },
+  {
+   "word": "vivent",
+   "start": 6.22,
+   "end": 6.46,
+   "score": 0.999
+  },
+  {
+   "word": "dans",
+   "start": 6.46,
+   "end": 6.56,
+   "score": 1.0
+  },
+  {
+   "word": "la",
+   "start": 6.56,
+   "end": 6.68,
+   "score": 1.0
+  },
+  {
+   "word": "boue",
+   "start": 6.68,
+   "end": 6.86,
+   "score": 0.998
+  },
+  {
+   "word": "jusqu",
+   "start": 6.86,
+   "end": 7.0,
+   "score": 0.999
+  },
+  {
+   "word": "'aux",
+   "start": 7.0,
+   "end": 7.16,
+   "score": 0.745
+  },
+  {
+   "word": "genoux,",
+   "start": 7.16,
+   "end": 7.42,
+   "score": 0.999
+  },
+  {
+   "word": "parfois",
+   "start": 7.56,
+   "end": 7.76,
+   "score": 1.0
+  },
+  {
+   "word": "jusqu",
+   "start": 7.76,
+   "end": 7.96,
+   "score": 1.0
+  },
+  {
+   "word": "'à",
+   "start": 7.96,
+   "end": 8.08,
+   "score": 1.0
+  },
+  {
+   "word": "la",
+   "start": 8.08,
+   "end": 8.2,
+   "score": 1.0
+  },
+  {
+   "word": "taille.",
+   "start": 8.2,
+   "end": 8.44,
+   "score": 1.0
+  },
+  {
+   "word": "Les",
+   "start": 8.76,
+   "end": 9.14,
+   "score": 1.0
+  },
+  {
+   "word": "piégés",
+   "start": 9.14,
+   "end": 9.48,
+   "score": 0.936
+  },
+  {
+   "word": "les",
+   "start": 9.48,
+   "end": 9.62,
+   "score": 0.994
+  },
+  {
+   "word": "pourrissent",
+   "start": 9.62,
+   "end": 10.04,
+   "score": 0.832
+  },
+  {
+   "word": "dans",
+   "start": 10.04,
+   "end": 10.16,
+   "score": 0.999
+  },
+  {
+   "word": "des",
+   "start": 10.16,
+   "end": 10.28,
+   "score": 1.0
+  },
+  {
+   "word": "chaussures",
+   "start": 10.28,
+   "end": 10.58,
+   "score": 1.0
+  },
+  {
+   "word": "qui",
+   "start": 10.58,
+   "end": 10.7,
+   "score": 0.999
+  },
+  {
+   "word": "ne",
+   "start": 10.7,
+   "end": 10.78,
+   "score": 1.0
+  },
+  {
+   "word": "sèchent",
+   "start": 10.78,
+   "end": 10.96,
+   "score": 0.91
+  },
+  {
+   "word": "jamais.",
+   "start": 10.96,
+   "end": 11.2,
+   "score": 1.0
+  },
+  {
+   "word": "Il",
+   "start": 11.6,
+   "end": 11.96,
+   "score": 0.995
+  },
+  {
+   "word": "y",
+   "start": 11.96,
+   "end": 12.04,
+   "score": 1.0
+  },
+  {
+   "word": "a",
+   "start": 12.04,
+   "end": 12.1,
+   "score": 1.0
+  },
+  {
+   "word": "les",
+   "start": 12.1,
+   "end": 12.2,
+   "score": 1.0
+  },
+  {
+   "word": "rats,",
+   "start": 12.2,
+   "end": 12.42,
+   "score": 0.999
+  },
+  {
+   "word": "gros",
+   "start": 12.62,
+   "end": 13.04,
+   "score": 0.999
+  },
+  {
+   "word": "comme",
+   "start": 13.04,
+   "end": 13.24,
+   "score": 1.0
+  },
+  {
+   "word": "des",
+   "start": 13.24,
+   "end": 13.36,
+   "score": 0.999
+  },
+  {
+   "word": "chats",
+   "start": 13.36,
+   "end": 13.54,
+   "score": 0.999
+  },
+  {
+   "word": "qui",
+   "start": 13.54,
+   "end": 13.72,
+   "score": 0.645
+  },
+  {
+   "word": "se",
+   "start": 13.72,
+   "end": 13.86,
+   "score": 1.0
+  },
+  {
+   "word": "nourrissent",
+   "start": 13.86,
+   "end": 14.14,
+   "score": 1.0
+  },
+  {
+   "word": "des",
+   "start": 14.14,
+   "end": 14.26,
+   "score": 1.0
+  },
+  {
+   "word": "morts,",
+   "start": 14.26,
+   "end": 14.52,
+   "score": 0.997
+  },
+  {
+   "word": "et",
+   "start": 14.64,
+   "end": 15.06,
+   "score": 1.0
+  },
+  {
+   "word": "les",
+   "start": 15.06,
+   "end": 15.18,
+   "score": 0.999
+  },
+  {
+   "word": "poux,",
+   "start": 15.18,
+   "end": 15.46,
+   "score": 0.962
+  },
+  {
+   "word": "que",
+   "start": 15.52,
+   "end": 15.68,
+   "score": 1.0
+  },
+  {
+   "word": "les",
+   "start": 15.68,
+   "end": 15.8,
+   "score": 1.0
+  },
+  {
+   "word": "français",
+   "start": 15.8,
+   "end": 16.04,
+   "score": 0.637
+  },
+  {
+   "word": "appellent",
+   "start": 16.04,
+   "end": 16.4,
+   "score": 0.999
+  },
+  {
+   "word": "les",
+   "start": 16.4,
+   "end": 16.52,
+   "score": 0.999
+  },
+  {
+   "word": "totaux.",
+   "start": 16.52,
+   "end": 16.9,
+   "score": 0.702
+  },
+  {
+   "word": "Il",
+   "start": 17.18,
+   "end": 17.56,
+   "score": 0.999
+  },
+  {
+   "word": "y",
+   "start": 17.56,
+   "end": 17.6,
+   "score": 1.0
+  },
+  {
+   "word": "a",
+   "start": 17.6,
+   "end": 17.64,
+   "score": 0.999
+  },
+  {
+   "word": "le",
+   "start": 17.64,
+   "end": 17.74,
+   "score": 1.0
+  },
+  {
+   "word": "froid,",
+   "start": 17.74,
+   "end": 18.06,
+   "score": 0.999
+  },
+  {
+   "word": "la",
+   "start": 18.32,
+   "end": 18.5,
+   "score": 1.0
+  },
+  {
+   "word": "faim,",
+   "start": 18.5,
+   "end": 18.76,
+   "score": 0.983
+  },
+  {
+   "word": "la",
+   "start": 19.08,
+   "end": 19.26,
+   "score": 1.0
+  },
+  {
+   "word": "soupe",
+   "start": 19.26,
+   "end": 19.52,
+   "score": 0.999
+  },
+  {
+   "word": "qui",
+   "start": 19.52,
+   "end": 19.64,
+   "score": 1.0
+  },
+  {
+   "word": "arrive",
+   "start": 19.64,
+   "end": 19.8,
+   "score": 0.992
+  },
+  {
+   "word": "froide",
+   "start": 19.8,
+   "end": 20.06,
+   "score": 0.999
+  },
+  {
+   "word": "des",
+   "start": 20.06,
+   "end": 20.18,
+   "score": 0.997
+  },
+  {
+   "word": "cuisines",
+   "start": 20.18,
+   "end": 20.48,
+   "score": 0.996
+  },
+  {
+   "word": "à",
+   "start": 20.48,
+   "end": 20.6,
+   "score": 1.0
+  },
+  {
+   "word": "l",
+   "start": 20.6,
+   "end": 20.64,
+   "score": 1.0
+  },
+  {
+   "word": "'arrière,",
+   "start": 20.64,
+   "end": 20.96,
+   "score": 1.0
+  },
+  {
+   "word": "et",
+   "start": 21.16,
+   "end": 21.36,
+   "score": 1.0
+  },
+  {
+   "word": "le",
+   "start": 21.36,
+   "end": 21.46,
+   "score": 1.0
+  },
+  {
+   "word": "vin,",
+   "start": 21.46,
+   "end": 21.62,
+   "score": 0.999
+  },
+  {
+   "word": "le",
+   "start": 21.88,
+   "end": 22.22,
+   "score": 1.0
+  },
+  {
+   "word": "pinard",
+   "start": 22.22,
+   "end": 22.64,
+   "score": 0.996
+  },
+  {
+   "word": "pour",
+   "start": 22.64,
+   "end": 22.86,
+   "score": 0.825
+  },
+  {
+   "word": "tenir.",
+   "start": 22.86,
+   "end": 23.1,
+   "score": 1.0
+  },
+  {
+   "word": "La",
+   "start": 23.64,
+   "end": 24.06,
+   "score": 1.0
+  },
+  {
+   "word": "grande",
+   "start": 24.06,
+   "end": 24.28,
+   "score": 0.901
+  },
+  {
+   "word": "guerre",
+   "start": 24.28,
+   "end": 24.54,
+   "score": 1.0
+  },
+  {
+   "word": "fait",
+   "start": 24.54,
+   "end": 24.72,
+   "score": 1.0
+  },
+  {
+   "word": "vivre",
+   "start": 24.72,
+   "end": 24.96,
+   "score": 1.0
+  },
+  {
+   "word": "un",
+   "start": 24.96,
+   "end": 25.1,
+   "score": 1.0
+  },
+  {
+   "word": "enfer",
+   "start": 25.1,
+   "end": 25.38,
+   "score": 0.998
+  },
+  {
+   "word": "aux",
+   "start": 25.38,
+   "end": 25.6,
+   "score": 1.0
+  },
+  {
+   "word": "hommes.",
+   "start": 25.6,
+   "end": 25.78,
+   "score": 1.0
+  }
+ ]
+}

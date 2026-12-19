@@ -1,0 +1,423 @@
+{
+ "segments": [
+  {
+   "start": 1.4800000000000022,
+   "end": 5.7,
+   "text": "Entre les lignes, il y a le no man's land, une bande de terre défoncée où se trouvent",
+   "words": [
+    {
+     "word": "Entre",
+     "start": 1.48,
+     "end": 1.92,
+     "score": 0.899
+    },
+    {
+     "word": "les",
+     "start": 1.92,
+     "end": 2.08,
+     "score": 0.994
+    },
+    {
+     "word": "lignes,",
+     "start": 2.08,
+     "end": 2.38,
+     "score": 0.998
+    },
+    {
+     "word": "il",
+     "start": 2.54,
+     "end": 2.62,
+     "score": 0.993
+    },
+    {
+     "word": "y",
+     "start": 2.62,
+     "end": 2.68,
+     "score": 0.994
+    },
+    {
+     "word": "a",
+     "start": 2.68,
+     "end": 2.74,
+     "score": 0.97
+    },
+    {
+     "word": "le",
+     "start": 2.74,
+     "end": 2.82,
+     "score": 0.987
+    },
+    {
+     "word": "no",
+     "start": 2.82,
+     "end": 2.92,
+     "score": 0.424
+    },
+    {
+     "word": "man's",
+     "start": 2.92,
+     "end": 3.16,
+     "score": 0.939
+    },
+    {
+     "word": "land,",
+     "start": 3.16,
+     "end": 3.38,
+     "score": 0.998
+    },
+    {
+     "word": "une",
+     "start": 3.64,
+     "end": 3.88,
+     "score": 0.993
+    },
+    {
+     "word": "bande",
+     "start": 3.88,
+     "end": 4.1,
+     "score": 0.989
+    },
+    {
+     "word": "de",
+     "start": 4.1,
+     "end": 4.26,
+     "score": 0.995
+    },
+    {
+     "word": "terre",
+     "start": 4.26,
+     "end": 4.4,
+     "score": 0.875
+    },
+    {
+     "word": "défoncée",
+     "start": 4.4,
+     "end": 4.96,
+     "score": 0.987
+    },
+    {
+     "word": "où",
+     "start": 4.96,
+     "end": 5.34,
+     "score": 0.74
+    },
+    {
+     "word": "se",
+     "start": 5.34,
+     "end": 5.44,
+     "score": 0.995
+    },
+    {
+     "word": "trouvent",
+     "start": 5.44,
+     "end": 5.7,
+     "score": 0.987
+    }
+   ]
+  },
+  {
+   "start": 5.7,
+   "end": 7.98,
+   "text": "les corps des camarades tués lors des attaques précédentes.",
+   "words": [
+    {
+     "word": "les",
+     "start": 5.7,
+     "end": 5.84,
+     "score": 0.996
+    },
+    {
+     "word": "corps",
+     "start": 5.84,
+     "end": 6.1,
+     "score": 0.993
+    },
+    {
+     "word": "des",
+     "start": 6.1,
+     "end": 6.22,
+     "score": 0.94
+    },
+    {
+     "word": "camarades",
+     "start": 6.22,
+     "end": 6.66,
+     "score": 0.997
+    },
+    {
+     "word": "tués",
+     "start": 6.66,
+     "end": 6.9,
+     "score": 0.986
+    },
+    {
+     "word": "lors",
+     "start": 6.9,
+     "end": 7.04,
+     "score": 0.995
+    },
+    {
+     "word": "des",
+     "start": 7.04,
+     "end": 7.18,
+     "score": 0.991
+    },
+    {
+     "word": "attaques",
+     "start": 7.18,
+     "end": 7.46,
+     "score": 0.995
+    },
+    {
+     "word": "précédentes.",
+     "start": 7.46,
+     "end": 7.98,
+     "score": 0.996
+    }
+   ]
+  },
+  {
+   "start": 8.640000000000002,
+   "end": 9.78,
+   "text": "Personne ne peut aller les chercher.",
+   "words": [
+    {
+     "word": "Personne",
+     "start": 8.64,
+     "end": 9.08,
+     "score": 0.99
+    },
+    {
+     "word": "ne",
+     "start": 9.08,
+     "end": 9.18,
+     "score": 0.997
+    },
+    {
+     "word": "peut",
+     "start": 9.18,
+     "end": 9.3,
+     "score": 0.98
+    },
+    {
+     "word": "aller",
+     "start": 9.3,
+     "end": 9.42,
+     "score": 0.987
+    },
+    {
+     "word": "les",
+     "start": 9.42,
+     "end": 9.56,
+     "score": 0.995
+    },
+    {
+     "word": "chercher.",
+     "start": 9.56,
+     "end": 9.78,
+     "score": 0.999
+    }
+   ]
+  }
+ ],
+ "word_segments": [
+  {
+   "word": "Entre",
+   "start": 1.48,
+   "end": 1.92,
+   "score": 0.899
+  },
+  {
+   "word": "les",
+   "start": 1.92,
+   "end": 2.08,
+   "score": 0.994
+  },
+  {
+   "word": "lignes,",
+   "start": 2.08,
+   "end": 2.38,
+   "score": 0.998
+  },
+  {
+   "word": "il",
+   "start": 2.54,
+   "end": 2.62,
+   "score": 0.993
+  },
+  {
+   "word": "y",
+   "start": 2.62,
+   "end": 2.68,
+   "score": 0.994
+  },
+  {
+   "word": "a",
+   "start": 2.68,
+   "end": 2.74,
+   "score": 0.97
+  },
+  {
+   "word": "le",
+   "start": 2.74,
+   "end": 2.82,
+   "score": 0.987
+  },
+  {
+   "word": "no",
+   "start": 2.82,
+   "end": 2.92,
+   "score": 0.424
+  },
+  {
+   "word": "man's",
+   "start": 2.92,
+   "end": 3.16,
+   "score": 0.939
+  },
+  {
+   "word": "land,",
+   "start": 3.16,
+   "end": 3.38,
+   "score": 0.998
+  },
+  {
+   "word": "une",
+   "start": 3.64,
+   "end": 3.88,
+   "score": 0.993
+  },
+  {
+   "word": "bande",
+   "start": 3.88,
+   "end": 4.1,
+   "score": 0.989
+  },
+  {
+   "word": "de",
+   "start": 4.1,
+   "end": 4.26,
+   "score": 0.995
+  },
+  {
+   "word": "terre",
+   "start": 4.26,
+   "end": 4.4,
+   "score": 0.875
+  },
+  {
+   "word": "défoncée",
+   "start": 4.4,
+   "end": 4.96,
+   "score": 0.987
+  },
+  {
+   "word": "où",
+   "start": 4.96,
+   "end": 5.34,
+   "score": 0.74
+  },
+  {
+   "word": "se",
+   "start": 5.34,
+   "end": 5.44,
+   "score": 0.995
+  },
+  {
+   "word": "trouvent",
+   "start": 5.44,
+   "end": 5.7,
+   "score": 0.987
+  },
+  {
+   "word": "les",
+   "start": 5.7,
+   "end": 5.84,
+   "score": 0.996
+  },
+  {
+   "word": "corps",
+   "start": 5.84,
+   "end": 6.1,
+   "score": 0.993
+  },
+  {
+   "word": "des",
+   "start": 6.1,
+   "end": 6.22,
+   "score": 0.94
+  },
+  {
+   "word": "camarades",
+   "start": 6.22,
+   "end": 6.66,
+   "score": 0.997
+  },
+  {
+   "word": "tués",
+   "start": 6.66,
+   "end": 6.9,
+   "score": 0.986
+  },
+  {
+   "word": "lors",
+   "start": 6.9,
+   "end": 7.04,
+   "score": 0.995
+  },
+  {
+   "word": "des",
+   "start": 7.04,
+   "end": 7.18,
+   "score": 0.991
+  },
+  {
+   "word": "attaques",
+   "start": 7.18,
+   "end": 7.46,
+   "score": 0.995
+  },
+  {
+   "word": "précédentes.",
+   "start": 7.46,
+   "end": 7.98,
+   "score": 0.996
+  },
+  {
+   "word": "Personne",
+   "start": 8.64,
+   "end": 9.08,
+   "score": 0.99
+  },
+  {
+   "word": "ne",
+   "start": 9.08,
+   "end": 9.18,
+   "score": 0.997
+  },
+  {
+   "word": "peut",
+   "start": 9.18,
+   "end": 9.3,
+   "score": 0.98
+  },
+  {
+   "word": "aller",
+   "start": 9.3,
+   "end": 9.42,
+   "score": 0.987
+  },
+  {
+   "word": "les",
+   "start": 9.42,
+   "end": 9.56,
+   "score": 0.995
+  },
+  {
+   "word": "chercher.",
+   "start": 9.56,
+   "end": 9.78,
+   "score": 0.999
+  }
+ ]
+}

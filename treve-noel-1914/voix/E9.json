@@ -1,0 +1,1212 @@
+{
+ "segments": [
+  {
+   "start": 0.6800000000000013,
+   "end": 4.54,
+   "text": "Parmi les poilus, Louis Bartas, âgé de 35 ans quand la guerre éclate.",
+   "words": [
+    {
+     "word": "Parmi",
+     "start": 0.68,
+     "end": 1.16,
+     "score": 0.983
+    },
+    {
+     "word": "les",
+     "start": 1.16,
+     "end": 1.26,
+     "score": 1.0
+    },
+    {
+     "word": "poilus,",
+     "start": 1.26,
+     "end": 1.54,
+     "score": 0.934
+    },
+    {
+     "word": "Louis",
+     "start": 1.88,
+     "end": 2.18,
+     "score": 0.998
+    },
+    {
+     "word": "Bartas,",
+     "start": 2.18,
+     "end": 2.66,
+     "score": 0.732
+    },
+    {
+     "word": "âgé",
+     "start": 2.88,
+     "end": 3.14,
+     "score": 0.999
+    },
+    {
+     "word": "de",
+     "start": 3.14,
+     "end": 3.26,
+     "score": 1.0
+    },
+    {
+     "word": "35",
+     "start": 3.26,
+     "end": 3.5,
+     "score": 0.996
+    },
+    {
+     "word": "ans",
+     "start": 3.5,
+     "end": 3.8,
+     "score": 1.0
+    },
+    {
+     "word": "quand",
+     "start": 3.8,
+     "end": 3.92,
+     "score": 0.979
+    },
+    {
+     "word": "la",
+     "start": 3.92,
+     "end": 4.04,
+     "score": 1.0
+    },
+    {
+     "word": "guerre",
+     "start": 4.04,
+     "end": 4.18,
+     "score": 1.0
+    },
+    {
+     "word": "éclate.",
+     "start": 4.18,
+     "end": 4.54,
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "start": 4.84,
+   "end": 9.58,
+   "text": "Il est tonnelier à Pérac-Minervois, un village de vignerons de l'Aude, et il déteste la guerre.",
+   "words": [
+    {
+     "word": "Il",
+     "start": 4.84,
+     "end": 5.22,
+     "score": 1.0
+    },
+    {
+     "word": "est",
+     "start": 5.22,
+     "end": 5.32,
+     "score": 1.0
+    },
+    {
+     "word": "tonnelier",
+     "start": 5.32,
+     "end": 5.74,
+     "score": 0.946
+    },
+    {
+     "word": "à",
+     "start": 5.74,
+     "end": 6.18,
+     "score": 0.984
+    },
+    {
+     "word": "Pérac",
+     "start": 6.18,
+     "end": 6.5,
+     "score": 0.863
+    },
+    {
+     "word": "-Minervois,",
+     "start": 6.5,
+     "end": 7.0,
+     "score": 0.77
+    },
+    {
+     "word": "un",
+     "start": 7.16,
+     "end": 7.3,
+     "score": 1.0
+    },
+    {
+     "word": "village",
+     "start": 7.3,
+     "end": 7.52,
+     "score": 1.0
+    },
+    {
+     "word": "de",
+     "start": 7.52,
+     "end": 7.68,
+     "score": 1.0
+    },
+    {
+     "word": "vignerons",
+     "start": 7.68,
+     "end": 8.02,
+     "score": 0.877
+    },
+    {
+     "word": "de",
+     "start": 8.02,
+     "end": 8.12,
+     "score": 0.997
+    },
+    {
+     "word": "l",
+     "start": 8.12,
+     "end": 8.2,
+     "score": 0.972
+    },
+    {
+     "word": "'Aude,",
+     "start": 8.2,
+     "end": 8.34,
+     "score": 0.967
+    },
+    {
+     "word": "et",
+     "start": 8.48,
+     "end": 8.66,
+     "score": 1.0
+    },
+    {
+     "word": "il",
+     "start": 8.66,
+     "end": 8.78,
+     "score": 1.0
+    },
+    {
+     "word": "déteste",
+     "start": 8.78,
+     "end": 9.2,
+     "score": 1.0
+    },
+    {
+     "word": "la",
+     "start": 9.2,
+     "end": 9.34,
+     "score": 0.999
+    },
+    {
+     "word": "guerre.",
+     "start": 9.34,
+     "end": 9.58,
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "start": 10.340000000000002,
+   "end": 14.42,
+   "text": "Mobilisé, il devient caporal, et pendant 4 ans, il fait une chose que peu d'hommes ont fait.",
+   "words": [
+    {
+     "word": "Mobilisé,",
+     "start": 10.34,
+     "end": 10.82,
+     "score": 0.996
+    },
+    {
+     "word": "il",
+     "start": 10.92,
+     "end": 10.92,
+     "score": 1.0
+    },
+    {
+     "word": "devient",
+     "start": 10.92,
+     "end": 11.14,
+     "score": 1.0
+    },
+    {
+     "word": "caporal,",
+     "start": 11.14,
+     "end": 11.64,
+     "score": 0.994
+    },
+    {
+     "word": "et",
+     "start": 11.8,
+     "end": 11.9,
+     "score": 1.0
+    },
+    {
+     "word": "pendant",
+     "start": 11.9,
+     "end": 12.14,
+     "score": 1.0
+    },
+    {
+     "word": "4",
+     "start": 12.14,
+     "end": 12.38,
+     "score": 0.836
+    },
+    {
+     "word": "ans,",
+     "start": 12.38,
+     "end": 12.54,
+     "score": 1.0
+    },
+    {
+     "word": "il",
+     "start": 12.76,
+     "end": 13.14,
+     "score": 1.0
+    },
+    {
+     "word": "fait",
+     "start": 13.14,
+     "end": 13.26,
+     "score": 1.0
+    },
+    {
+     "word": "une",
+     "start": 13.26,
+     "end": 13.34,
+     "score": 1.0
+    },
+    {
+     "word": "chose",
+     "start": 13.34,
+     "end": 13.52,
+     "score": 1.0
+    },
+    {
+     "word": "que",
+     "start": 13.52,
+     "end": 13.68,
+     "score": 1.0
+    },
+    {
+     "word": "peu",
+     "start": 13.68,
+     "end": 13.86,
+     "score": 1.0
+    },
+    {
+     "word": "d",
+     "start": 13.86,
+     "end": 14.0,
+     "score": 1.0
+    },
+    {
+     "word": "'hommes",
+     "start": 14.0,
+     "end": 14.12,
+     "score": 0.999
+    },
+    {
+     "word": "ont",
+     "start": 14.12,
+     "end": 14.24,
+     "score": 0.999
+    },
+    {
+     "word": "fait.",
+     "start": 14.24,
+     "end": 14.42,
+     "score": 0.998
+    }
+   ]
+  },
+  {
+   "start": 14.74,
+   "end": 22.12,
+   "text": "Il écrit tout. Dans des cahiers d'écoliers, il raconte la boue, la peur, les officiers, les camarades, sans rien embellir.",
+   "words": [
+    {
+     "word": "Il",
+     "start": 14.74,
+     "end": 15.04,
+     "score": 1.0
+    },
+    {
+     "word": "écrit",
+     "start": 15.04,
+     "end": 15.26,
+     "score": 0.999
+    },
+    {
+     "word": "tout.",
+     "start": 15.26,
+     "end": 15.46,
+     "score": 1.0
+    },
+    {
+     "word": "Dans",
+     "start": 16.2,
+     "end": 16.46,
+     "score": 1.0
+    },
+    {
+     "word": "des",
+     "start": 16.46,
+     "end": 16.58,
+     "score": 0.998
+    },
+    {
+     "word": "cahiers",
+     "start": 16.58,
+     "end": 16.8,
+     "score": 0.999
+    },
+    {
+     "word": "d",
+     "start": 16.8,
+     "end": 16.92,
+     "score": 0.845
+    },
+    {
+     "word": "'écoliers,",
+     "start": 16.92,
+     "end": 17.18,
+     "score": 0.967
+    },
+    {
+     "word": "il",
+     "start": 17.32,
+     "end": 17.38,
+     "score": 1.0
+    },
+    {
+     "word": "raconte",
+     "start": 17.38,
+     "end": 17.7,
+     "score": 1.0
+    },
+    {
+     "word": "la",
+     "start": 17.7,
+     "end": 17.82,
+     "score": 0.999
+    },
+    {
+     "word": "boue,",
+     "start": 17.82,
+     "end": 18.08,
+     "score": 0.998
+    },
+    {
+     "word": "la",
+     "start": 18.28,
+     "end": 18.5,
+     "score": 1.0
+    },
+    {
+     "word": "peur,",
+     "start": 18.5,
+     "end": 18.82,
+     "score": 1.0
+    },
+    {
+     "word": "les",
+     "start": 19.12,
+     "end": 19.36,
+     "score": 1.0
+    },
+    {
+     "word": "officiers,",
+     "start": 19.36,
+     "end": 19.84,
+     "score": 0.999
+    },
+    {
+     "word": "les",
+     "start": 20.3,
+     "end": 20.44,
+     "score": 1.0
+    },
+    {
+     "word": "camarades,",
+     "start": 20.44,
+     "end": 21.02,
+     "score": 1.0
+    },
+    {
+     "word": "sans",
+     "start": 21.24,
+     "end": 21.5,
+     "score": 1.0
+    },
+    {
+     "word": "rien",
+     "start": 21.5,
+     "end": 21.66,
+     "score": 1.0
+    },
+    {
+     "word": "embellir.",
+     "start": 21.66,
+     "end": 22.12,
+     "score": 0.995
+    }
+   ]
+  },
+  {
+   "start": 22.86,
+   "end": 28.78,
+   "text": "En décembre 1915, Bartas est à Neuville-Saint-Vaste, près d'Arras, où il pleut depuis des jours.",
+   "words": [
+    {
+     "word": "En",
+     "start": 22.86,
+     "end": 23.34,
+     "score": 1.0
+    },
+    {
+     "word": "décembre",
+     "start": 23.34,
+     "end": 23.66,
+     "score": 1.0
+    },
+    {
+     "word": "1915,",
+     "start": 23.66,
+     "end": 24.3,
+     "score": 0.997
+    },
+    {
+     "word": "Bartas",
+     "start": 24.52,
+     "end": 24.8,
+     "score": 0.999
+    },
+    {
+     "word": "est",
+     "start": 24.8,
+     "end": 24.92,
+     "score": 1.0
+    },
+    {
+     "word": "à",
+     "start": 24.92,
+     "end": 25.02,
+     "score": 1.0
+    },
+    {
+     "word": "Neuville",
+     "start": 25.02,
+     "end": 25.28,
+     "score": 0.964
+    },
+    {
+     "word": "-Saint",
+     "start": 25.28,
+     "end": 25.5,
+     "score": 0.914
+    },
+    {
+     "word": "-Vaste,",
+     "start": 25.5,
+     "end": 25.78,
+     "score": 0.958
+    },
+    {
+     "word": "près",
+     "start": 26.1,
+     "end": 26.26,
+     "score": 0.999
+    },
+    {
+     "word": "d",
+     "start": 26.26,
+     "end": 26.36,
+     "score": 0.998
+    },
+    {
+     "word": "'Arras,",
+     "start": 26.36,
+     "end": 26.64,
+     "score": 0.974
+    },
+    {
+     "word": "où",
+     "start": 26.92,
+     "end": 27.4,
+     "score": 1.0
+    },
+    {
+     "word": "il",
+     "start": 27.4,
+     "end": 27.62,
+     "score": 1.0
+    },
+    {
+     "word": "pleut",
+     "start": 27.62,
+     "end": 27.9,
+     "score": 0.998
+    },
+    {
+     "word": "depuis",
+     "start": 27.9,
+     "end": 28.16,
+     "score": 1.0
+    },
+    {
+     "word": "des",
+     "start": 28.16,
+     "end": 28.42,
+     "score": 1.0
+    },
+    {
+     "word": "jours.",
+     "start": 28.42,
+     "end": 28.78,
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "start": 29.560000000000002,
+   "end": 31.14,
+   "text": "Les tranchées s'effondrent et se remplissent d'eau.",
+   "words": [
+    {
+     "word": "Les",
+     "start": 29.56,
+     "end": 29.8,
+     "score": 0.885
+    },
+    {
+     "word": "tranchées",
+     "start": 29.8,
+     "end": 30.04,
+     "score": 0.952
+    },
+    {
+     "word": "s",
+     "start": 30.04,
+     "end": 30.16,
+     "score": 0.999
+    },
+    {
+     "word": "'effondrent",
+     "start": 30.16,
+     "end": 30.46,
+     "score": 0.999
+    },
+    {
+     "word": "et",
+     "start": 30.46,
+     "end": 30.54,
+     "score": 0.996
+    },
+    {
+     "word": "se",
+     "start": 30.54,
+     "end": 30.66,
+     "score": 0.999
+    },
+    {
+     "word": "remplissent",
+     "start": 30.66,
+     "end": 30.98,
+     "score": 0.999
+    },
+    {
+     "word": "d",
+     "start": 30.98,
+     "end": 31.08,
+     "score": 1.0
+    },
+    {
+     "word": "'eau.",
+     "start": 31.08,
+     "end": 31.14,
+     "score": 1.0
+    }
+   ]
+  }
+ ],
+ "word_segments": [
+  {
+   "word": "Parmi",
+   "start": 0.68,
+   "end": 1.16,
+   "score": 0.983
+  },
+  {
+   "word": "les",
+   "start": 1.16,
+   "end": 1.26,
+   "score": 1.0
+  },
+  {
+   "word": "poilus,",
+   "start": 1.26,
+   "end": 1.54,
+   "score": 0.934
+  },
+  {
+   "word": "Louis",
+   "start": 1.88,
+   "end": 2.18,
+   "score": 0.998
+  },
+  {
+   "word": "Bartas,",
+   "start": 2.18,
+   "end": 2.66,
+   "score": 0.732
+  },
+  {
+   "word": "âgé",
+   "start": 2.88,
+   "end": 3.14,
+   "score": 0.999
+  },
+  {
+   "word": "de",
+   "start": 3.14,
+   "end": 3.26,
+   "score": 1.0
+  },
+  {
+   "word": "35",
+   "start": 3.26,
+   "end": 3.5,
+   "score": 0.996
+  },
+  {
+   "word": "ans",
+   "start": 3.5,
+   "end": 3.8,
+   "score": 1.0
+  },
+  {
+   "word": "quand",
+   "start": 3.8,
+   "end": 3.92,
+   "score": 0.979
+  },
+  {
+   "word": "la",
+   "start": 3.92,
+   "end": 4.04,
+   "score": 1.0
+  },
+  {
+   "word": "guerre",
+   "start": 4.04,
+   "end": 4.18,
+   "score": 1.0
+  },
+  {
+   "word": "éclate.",
+   "start": 4.18,
+   "end": 4.54,
+   "score": 1.0
+  },
+  {
+   "word": "Il",
+   "start": 4.84,
+   "end": 5.22,
+   "score": 1.0
+  },
+  {
+   "word": "est",
+   "start": 5.22,
+   "end": 5.32,
+   "score": 1.0
+  },
+  {
+   "word": "tonnelier",
+   "start": 5.32,
+   "end": 5.74,
+   "score": 0.946
+  },
+  {
+   "word": "à",
+   "start": 5.74,
+   "end": 6.18,
+   "score": 0.984
+  },
+  {
+   "word": "Pérac",
+   "start": 6.18,
+   "end": 6.5,
+   "score": 0.863
+  },
+  {
+   "word": "-Minervois,",
+   "start": 6.5,
+   "end": 7.0,
+   "score": 0.77
+  },
+  {
+   "word": "un",
+   "start": 7.16,
+   "end": 7.3,
+   "score": 1.0
+  },
+  {
+   "word": "village",
+   "start": 7.3,
+   "end": 7.52,
+   "score": 1.0
+  },
+  {
+   "word": "de",
+   "start": 7.52,
+   "end": 7.68,
+   "score": 1.0
+  },
+  {
+   "word": "vignerons",
+   "start": 7.68,
+   "end": 8.02,
+   "score": 0.877
+  },
+  {
+   "word": "de",
+   "start": 8.02,
+   "end": 8.12,
+   "score": 0.997
+  },
+  {
+   "word": "l",
+   "start": 8.12,
+   "end": 8.2,
+   "score": 0.972
+  },
+  {
+   "word": "'Aude,",
+   "start": 8.2,
+   "end": 8.34,
+   "score": 0.967
+  },
+  {
+   "word": "et",
+   "start": 8.48,
+   "end": 8.66,
+   "score": 1.0
+  },
+  {
+   "word": "il",
+   "start": 8.66,
+   "end": 8.78,
+   "score": 1.0
+  },
+  {
+   "word": "déteste",
+   "start": 8.78,
+   "end": 9.2,
+   "score": 1.0
+  },
+  {
+   "word": "la",
+   "start": 9.2,
+   "end": 9.34,
+   "score": 0.999
+  },
+  {
+   "word": "guerre.",
+   "start": 9.34,
+   "end": 9.58,
+   "score": 1.0
+  },
+  {
+   "word": "Mobilisé,",
+   "start": 10.34,
+   "end": 10.82,
+   "score": 0.996
+  },
+  {
+   "word": "il",
+   "start": 10.92,
+   "end": 10.92,
+   "score": 1.0
+  },
+  {
+   "word": "devient",
+   "start": 10.92,
+   "end": 11.14,
+   "score": 1.0
+  },
+  {
+   "word": "caporal,",
+   "start": 11.14,
+   "end": 11.64,
+   "score": 0.994
+  },
+  {
+   "word": "et",
+   "start": 11.8,
+   "end": 11.9,
+   "score": 1.0
+  },
+  {
+   "word": "pendant",
+   "start": 11.9,
+   "end": 12.14,
+   "score": 1.0
+  },
+  {
+   "word": "4",
+   "start": 12.14,
+   "end": 12.38,
+   "score": 0.836
+  },
+  {
+   "word": "ans,",
+   "start": 12.38,
+   "end": 12.54,
+   "score": 1.0
+  },
+  {
+   "word": "il",
+   "start": 12.76,
+   "end": 13.14,
+   "score": 1.0
+  },
+  {
+   "word": "fait",
+   "start": 13.14,
+   "end": 13.26,
+   "score": 1.0
+  },
+  {
+   "word": "une",
+   "start": 13.26,
+   "end": 13.34,
+   "score": 1.0
+  },
+  {
+   "word": "chose",
+   "start": 13.34,
+   "end": 13.52,
+   "score": 1.0
+  },
+  {
+   "word": "que",
+   "start": 13.52,
+   "end": 13.68,
+   "score": 1.0
+  },
+  {
+   "word": "peu",
+   "start": 13.68,
+   "end": 13.86,
+   "score": 1.0
+  },
+  {
+   "word": "d",
+   "start": 13.86,
+   "end": 14.0,
+   "score": 1.0
+  },
+  {
+   "word": "'hommes",
+   "start": 14.0,
+   "end": 14.12,
+   "score": 0.999
+  },
+  {
+   "word": "ont",
+   "start": 14.12,
+   "end": 14.24,
+   "score": 0.999
+  },
+  {
+   "word": "fait.",
+   "start": 14.24,
+   "end": 14.42,
+   "score": 0.998
+  },
+  {
+   "word": "Il",
+   "start": 14.74,
+   "end": 15.04,
+   "score": 1.0
+  },
+  {
+   "word": "écrit",
+   "start": 15.04,
+   "end": 15.26,
+   "score": 0.999
+  },
+  {
+   "word": "tout.",
+   "start": 15.26,
+   "end": 15.46,
+   "score": 1.0
+  },
+  {
+   "word": "Dans",
+   "start": 16.2,
+   "end": 16.46,
+   "score": 1.0
+  },
+  {
+   "word": "des",
+   "start": 16.46,
+   "end": 16.58,
+   "score": 0.998
+  },
+  {
+   "word": "cahiers",
+   "start": 16.58,
+   "end": 16.8,
+   "score": 0.999
+  },
+  {
+   "word": "d",
+   "start": 16.8,
+   "end": 16.92,
+   "score": 0.845
+  },
+  {
+   "word": "'écoliers,",
+   "start": 16.92,
+   "end": 17.18,
+   "score": 0.967
+  },
+  {
+   "word": "il",
+   "start": 17.32,
+   "end": 17.38,
+   "score": 1.0
+  },
+  {
+   "word": "raconte",
+   "start": 17.38,
+   "end": 17.7,
+   "score": 1.0
+  },
+  {
+   "word": "la",
+   "start": 17.7,
+   "end": 17.82,
+   "score": 0.999
+  },
+  {
+   "word": "boue,",
+   "start": 17.82,
+   "end": 18.08,
+   "score": 0.998
+  },
+  {
+   "word": "la",
+   "start": 18.28,
+   "end": 18.5,
+   "score": 1.0
+  },
+  {
+   "word": "peur,",
+   "start": 18.5,
+   "end": 18.82,
+   "score": 1.0
+  },
+  {
+   "word": "les",
+   "start": 19.12,
+   "end": 19.36,
+   "score": 1.0
+  },
+  {
+   "word": "officiers,",
+   "start": 19.36,
+   "end": 19.84,
+   "score": 0.999
+  },
+  {
+   "word": "les",
+   "start": 20.3,
+   "end": 20.44,
+   "score": 1.0
+  },
+  {
+   "word": "camarades,",
+   "start": 20.44,
+   "end": 21.02,
+   "score": 1.0
+  },
+  {
+   "word": "sans",
+   "start": 21.24,
+   "end": 21.5,
+   "score": 1.0
+  },
+  {
+   "word": "rien",
+   "start": 21.5,
+   "end": 21.66,
+   "score": 1.0
+  },
+  {
+   "word": "embellir.",
+   "start": 21.66,
+   "end": 22.12,
+   "score": 0.995
+  },
+  {
+   "word": "En",
+   "start": 22.86,
+   "end": 23.34,
+   "score": 1.0
+  },
+  {
+   "word": "décembre",
+   "start": 23.34,
+   "end": 23.66,
+   "score": 1.0
+  },
+  {
+   "word": "1915,",
+   "start": 23.66,
+   "end": 24.3,
+   "score": 0.997
+  },
+  {
+   "word": "Bartas",
+   "start": 24.52,
+   "end": 24.8,
+   "score": 0.999
+  },
+  {
+   "word": "est",
+   "start": 24.8,
+   "end": 24.92,
+   "score": 1.0
+  },
+  {
+   "word": "à",
+   "start": 24.92,
+   "end": 25.02,
+   "score": 1.0
+  },
+  {
+   "word": "Neuville",
+   "start": 25.02,
+   "end": 25.28,
+   "score": 0.964
+  },
+  {
+   "word": "-Saint",
+   "start": 25.28,
+   "end": 25.5,
+   "score": 0.914
+  },
+  {
+   "word": "-Vaste,",
+   "start": 25.5,
+   "end": 25.78,
+   "score": 0.958
+  },
+  {
+   "word": "près",
+   "start": 26.1,
+   "end": 26.26,
+   "score": 0.999
+  },
+  {
+   "word": "d",
+   "start": 26.26,
+   "end": 26.36,
+   "score": 0.998
+  },
+  {
+   "word": "'Arras,",
+   "start": 26.36,
+   "end": 26.64,
+   "score": 0.974
+  },
+  {
+   "word": "où",
+   "start": 26.92,
+   "end": 27.4,
+   "score": 1.0
+  },
+  {
+   "word": "il",
+   "start": 27.4,
+   "end": 27.62,
+   "score": 1.0
+  },
+  {
+   "word": "pleut",
+   "start": 27.62,
+   "end": 27.9,
+   "score": 0.998
+  },
+  {
+   "word": "depuis",
+   "start": 27.9,
+   "end": 28.16,
+   "score": 1.0
+  },
+  {
+   "word": "des",
+   "start": 28.16,
+   "end": 28.42,
+   "score": 1.0
+  },
+  {
+   "word": "jours.",
+   "start": 28.42,
+   "end": 28.78,
+   "score": 1.0
+  },
+  {
+   "word": "Les",
+   "start": 29.56,
+   "end": 29.8,
+   "score": 0.885
+  },
+  {
+   "word": "tranchées",
+   "start": 29.8,
+   "end": 30.04,
+   "score": 0.952
+  },
+  {
+   "word": "s",
+   "start": 30.04,
+   "end": 30.16,
+   "score": 0.999
+  },
+  {
+   "word": "'effondrent",
+   "start": 30.16,
+   "end": 30.46,
+   "score": 0.999
+  },
+  {
+   "word": "et",
+   "start": 30.46,
+   "end": 30.54,
+   "score": 0.996
+  },
+  {
+   "word": "se",
+   "start": 30.54,
+   "end": 30.66,
+   "score": 0.999
+  },
+  {
+   "word": "remplissent",
+   "start": 30.66,
+   "end": 30.98,
+   "score": 0.999
+  },
+  {
+   "word": "d",
+   "start": 30.98,
+   "end": 31.08,
+   "score": 1.0
+  },
+  {
+   "word": "'eau.",
+   "start": 31.08,
+   "end": 31.14,
+   "score": 1.0
+  }
+ ]
+}

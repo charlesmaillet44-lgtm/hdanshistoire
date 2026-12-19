@@ -69,16 +69,19 @@ export const PlanClip: React.FC<{
   dureeClip?: number;
   volume?: number;
   zoom?: number;
-}> = ({ src, duree, dureeClip = 7.9, volume = 0, zoom = 1.02 }) => {
+  /** Point de départ dans le clip (s), pour sauter un défaut au début. */
+  depuis?: number;
+}> = ({ src, duree, dureeClip = 7.9, volume = 0, zoom = 1.02, depuis = 0 }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
   // Ralentir jusqu'à 0,6× au maximum ; au-delà, le clip se fige sur sa dernière image.
-  const vitesse = Math.min(1, Math.max(0.6, dureeClip / duree));
+  const vitesse = Math.min(1, Math.max(0.6, (dureeClip - depuis) / duree));
   return (
     <AbsoluteFill style={{ overflow: "hidden", background: couleurs.cendre }}>
       <Video
         src={staticFile(src)}
         playbackRate={vitesse}
+        trimBefore={Math.round(depuis * fps)}
         volume={volume}
         style={{
           width: "100%",

@@ -15,7 +15,7 @@ Toujours répondre **en français**.
 
 ## Règles à respecter
 - Prompts d'images : commencer par « Crée une image : », écrire le prompt en anglais, reprendre le bloc de style commun. Fournir un .docx ou un .pdf, car l'utilisateur ne peut pas ouvrir les .md.
-- Gemini refuse les scènes violentes (exemple : avions qui attaquent des soldats). Il faut alors scinder la scène en plans moins explicites. Il refuse aussi les prompts avec des pièces jointes (« can't edit images ») : écrire un prompt sans référence.
+- Gemini refuse les scènes violentes (exemple : avions qui attaquent des soldats). Il faut alors scinder la scène en plans moins explicites. Les pièces jointes sont de nouveau acceptées : joindre la fiche d'un personnage (« Joindre : P1 ») pour garder le même visage d'une image à l'autre.
 - **Aucun symbole nazi** à l'image (risque de démonétisation). Les aigles et les croix gammées sont à effacer ou à cadrer hors champ.
 - Musique : aucun crédit à ajouter dans la description.
 - Ne pas commiter ni pousser sans accord.

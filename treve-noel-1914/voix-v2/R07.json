@@ -1,0 +1,1262 @@
+{
+ "segments": [
+  {
+   "start": 1.340000000000004,
+   "end": 7.28,
+   "text": "Pour Noël, chaque Britannique reçoit une petite boîte au nom de la princesse Marie, avec du tabac ou des friandises.",
+   "words": [
+    {
+     "word": "Pour",
+     "start": 1.34,
+     "end": 1.86,
+     "score": 0.955
+    },
+    {
+     "word": "Noël,",
+     "start": 1.86,
+     "end": 2.18,
+     "score": 0.999
+    },
+    {
+     "word": "chaque",
+     "start": 2.44,
+     "end": 2.82,
+     "score": 0.999
+    },
+    {
+     "word": "Britannique",
+     "start": 2.82,
+     "end": 3.28,
+     "score": 0.949
+    },
+    {
+     "word": "reçoit",
+     "start": 3.28,
+     "end": 3.5,
+     "score": 0.999
+    },
+    {
+     "word": "une",
+     "start": 3.5,
+     "end": 3.62,
+     "score": 1.0
+    },
+    {
+     "word": "petite",
+     "start": 3.62,
+     "end": 3.82,
+     "score": 1.0
+    },
+    {
+     "word": "boîte",
+     "start": 3.82,
+     "end": 4.16,
+     "score": 1.0
+    },
+    {
+     "word": "au",
+     "start": 4.16,
+     "end": 4.4,
+     "score": 0.977
+    },
+    {
+     "word": "nom",
+     "start": 4.4,
+     "end": 4.5,
+     "score": 1.0
+    },
+    {
+     "word": "de",
+     "start": 4.5,
+     "end": 4.62,
+     "score": 1.0
+    },
+    {
+     "word": "la",
+     "start": 4.62,
+     "end": 4.72,
+     "score": 1.0
+    },
+    {
+     "word": "princesse",
+     "start": 4.72,
+     "end": 5.16,
+     "score": 0.966
+    },
+    {
+     "word": "Marie,",
+     "start": 5.16,
+     "end": 5.44,
+     "score": 0.998
+    },
+    {
+     "word": "avec",
+     "start": 5.72,
+     "end": 6.22,
+     "score": 1.0
+    },
+    {
+     "word": "du",
+     "start": 6.22,
+     "end": 6.36,
+     "score": 1.0
+    },
+    {
+     "word": "tabac",
+     "start": 6.36,
+     "end": 6.62,
+     "score": 1.0
+    },
+    {
+     "word": "ou",
+     "start": 6.62,
+     "end": 6.7,
+     "score": 0.992
+    },
+    {
+     "word": "des",
+     "start": 6.7,
+     "end": 6.8,
+     "score": 1.0
+    },
+    {
+     "word": "friandises.",
+     "start": 6.8,
+     "end": 7.28,
+     "score": 0.999
+    }
+   ]
+  },
+  {
+   "start": 7.54,
+   "end": 10.22,
+   "text": "Les Allemands reçoivent des milliers de petits sapins de chez eux.",
+   "words": [
+    {
+     "word": "Les",
+     "start": 7.54,
+     "end": 8.04,
+     "score": 1.0
+    },
+    {
+     "word": "Allemands",
+     "start": 8.04,
+     "end": 8.34,
+     "score": 0.981
+    },
+    {
+     "word": "reçoivent",
+     "start": 8.34,
+     "end": 8.82,
+     "score": 1.0
+    },
+    {
+     "word": "des",
+     "start": 8.82,
+     "end": 8.92,
+     "score": 1.0
+    },
+    {
+     "word": "milliers",
+     "start": 8.92,
+     "end": 9.14,
+     "score": 1.0
+    },
+    {
+     "word": "de",
+     "start": 9.14,
+     "end": 9.26,
+     "score": 1.0
+    },
+    {
+     "word": "petits",
+     "start": 9.26,
+     "end": 9.46,
+     "score": 1.0
+    },
+    {
+     "word": "sapins",
+     "start": 9.46,
+     "end": 9.8,
+     "score": 0.999
+    },
+    {
+     "word": "de",
+     "start": 9.8,
+     "end": 9.94,
+     "score": 1.0
+    },
+    {
+     "word": "chez",
+     "start": 9.94,
+     "end": 10.06,
+     "score": 1.0
+    },
+    {
+     "word": "eux.",
+     "start": 10.06,
+     "end": 10.22,
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "start": 10.62,
+   "end": 12.9,
+   "text": "Les Français, eux, n'ont pas de cadeau officiel.",
+   "words": [
+    {
+     "word": "Les",
+     "start": 10.62,
+     "end": 10.92,
+     "score": 1.0
+    },
+    {
+     "word": "Français,",
+     "start": 10.92,
+     "end": 11.22,
+     "score": 0.992
+    },
+    {
+     "word": "eux,",
+     "start": 11.36,
+     "end": 11.5,
+     "score": 1.0
+    },
+    {
+     "word": "n",
+     "start": 11.66,
+     "end": 11.94,
+     "score": 1.0
+    },
+    {
+     "word": "'ont",
+     "start": 11.94,
+     "end": 11.96,
+     "score": 1.0
+    },
+    {
+     "word": "pas",
+     "start": 11.96,
+     "end": 12.12,
+     "score": 1.0
+    },
+    {
+     "word": "de",
+     "start": 12.12,
+     "end": 12.24,
+     "score": 1.0
+    },
+    {
+     "word": "cadeau",
+     "start": 12.24,
+     "end": 12.48,
+     "score": 0.871
+    },
+    {
+     "word": "officiel.",
+     "start": 12.48,
+     "end": 12.9,
+     "score": 0.999
+    }
+   ]
+  },
+  {
+   "start": 13.08,
+   "end": 18.78,
+   "text": "Ce sont les familles qui envoient des colis, du saucisson, du tabac et des chaussettes tricotées par les femmes restées à l'arrière.",
+   "words": [
+    {
+     "word": "Ce",
+     "start": 13.08,
+     "end": 13.22,
+     "score": 0.999
+    },
+    {
+     "word": "sont",
+     "start": 13.22,
+     "end": 13.34,
+     "score": 1.0
+    },
+    {
+     "word": "les",
+     "start": 13.34,
+     "end": 13.46,
+     "score": 0.999
+    },
+    {
+     "word": "familles",
+     "start": 13.46,
+     "end": 13.74,
+     "score": 1.0
+    },
+    {
+     "word": "qui",
+     "start": 13.74,
+     "end": 13.9,
+     "score": 1.0
+    },
+    {
+     "word": "envoient",
+     "start": 13.9,
+     "end": 14.16,
+     "score": 0.999
+    },
+    {
+     "word": "des",
+     "start": 14.16,
+     "end": 14.28,
+     "score": 1.0
+    },
+    {
+     "word": "colis,",
+     "start": 14.28,
+     "end": 14.54,
+     "score": 0.999
+    },
+    {
+     "word": "du",
+     "start": 14.88,
+     "end": 15.16,
+     "score": 1.0
+    },
+    {
+     "word": "saucisson,",
+     "start": 15.16,
+     "end": 15.68,
+     "score": 0.999
+    },
+    {
+     "word": "du",
+     "start": 15.9,
+     "end": 15.98,
+     "score": 1.0
+    },
+    {
+     "word": "tabac",
+     "start": 15.98,
+     "end": 16.32,
+     "score": 1.0
+    },
+    {
+     "word": "et",
+     "start": 16.32,
+     "end": 16.76,
+     "score": 0.805
+    },
+    {
+     "word": "des",
+     "start": 16.76,
+     "end": 16.88,
+     "score": 1.0
+    },
+    {
+     "word": "chaussettes",
+     "start": 16.88,
+     "end": 17.18,
+     "score": 1.0
+    },
+    {
+     "word": "tricotées",
+     "start": 17.18,
+     "end": 17.62,
+     "score": 0.998
+    },
+    {
+     "word": "par",
+     "start": 17.62,
+     "end": 17.76,
+     "score": 1.0
+    },
+    {
+     "word": "les",
+     "start": 17.76,
+     "end": 17.86,
+     "score": 1.0
+    },
+    {
+     "word": "femmes",
+     "start": 17.86,
+     "end": 18.06,
+     "score": 1.0
+    },
+    {
+     "word": "restées",
+     "start": 18.06,
+     "end": 18.34,
+     "score": 1.0
+    },
+    {
+     "word": "à",
+     "start": 18.34,
+     "end": 18.46,
+     "score": 1.0
+    },
+    {
+     "word": "l",
+     "start": 18.46,
+     "end": 18.5,
+     "score": 1.0
+    },
+    {
+     "word": "'arrière.",
+     "start": 18.5,
+     "end": 18.78,
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "start": 19.5,
+   "end": 21.76,
+   "text": "Trois armées, trois langues et la même misère.",
+   "words": [
+    {
+     "word": "Trois",
+     "start": 19.5,
+     "end": 19.76,
+     "score": 0.998
+    },
+    {
+     "word": "armées,",
+     "start": 19.76,
+     "end": 20.02,
+     "score": 0.997
+    },
+    {
+     "word": "trois",
+     "start": 20.4,
+     "end": 20.56,
+     "score": 0.999
+    },
+    {
+     "word": "langues",
+     "start": 20.56,
+     "end": 20.88,
+     "score": 1.0
+    },
+    {
+     "word": "et",
+     "start": 20.88,
+     "end": 21.08,
+     "score": 0.996
+    },
+    {
+     "word": "la",
+     "start": 21.08,
+     "end": 21.2,
+     "score": 1.0
+    },
+    {
+     "word": "même",
+     "start": 21.2,
+     "end": 21.36,
+     "score": 1.0
+    },
+    {
+     "word": "misère.",
+     "start": 21.36,
+     "end": 21.76,
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "start": 22.46,
+   "end": 27.66,
+   "text": "Le 7 décembre, le pape Benoît XV demande une trêve pour Noël, mais les gouvernements refusent.",
+   "words": [
+    {
+     "word": "Le",
+     "start": 22.46,
+     "end": 22.9,
+     "score": 1.0
+    },
+    {
+     "word": "7",
+     "start": 22.9,
+     "end": 23.08,
+     "score": 1.0
+    },
+    {
+     "word": "décembre,",
+     "start": 23.08,
+     "end": 23.48,
+     "score": 1.0
+    },
+    {
+     "word": "le",
+     "start": 23.72,
+     "end": 23.98,
+     "score": 1.0
+    },
+    {
+     "word": "pape",
+     "start": 23.98,
+     "end": 24.14,
+     "score": 0.993
+    },
+    {
+     "word": "Benoît",
+     "start": 24.14,
+     "end": 24.4,
+     "score": 0.989
+    },
+    {
+     "word": "XV",
+     "start": 24.4,
+     "end": 24.7,
+     "score": 0.986
+    },
+    {
+     "word": "demande",
+     "start": 24.7,
+     "end": 25.16,
+     "score": 0.998
+    },
+    {
+     "word": "une",
+     "start": 25.16,
+     "end": 25.32,
+     "score": 1.0
+    },
+    {
+     "word": "trêve",
+     "start": 25.32,
+     "end": 25.62,
+     "score": 0.998
+    },
+    {
+     "word": "pour",
+     "start": 25.62,
+     "end": 25.76,
+     "score": 1.0
+    },
+    {
+     "word": "Noël,",
+     "start": 25.76,
+     "end": 26.02,
+     "score": 1.0
+    },
+    {
+     "word": "mais",
+     "start": 26.22,
+     "end": 26.62,
+     "score": 1.0
+    },
+    {
+     "word": "les",
+     "start": 26.62,
+     "end": 26.74,
+     "score": 1.0
+    },
+    {
+     "word": "gouvernements",
+     "start": 26.74,
+     "end": 27.18,
+     "score": 0.999
+    },
+    {
+     "word": "refusent.",
+     "start": 27.18,
+     "end": 27.66,
+     "score": 0.999
+    }
+   ]
+  },
+  {
+   "start": 27.92,
+   "end": 29.7,
+   "text": "Les soldats vont en décider autrement.",
+   "words": [
+    {
+     "word": "Les",
+     "start": 27.92,
+     "end": 28.44,
+     "score": 0.999
+    },
+    {
+     "word": "soldats",
+     "start": 28.44,
+     "end": 28.74,
+     "score": 1.0
+    },
+    {
+     "word": "vont",
+     "start": 28.74,
+     "end": 28.94,
+     "score": 0.973
+    },
+    {
+     "word": "en",
+     "start": 28.94,
+     "end": 29.08,
+     "score": 0.991
+    },
+    {
+     "word": "décider",
+     "start": 29.08,
+     "end": 29.32,
+     "score": 0.999
+    },
+    {
+     "word": "autrement.",
+     "start": 29.32,
+     "end": 29.7,
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "start": 30.0,
+   "end": 30.22,
+   "text": "Merci d'avoir regardé cette vidéo !",
+   "words": [
+    {
+     "word": "Merci",
+     "start": 30.0,
+     "end": 30.22,
+     "score": 0.146
+    },
+    {
+     "word": "d",
+     "start": 30.22,
+     "end": 30.22,
+     "score": 0.264
+    },
+    {
+     "word": "'avoir",
+     "start": 30.22,
+     "end": 30.22,
+     "score": 0.988
+    },
+    {
+     "word": "regardé",
+     "start": 30.22,
+     "end": 30.22,
+     "score": 0.992
+    },
+    {
+     "word": "cette",
+     "start": 30.22,
+     "end": 30.22,
+     "score": 0.971
+    },
+    {
+     "word": "vidéo",
+     "start": 30.22,
+     "end": 30.22,
+     "score": 0.992
+    },
+    {
+     "word": "!",
+     "start": 30.22,
+     "end": 30.22,
+     "score": 0.988
+    }
+   ]
+  }
+ ],
+ "word_segments": [
+  {
+   "word": "Pour",
+   "start": 1.34,
+   "end": 1.86,
+   "score": 0.955
+  },
+  {
+   "word": "Noël,",
+   "start": 1.86,
+   "end": 2.18,
+   "score": 0.999
+  },
+  {
+   "word": "chaque",
+   "start": 2.44,
+   "end": 2.82,
+   "score": 0.999
+  },
+  {
+   "word": "Britannique",
+   "start": 2.82,
+   "end": 3.28,
+   "score": 0.949
+  },
+  {
+   "word": "reçoit",
+   "start": 3.28,
+   "end": 3.5,
+   "score": 0.999
+  },
+  {
+   "word": "une",
+   "start": 3.5,
+   "end": 3.62,
+   "score": 1.0
+  },
+  {
+   "word": "petite",
+   "start": 3.62,
+   "end": 3.82,
+   "score": 1.0
+  },
+  {
+   "word": "boîte",
+   "start": 3.82,
+   "end": 4.16,
+   "score": 1.0
+  },
+  {
+   "word": "au",
+   "start": 4.16,
+   "end": 4.4,
+   "score": 0.977
+  },
+  {
+   "word": "nom",
+   "start": 4.4,
+   "end": 4.5,
+   "score": 1.0
+  },
+  {
+   "word": "de",
+   "start": 4.5,
+   "end": 4.62,
+   "score": 1.0
+  },
+  {
+   "word": "la",
+   "start": 4.62,
+   "end": 4.72,
+   "score": 1.0
+  },
+  {
+   "word": "princesse",
+   "start": 4.72,
+   "end": 5.16,
+   "score": 0.966
+  },
+  {
+   "word": "Marie,",
+   "start": 5.16,
+   "end": 5.44,
+   "score": 0.998
+  },
+  {
+   "word": "avec",
+   "start": 5.72,
+   "end": 6.22,
+   "score": 1.0
+  },
+  {
+   "word": "du",
+   "start": 6.22,
+   "end": 6.36,
+   "score": 1.0
+  },
+  {
+   "word": "tabac",
+   "start": 6.36,
+   "end": 6.62,
+   "score": 1.0
+  },
+  {
+   "word": "ou",
+   "start": 6.62,
+   "end": 6.7,
+   "score": 0.992
+  },
+  {
+   "word": "des",
+   "start": 6.7,
+   "end": 6.8,
+   "score": 1.0
+  },
+  {
+   "word": "friandises.",
+   "start": 6.8,
+   "end": 7.28,
+   "score": 0.999
+  },
+  {
+   "word": "Les",
+   "start": 7.54,
+   "end": 8.04,
+   "score": 1.0
+  },
+  {
+   "word": "Allemands",
+   "start": 8.04,
+   "end": 8.34,
+   "score": 0.981
+  },
+  {
+   "word": "reçoivent",
+   "start": 8.34,
+   "end": 8.82,
+   "score": 1.0
+  },
+  {
+   "word": "des",
+   "start": 8.82,
+   "end": 8.92,
+   "score": 1.0
+  },
+  {
+   "word": "milliers",
+   "start": 8.92,
+   "end": 9.14,
+   "score": 1.0
+  },
+  {
+   "word": "de",
+   "start": 9.14,
+   "end": 9.26,
+   "score": 1.0
+  },
+  {
+   "word": "petits",
+   "start": 9.26,
+   "end": 9.46,
+   "score": 1.0
+  },
+  {
+   "word": "sapins",
+   "start": 9.46,
+   "end": 9.8,
+   "score": 0.999
+  },
+  {
+   "word": "de",
+   "start": 9.8,
+   "end": 9.94,
+   "score": 1.0
+  },
+  {
+   "word": "chez",
+   "start": 9.94,
+   "end": 10.06,
+   "score": 1.0
+  },
+  {
+   "word": "eux.",
+   "start": 10.06,
+   "end": 10.22,
+   "score": 1.0
+  },
+  {
+   "word": "Les",
+   "start": 10.62,
+   "end": 10.92,
+   "score": 1.0
+  },
+  {
+   "word": "Français,",
+   "start": 10.92,
+   "end": 11.22,
+   "score": 0.992
+  },
+  {
+   "word": "eux,",
+   "start": 11.36,
+   "end": 11.5,
+   "score": 1.0
+  },
+  {
+   "word": "n",
+   "start": 11.66,
+   "end": 11.94,
+   "score": 1.0
+  },
+  {
+   "word": "'ont",
+   "start": 11.94,
+   "end": 11.96,
+   "score": 1.0
+  },
+  {
+   "word": "pas",
+   "start": 11.96,
+   "end": 12.12,
+   "score": 1.0
+  },
+  {
+   "word": "de",
+   "start": 12.12,
+   "end": 12.24,
+   "score": 1.0
+  },
+  {
+   "word": "cadeau",
+   "start": 12.24,
+   "end": 12.48,
+   "score": 0.871
+  },
+  {
+   "word": "officiel.",
+   "start": 12.48,
+   "end": 12.9,
+   "score": 0.999
+  },
+  {
+   "word": "Ce",
+   "start": 13.08,
+   "end": 13.22,
+   "score": 0.999
+  },
+  {
+   "word": "sont",
+   "start": 13.22,
+   "end": 13.34,
+   "score": 1.0
+  },
+  {
+   "word": "les",
+   "start": 13.34,
+   "end": 13.46,
+   "score": 0.999
+  },
+  {
+   "word": "familles",
+   "start": 13.46,
+   "end": 13.74,
+   "score": 1.0
+  },
+  {
+   "word": "qui",
+   "start": 13.74,
+   "end": 13.9,
+   "score": 1.0
+  },
+  {
+   "word": "envoient",
+   "start": 13.9,
+   "end": 14.16,
+   "score": 0.999
+  },
+  {
+   "word": "des",
+   "start": 14.16,
+   "end": 14.28,
+   "score": 1.0
+  },
+  {
+   "word": "colis,",
+   "start": 14.28,
+   "end": 14.54,
+   "score": 0.999
+  },
+  {
+   "word": "du",
+   "start": 14.88,
+   "end": 15.16,
+   "score": 1.0
+  },
+  {
+   "word": "saucisson,",
+   "start": 15.16,
+   "end": 15.68,
+   "score": 0.999
+  },
+  {
+   "word": "du",
+   "start": 15.9,
+   "end": 15.98,
+   "score": 1.0
+  },
+  {
+   "word": "tabac",
+   "start": 15.98,
+   "end": 16.32,
+   "score": 1.0
+  },
+  {
+   "word": "et",
+   "start": 16.32,
+   "end": 16.76,
+   "score": 0.805
+  },
+  {
+   "word": "des",
+   "start": 16.76,
+   "end": 16.88,
+   "score": 1.0
+  },
+  {
+   "word": "chaussettes",
+   "start": 16.88,
+   "end": 17.18,
+   "score": 1.0
+  },
+  {
+   "word": "tricotées",
+   "start": 17.18,
+   "end": 17.62,
+   "score": 0.998
+  },
+  {
+   "word": "par",
+   "start": 17.62,
+   "end": 17.76,
+   "score": 1.0
+  },
+  {
+   "word": "les",
+   "start": 17.76,
+   "end": 17.86,
+   "score": 1.0
+  },
+  {
+   "word": "femmes",
+   "start": 17.86,
+   "end": 18.06,
+   "score": 1.0
+  },
+  {
+   "word": "restées",
+   "start": 18.06,
+   "end": 18.34,
+   "score": 1.0
+  },
+  {
+   "word": "à",
+   "start": 18.34,
+   "end": 18.46,
+   "score": 1.0
+  },
+  {
+   "word": "l",
+   "start": 18.46,
+   "end": 18.5,
+   "score": 1.0
+  },
+  {
+   "word": "'arrière.",
+   "start": 18.5,
+   "end": 18.78,
+   "score": 1.0
+  },
+  {
+   "word": "Trois",
+   "start": 19.5,
+   "end": 19.76,
+   "score": 0.998
+  },
+  {
+   "word": "armées,",
+   "start": 19.76,
+   "end": 20.02,
+   "score": 0.997
+  },
+  {
+   "word": "trois",
+   "start": 20.4,
+   "end": 20.56,
+   "score": 0.999
+  },
+  {
+   "word": "langues",
+   "start": 20.56,
+   "end": 20.88,
+   "score": 1.0
+  },
+  {
+   "word": "et",
+   "start": 20.88,
+   "end": 21.08,
+   "score": 0.996
+  },
+  {
+   "word": "la",
+   "start": 21.08,
+   "end": 21.2,
+   "score": 1.0
+  },
+  {
+   "word": "même",
+   "start": 21.2,
+   "end": 21.36,
+   "score": 1.0
+  },
+  {
+   "word": "misère.",
+   "start": 21.36,
+   "end": 21.76,
+   "score": 1.0
+  },
+  {
+   "word": "Le",
+   "start": 22.46,
+   "end": 22.9,
+   "score": 1.0
+  },
+  {
+   "word": "7",
+   "start": 22.9,
+   "end": 23.08,
+   "score": 1.0
+  },
+  {
+   "word": "décembre,",
+   "start": 23.08,
+   "end": 23.48,
+   "score": 1.0
+  },
+  {
+   "word": "le",
+   "start": 23.72,
+   "end": 23.98,
+   "score": 1.0
+  },
+  {
+   "word": "pape",
+   "start": 23.98,
+   "end": 24.14,
+   "score": 0.993
+  },
+  {
+   "word": "Benoît",
+   "start": 24.14,
+   "end": 24.4,
+   "score": 0.989
+  },
+  {
+   "word": "XV",
+   "start": 24.4,
+   "end": 24.7,
+   "score": 0.986
+  },
+  {
+   "word": "demande",
+   "start": 24.7,
+   "end": 25.16,
+   "score": 0.998
+  },
+  {
+   "word": "une",
+   "start": 25.16,
+   "end": 25.32,
+   "score": 1.0
+  },
+  {
+   "word": "trêve",
+   "start": 25.32,
+   "end": 25.62,
+   "score": 0.998
+  },
+  {
+   "word": "pour",
+   "start": 25.62,
+   "end": 25.76,
+   "score": 1.0
+  },
+  {
+   "word": "Noël,",
+   "start": 25.76,
+   "end": 26.02,
+   "score": 1.0
+  },
+  {
+   "word": "mais",
+   "start": 26.22,
+   "end": 26.62,
+   "score": 1.0
+  },
+  {
+   "word": "les",
+   "start": 26.62,
+   "end": 26.74,
+   "score": 1.0
+  },
+  {
+   "word": "gouvernements",
+   "start": 26.74,
+   "end": 27.18,
+   "score": 0.999
+  },
+  {
+   "word": "refusent.",
+   "start": 27.18,
+   "end": 27.66,
+   "score": 0.999
+  },
+  {
+   "word": "Les",
+   "start": 27.92,
+   "end": 28.44,
+   "score": 0.999
+  },
+  {
+   "word": "soldats",
+   "start": 28.44,
+   "end": 28.74,
+   "score": 1.0
+  },
+  {
+   "word": "vont",
+   "start": 28.74,
+   "end": 28.94,
+   "score": 0.973
+  },
+  {
+   "word": "en",
+   "start": 28.94,
+   "end": 29.08,
+   "score": 0.991
+  },
+  {
+   "word": "décider",
+   "start": 29.08,
+   "end": 29.32,
+   "score": 0.999
+  },
+  {
+   "word": "autrement.",
+   "start": 29.32,
+   "end": 29.7,
+   "score": 1.0
+  },
+  {
+   "word": "Merci",
+   "start": 30.0,
+   "end": 30.22,
+   "score": 0.146
+  },
+  {
+   "word": "d",
+   "start": 30.22,
+   "end": 30.22,
+   "score": 0.264
+  },
+  {
+   "word": "'avoir",
+   "start": 30.22,
+   "end": 30.22,
+   "score": 0.988
+  },
+  {
+   "word": "regardé",
+   "start": 30.22,
+   "end": 30.22,
+   "score": 0.992
+  },
+  {
+   "word": "cette",
+   "start": 30.22,
+   "end": 30.22,
+   "score": 0.971
+  },
+  {
+   "word": "vidéo",
+   "start": 30.22,
+   "end": 30.22,
+   "score": 0.992
+  },
+  {
+   "word": "!",
+   "start": 30.22,
+   "end": 30.22,
+   "score": 0.988
+  }
+ ]
+}

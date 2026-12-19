@@ -1,0 +1,1750 @@
+{
+ "segments": [
+  {
+   "start": 0.980000000000004,
+   "end": 4.02,
+   "text": "Mais pour l'état-major, ces trêves spontanées sont un danger.",
+   "words": [
+    {
+     "word": "Mais",
+     "start": 0.98,
+     "end": 1.5,
+     "score": 0.991
+    },
+    {
+     "word": "pour",
+     "start": 1.5,
+     "end": 1.7,
+     "score": 0.988
+    },
+    {
+     "word": "l",
+     "start": 1.7,
+     "end": 1.8,
+     "score": 1.0
+    },
+    {
+     "word": "'état",
+     "start": 1.8,
+     "end": 1.9,
+     "score": 0.979
+    },
+    {
+     "word": "-major,",
+     "start": 1.9,
+     "end": 2.28,
+     "score": 0.993
+    },
+    {
+     "word": "ces",
+     "start": 2.46,
+     "end": 2.62,
+     "score": 0.988
+    },
+    {
+     "word": "trêves",
+     "start": 2.62,
+     "end": 3.0,
+     "score": 0.977
+    },
+    {
+     "word": "spontanées",
+     "start": 3.0,
+     "end": 3.5,
+     "score": 1.0
+    },
+    {
+     "word": "sont",
+     "start": 3.5,
+     "end": 3.66,
+     "score": 1.0
+    },
+    {
+     "word": "un",
+     "start": 3.66,
+     "end": 3.8,
+     "score": 0.847
+    },
+    {
+     "word": "danger.",
+     "start": 3.8,
+     "end": 4.02,
+     "score": 0.997
+    }
+   ]
+  },
+  {
+   "start": 4.620000000000004,
+   "end": 7.22,
+   "text": "Dès 1914, les ordres tombent des deux côtés.",
+   "words": [
+    {
+     "word": "Dès",
+     "start": 4.62,
+     "end": 5.14,
+     "score": 0.999
+    },
+    {
+     "word": "1914,",
+     "start": 5.14,
+     "end": 5.54,
+     "score": 1.0
+    },
+    {
+     "word": "les",
+     "start": 6.0,
+     "end": 6.12,
+     "score": 1.0
+    },
+    {
+     "word": "ordres",
+     "start": 6.12,
+     "end": 6.38,
+     "score": 0.996
+    },
+    {
+     "word": "tombent",
+     "start": 6.38,
+     "end": 6.7,
+     "score": 0.999
+    },
+    {
+     "word": "des",
+     "start": 6.7,
+     "end": 6.82,
+     "score": 0.999
+    },
+    {
+     "word": "deux",
+     "start": 6.82,
+     "end": 6.92,
+     "score": 0.999
+    },
+    {
+     "word": "côtés.",
+     "start": 6.92,
+     "end": 7.22,
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "start": 7.86,
+   "end": 9.38,
+   "text": "Toute fraternisation est interdite.",
+   "words": [
+    {
+     "word": "Toute",
+     "start": 7.86,
+     "end": 8.06,
+     "score": 0.999
+    },
+    {
+     "word": "fraternisation",
+     "start": 8.06,
+     "end": 8.64,
+     "score": 1.0
+    },
+    {
+     "word": "est",
+     "start": 8.64,
+     "end": 8.86,
+     "score": 1.0
+    },
+    {
+     "word": "interdite.",
+     "start": 8.86,
+     "end": 9.38,
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "start": 9.6,
+   "end": 11.94,
+   "text": "Ceux qui recommencent risquent le conseil de guerre.",
+   "words": [
+    {
+     "word": "Ceux",
+     "start": 9.6,
+     "end": 9.98,
+     "score": 0.765
+    },
+    {
+     "word": "qui",
+     "start": 9.98,
+     "end": 10.02,
+     "score": 1.0
+    },
+    {
+     "word": "recommencent",
+     "start": 10.02,
+     "end": 10.46,
+     "score": 0.99
+    },
+    {
+     "word": "risquent",
+     "start": 10.46,
+     "end": 11.08,
+     "score": 0.991
+    },
+    {
+     "word": "le",
+     "start": 11.08,
+     "end": 11.22,
+     "score": 1.0
+    },
+    {
+     "word": "conseil",
+     "start": 11.22,
+     "end": 11.54,
+     "score": 0.976
+    },
+    {
+     "word": "de",
+     "start": 11.54,
+     "end": 11.64,
+     "score": 1.0
+    },
+    {
+     "word": "guerre.",
+     "start": 11.64,
+     "end": 11.94,
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "start": 12.3,
+   "end": 15.4,
+   "text": "Certaines unités trop amicales sont déplacées vers d'autres secteurs,",
+   "words": [
+    {
+     "word": "Certaines",
+     "start": 12.3,
+     "end": 12.82,
+     "score": 0.999
+    },
+    {
+     "word": "unités",
+     "start": 12.82,
+     "end": 13.16,
+     "score": 1.0
+    },
+    {
+     "word": "trop",
+     "start": 13.16,
+     "end": 13.64,
+     "score": 0.481
+    },
+    {
+     "word": "amicales",
+     "start": 13.64,
+     "end": 14.08,
+     "score": 0.997
+    },
+    {
+     "word": "sont",
+     "start": 14.08,
+     "end": 14.2,
+     "score": 1.0
+    },
+    {
+     "word": "déplacées",
+     "start": 14.2,
+     "end": 14.62,
+     "score": 0.997
+    },
+    {
+     "word": "vers",
+     "start": 14.62,
+     "end": 14.78,
+     "score": 1.0
+    },
+    {
+     "word": "d",
+     "start": 14.78,
+     "end": 14.86,
+     "score": 1.0
+    },
+    {
+     "word": "'autres",
+     "start": 14.86,
+     "end": 14.98,
+     "score": 1.0
+    },
+    {
+     "word": "secteurs,",
+     "start": 14.98,
+     "end": 15.4,
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "start": 15.56,
+   "end": 18.44,
+   "text": "et pour Noël 1915, les généraux prennent les devants.",
+   "words": [
+    {
+     "word": "et",
+     "start": 15.56,
+     "end": 16.0,
+     "score": 1.0
+    },
+    {
+     "word": "pour",
+     "start": 16.0,
+     "end": 16.18,
+     "score": 1.0
+    },
+    {
+     "word": "Noël",
+     "start": 16.18,
+     "end": 16.42,
+     "score": 0.997
+    },
+    {
+     "word": "1915,",
+     "start": 16.42,
+     "end": 17.14,
+     "score": 0.997
+    },
+    {
+     "word": "les",
+     "start": 17.4,
+     "end": 17.52,
+     "score": 1.0
+    },
+    {
+     "word": "généraux",
+     "start": 17.52,
+     "end": 17.82,
+     "score": 0.998
+    },
+    {
+     "word": "prennent",
+     "start": 17.82,
+     "end": 18.08,
+     "score": 1.0
+    },
+    {
+     "word": "les",
+     "start": 18.08,
+     "end": 18.18,
+     "score": 0.998
+    },
+    {
+     "word": "devants.",
+     "start": 18.18,
+     "end": 18.44,
+     "score": 0.992
+    }
+   ]
+  },
+  {
+   "start": 18.78,
+   "end": 20.36,
+   "text": "Pour qu'aucune trêve ne recommence,",
+   "words": [
+    {
+     "word": "Pour",
+     "start": 18.78,
+     "end": 19.14,
+     "score": 1.0
+    },
+    {
+     "word": "qu",
+     "start": 19.14,
+     "end": 19.3,
+     "score": 1.0
+    },
+    {
+     "word": "'aucune",
+     "start": 19.3,
+     "end": 19.5,
+     "score": 1.0
+    },
+    {
+     "word": "trêve",
+     "start": 19.5,
+     "end": 19.74,
+     "score": 1.0
+    },
+    {
+     "word": "ne",
+     "start": 19.74,
+     "end": 19.86,
+     "score": 1.0
+    },
+    {
+     "word": "recommence,",
+     "start": 19.86,
+     "end": 20.36,
+     "score": 0.996
+    }
+   ]
+  },
+  {
+   "start": 20.76,
+   "end": 23.8,
+   "text": "des tirs d'artillerie sont ordonnés pendant la nuit de Noël et le jour même.",
+   "words": [
+    {
+     "word": "des",
+     "start": 20.76,
+     "end": 20.9,
+     "score": 0.998
+    },
+    {
+     "word": "tirs",
+     "start": 20.9,
+     "end": 21.12,
+     "score": 0.998
+    },
+    {
+     "word": "d",
+     "start": 21.12,
+     "end": 21.24,
+     "score": 1.0
+    },
+    {
+     "word": "'artillerie",
+     "start": 21.24,
+     "end": 21.64,
+     "score": 0.998
+    },
+    {
+     "word": "sont",
+     "start": 21.64,
+     "end": 21.8,
+     "score": 1.0
+    },
+    {
+     "word": "ordonnés",
+     "start": 21.8,
+     "end": 22.24,
+     "score": 0.993
+    },
+    {
+     "word": "pendant",
+     "start": 22.24,
+     "end": 22.42,
+     "score": 1.0
+    },
+    {
+     "word": "la",
+     "start": 22.42,
+     "end": 22.56,
+     "score": 1.0
+    },
+    {
+     "word": "nuit",
+     "start": 22.56,
+     "end": 22.7,
+     "score": 1.0
+    },
+    {
+     "word": "de",
+     "start": 22.7,
+     "end": 22.78,
+     "score": 1.0
+    },
+    {
+     "word": "Noël",
+     "start": 22.78,
+     "end": 23.06,
+     "score": 1.0
+    },
+    {
+     "word": "et",
+     "start": 23.06,
+     "end": 23.32,
+     "score": 0.886
+    },
+    {
+     "word": "le",
+     "start": 23.32,
+     "end": 23.44,
+     "score": 1.0
+    },
+    {
+     "word": "jour",
+     "start": 23.44,
+     "end": 23.56,
+     "score": 1.0
+    },
+    {
+     "word": "même.",
+     "start": 23.56,
+     "end": 23.8,
+     "score": 0.993
+    }
+   ]
+  },
+  {
+   "start": 24.22,
+   "end": 26.68,
+   "text": "Il y aura encore quelques rencontres isolées,",
+   "words": [
+    {
+     "word": "Il",
+     "start": 24.22,
+     "end": 24.72,
+     "score": 0.999
+    },
+    {
+     "word": "y",
+     "start": 24.72,
+     "end": 24.8,
+     "score": 0.999
+    },
+    {
+     "word": "aura",
+     "start": 24.8,
+     "end": 25.08,
+     "score": 0.993
+    },
+    {
+     "word": "encore",
+     "start": 25.08,
+     "end": 25.46,
+     "score": 1.0
+    },
+    {
+     "word": "quelques",
+     "start": 25.46,
+     "end": 25.88,
+     "score": 1.0
+    },
+    {
+     "word": "rencontres",
+     "start": 25.88,
+     "end": 26.34,
+     "score": 1.0
+    },
+    {
+     "word": "isolées,",
+     "start": 26.34,
+     "end": 26.68,
+     "score": 0.999
+    }
+   ]
+  },
+  {
+   "start": 26.86,
+   "end": 29.28,
+   "text": "mais plus jamais rien de comparable à 1914.",
+   "words": [
+    {
+     "word": "mais",
+     "start": 26.86,
+     "end": 27.46,
+     "score": 1.0
+    },
+    {
+     "word": "plus",
+     "start": 27.46,
+     "end": 27.7,
+     "score": 0.999
+    },
+    {
+     "word": "jamais",
+     "start": 27.7,
+     "end": 27.92,
+     "score": 1.0
+    },
+    {
+     "word": "rien",
+     "start": 27.92,
+     "end": 28.1,
+     "score": 1.0
+    },
+    {
+     "word": "de",
+     "start": 28.1,
+     "end": 28.22,
+     "score": 1.0
+    },
+    {
+     "word": "comparable",
+     "start": 28.22,
+     "end": 28.62,
+     "score": 0.999
+    },
+    {
+     "word": "à",
+     "start": 28.62,
+     "end": 28.8,
+     "score": 0.96
+    },
+    {
+     "word": "1914.",
+     "start": 28.8,
+     "end": 29.28,
+     "score": 0.999
+    }
+   ]
+  },
+  {
+   "start": 30.0,
+   "end": 31.4,
+   "text": "La guerre va durer encore trois ans.",
+   "words": [
+    {
+     "word": "La",
+     "start": 30.0,
+     "end": 30.32,
+     "score": 0.953
+    },
+    {
+     "word": "guerre",
+     "start": 30.32,
+     "end": 30.5,
+     "score": 0.999
+    },
+    {
+     "word": "va",
+     "start": 30.5,
+     "end": 30.62,
+     "score": 1.0
+    },
+    {
+     "word": "durer",
+     "start": 30.62,
+     "end": 30.84,
+     "score": 1.0
+    },
+    {
+     "word": "encore",
+     "start": 30.84,
+     "end": 31.0,
+     "score": 1.0
+    },
+    {
+     "word": "trois",
+     "start": 31.0,
+     "end": 31.22,
+     "score": 0.87
+    },
+    {
+     "word": "ans.",
+     "start": 31.22,
+     "end": 31.4,
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "start": 31.78,
+   "end": 34.18,
+   "text": "Elle fera près de 10 millions de morts parmi les soldats.",
+   "words": [
+    {
+     "word": "Elle",
+     "start": 31.78,
+     "end": 32.22,
+     "score": 0.998
+    },
+    {
+     "word": "fera",
+     "start": 32.22,
+     "end": 32.4,
+     "score": 0.999
+    },
+    {
+     "word": "près",
+     "start": 32.4,
+     "end": 32.6,
+     "score": 0.999
+    },
+    {
+     "word": "de",
+     "start": 32.6,
+     "end": 32.76,
+     "score": 1.0
+    },
+    {
+     "word": "10",
+     "start": 32.76,
+     "end": 32.88,
+     "score": 0.779
+    },
+    {
+     "word": "millions",
+     "start": 32.88,
+     "end": 33.1,
+     "score": 1.0
+    },
+    {
+     "word": "de",
+     "start": 33.1,
+     "end": 33.2,
+     "score": 1.0
+    },
+    {
+     "word": "morts",
+     "start": 33.2,
+     "end": 33.42,
+     "score": 0.999
+    },
+    {
+     "word": "parmi",
+     "start": 33.42,
+     "end": 33.72,
+     "score": 1.0
+    },
+    {
+     "word": "les",
+     "start": 33.72,
+     "end": 33.82,
+     "score": 1.0
+    },
+    {
+     "word": "soldats.",
+     "start": 33.82,
+     "end": 34.18,
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "start": 34.98,
+   "end": 36.14,
+   "text": "Louis Bertas, lui, survivra.",
+   "words": [
+    {
+     "word": "Louis",
+     "start": 34.98,
+     "end": 35.14,
+     "score": 0.855
+    },
+    {
+     "word": "Bertas,",
+     "start": 35.14,
+     "end": 35.5,
+     "score": 0.744
+    },
+    {
+     "word": "lui,",
+     "start": 35.54,
+     "end": 35.66,
+     "score": 1.0
+    },
+    {
+     "word": "survivra.",
+     "start": 35.82,
+     "end": 36.14,
+     "score": 0.999
+    }
+   ]
+  },
+  {
+   "start": 36.42,
+   "end": 39.26,
+   "text": "Il rentrera à Périac-Minervois et reprendra ses tonneaux.",
+   "words": [
+    {
+     "word": "Il",
+     "start": 36.42,
+     "end": 36.76,
+     "score": 1.0
+    },
+    {
+     "word": "rentrera",
+     "start": 36.76,
+     "end": 37.28,
+     "score": 1.0
+    },
+    {
+     "word": "à",
+     "start": 37.28,
+     "end": 37.5,
+     "score": 1.0
+    },
+    {
+     "word": "Périac",
+     "start": 37.5,
+     "end": 37.86,
+     "score": 0.663
+    },
+    {
+     "word": "-Minervois",
+     "start": 37.86,
+     "end": 38.32,
+     "score": 0.815
+    },
+    {
+     "word": "et",
+     "start": 38.32,
+     "end": 38.44,
+     "score": 0.999
+    },
+    {
+     "word": "reprendra",
+     "start": 38.44,
+     "end": 38.82,
+     "score": 0.999
+    },
+    {
+     "word": "ses",
+     "start": 38.82,
+     "end": 39.0,
+     "score": 0.972
+    },
+    {
+     "word": "tonneaux.",
+     "start": 39.0,
+     "end": 39.26,
+     "score": 0.985
+    }
+   ]
+  },
+  {
+   "start": 39.82,
+   "end": 41.9,
+   "text": "Ses cahiers publiés paraissent en 1978",
+   "words": [
+    {
+     "word": "Ses",
+     "start": 39.82,
+     "end": 40.0,
+     "score": 0.803
+    },
+    {
+     "word": "cahiers",
+     "start": 40.0,
+     "end": 40.26,
+     "score": 0.992
+    },
+    {
+     "word": "publiés",
+     "start": 40.26,
+     "end": 40.64,
+     "score": 0.997
+    },
+    {
+     "word": "paraissent",
+     "start": 40.64,
+     "end": 40.96,
+     "score": 0.995
+    },
+    {
+     "word": "en",
+     "start": 40.96,
+     "end": 41.08,
+     "score": 1.0
+    },
+    {
+     "word": "1978",
+     "start": 41.08,
+     "end": 41.9,
+     "score": 0.999
+    }
+   ]
+  },
+  {
+   "start": 41.9,
+   "end": 44.92,
+   "text": "et deviennent l'un des témoignages les plus lus de la Grande Guerre.",
+   "words": [
+    {
+     "word": "et",
+     "start": 41.9,
+     "end": 42.66,
+     "score": 0.975
+    },
+    {
+     "word": "deviennent",
+     "start": 42.66,
+     "end": 42.98,
+     "score": 0.999
+    },
+    {
+     "word": "l",
+     "start": 42.98,
+     "end": 43.08,
+     "score": 1.0
+    },
+    {
+     "word": "'un",
+     "start": 43.08,
+     "end": 43.12,
+     "score": 1.0
+    },
+    {
+     "word": "des",
+     "start": 43.12,
+     "end": 43.22,
+     "score": 1.0
+    },
+    {
+     "word": "témoignages",
+     "start": 43.22,
+     "end": 43.66,
+     "score": 0.999
+    },
+    {
+     "word": "les",
+     "start": 43.66,
+     "end": 43.76,
+     "score": 0.999
+    },
+    {
+     "word": "plus",
+     "start": 43.76,
+     "end": 43.92,
+     "score": 1.0
+    },
+    {
+     "word": "lus",
+     "start": 43.92,
+     "end": 44.14,
+     "score": 0.984
+    },
+    {
+     "word": "de",
+     "start": 44.14,
+     "end": 44.24,
+     "score": 1.0
+    },
+    {
+     "word": "la",
+     "start": 44.24,
+     "end": 44.36,
+     "score": 1.0
+    },
+    {
+     "word": "Grande",
+     "start": 44.36,
+     "end": 44.52,
+     "score": 0.887
+    },
+    {
+     "word": "Guerre.",
+     "start": 44.52,
+     "end": 44.92,
+     "score": 0.997
+    }
+   ]
+  }
+ ],
+ "word_segments": [
+  {
+   "word": "Mais",
+   "start": 0.98,
+   "end": 1.5,
+   "score": 0.991
+  },
+  {
+   "word": "pour",
+   "start": 1.5,
+   "end": 1.7,
+   "score": 0.988
+  },
+  {
+   "word": "l",
+   "start": 1.7,
+   "end": 1.8,
+   "score": 1.0
+  },
+  {
+   "word": "'état",
+   "start": 1.8,
+   "end": 1.9,
+   "score": 0.979
+  },
+  {
+   "word": "-major,",
+   "start": 1.9,
+   "end": 2.28,
+   "score": 0.993
+  },
+  {
+   "word": "ces",
+   "start": 2.46,
+   "end": 2.62,
+   "score": 0.988
+  },
+  {
+   "word": "trêves",
+   "start": 2.62,
+   "end": 3.0,
+   "score": 0.977
+  },
+  {
+   "word": "spontanées",
+   "start": 3.0,
+   "end": 3.5,
+   "score": 1.0
+  },
+  {
+   "word": "sont",
+   "start": 3.5,
+   "end": 3.66,
+   "score": 1.0
+  },
+  {
+   "word": "un",
+   "start": 3.66,
+   "end": 3.8,
+   "score": 0.847
+  },
+  {
+   "word": "danger.",
+   "start": 3.8,
+   "end": 4.02,
+   "score": 0.997
+  },
+  {
+   "word": "Dès",
+   "start": 4.62,
+   "end": 5.14,
+   "score": 0.999
+  },
+  {
+   "word": "1914,",
+   "start": 5.14,
+   "end": 5.54,
+   "score": 1.0
+  },
+  {
+   "word": "les",
+   "start": 6.0,
+   "end": 6.12,
+   "score": 1.0
+  },
+  {
+   "word": "ordres",
+   "start": 6.12,
+   "end": 6.38,
+   "score": 0.996
+  },
+  {
+   "word": "tombent",
+   "start": 6.38,
+   "end": 6.7,
+   "score": 0.999
+  },
+  {
+   "word": "des",
+   "start": 6.7,
+   "end": 6.82,
+   "score": 0.999
+  },
+  {
+   "word": "deux",
+   "start": 6.82,
+   "end": 6.92,
+   "score": 0.999
+  },
+  {
+   "word": "côtés.",
+   "start": 6.92,
+   "end": 7.22,
+   "score": 1.0
+  },
+  {
+   "word": "Toute",
+   "start": 7.86,
+   "end": 8.06,
+   "score": 0.999
+  },
+  {
+   "word": "fraternisation",
+   "start": 8.06,
+   "end": 8.64,
+   "score": 1.0
+  },
+  {
+   "word": "est",
+   "start": 8.64,
+   "end": 8.86,
+   "score": 1.0
+  },
+  {
+   "word": "interdite.",
+   "start": 8.86,
+   "end": 9.38,
+   "score": 1.0
+  },
+  {
+   "word": "Ceux",
+   "start": 9.6,
+   "end": 9.98,
+   "score": 0.765
+  },
+  {
+   "word": "qui",
+   "start": 9.98,
+   "end": 10.02,
+   "score": 1.0
+  },
+  {
+   "word": "recommencent",
+   "start": 10.02,
+   "end": 10.46,
+   "score": 0.99
+  },
+  {
+   "word": "risquent",
+   "start": 10.46,
+   "end": 11.08,
+   "score": 0.991
+  },
+  {
+   "word": "le",
+   "start": 11.08,
+   "end": 11.22,
+   "score": 1.0
+  },
+  {
+   "word": "conseil",
+   "start": 11.22,
+   "end": 11.54,
+   "score": 0.976
+  },
+  {
+   "word": "de",
+   "start": 11.54,
+   "end": 11.64,
+   "score": 1.0
+  },
+  {
+   "word": "guerre.",
+   "start": 11.64,
+   "end": 11.94,
+   "score": 1.0
+  },
+  {
+   "word": "Certaines",
+   "start": 12.3,
+   "end": 12.82,
+   "score": 0.999
+  },
+  {
+   "word": "unités",
+   "start": 12.82,
+   "end": 13.16,
+   "score": 1.0
+  },
+  {
+   "word": "trop",
+   "start": 13.16,
+   "end": 13.64,
+   "score": 0.481
+  },
+  {
+   "word": "amicales",
+   "start": 13.64,
+   "end": 14.08,
+   "score": 0.997
+  },
+  {
+   "word": "sont",
+   "start": 14.08,
+   "end": 14.2,
+   "score": 1.0
+  },
+  {
+   "word": "déplacées",
+   "start": 14.2,
+   "end": 14.62,
+   "score": 0.997
+  },
+  {
+   "word": "vers",
+   "start": 14.62,
+   "end": 14.78,
+   "score": 1.0
+  },
+  {
+   "word": "d",
+   "start": 14.78,
+   "end": 14.86,
+   "score": 1.0
+  },
+  {
+   "word": "'autres",
+   "start": 14.86,
+   "end": 14.98,
+   "score": 1.0
+  },
+  {
+   "word": "secteurs,",
+   "start": 14.98,
+   "end": 15.4,
+   "score": 1.0
+  },
+  {
+   "word": "et",
+   "start": 15.56,
+   "end": 16.0,
+   "score": 1.0
+  },
+  {
+   "word": "pour",
+   "start": 16.0,
+   "end": 16.18,
+   "score": 1.0
+  },
+  {
+   "word": "Noël",
+   "start": 16.18,
+   "end": 16.42,
+   "score": 0.997
+  },
+  {
+   "word": "1915,",
+   "start": 16.42,
+   "end": 17.14,
+   "score": 0.997
+  },
+  {
+   "word": "les",
+   "start": 17.4,
+   "end": 17.52,
+   "score": 1.0
+  },
+  {
+   "word": "généraux",
+   "start": 17.52,
+   "end": 17.82,
+   "score": 0.998
+  },
+  {
+   "word": "prennent",
+   "start": 17.82,
+   "end": 18.08,
+   "score": 1.0
+  },
+  {
+   "word": "les",
+   "start": 18.08,
+   "end": 18.18,
+   "score": 0.998
+  },
+  {
+   "word": "devants.",
+   "start": 18.18,
+   "end": 18.44,
+   "score": 0.992
+  },
+  {
+   "word": "Pour",
+   "start": 18.78,
+   "end": 19.14,
+   "score": 1.0
+  },
+  {
+   "word": "qu",
+   "start": 19.14,
+   "end": 19.3,
+   "score": 1.0
+  },
+  {
+   "word": "'aucune",
+   "start": 19.3,
+   "end": 19.5,
+   "score": 1.0
+  },
+  {
+   "word": "trêve",
+   "start": 19.5,
+   "end": 19.74,
+   "score": 1.0
+  },
+  {
+   "word": "ne",
+   "start": 19.74,
+   "end": 19.86,
+   "score": 1.0
+  },
+  {
+   "word": "recommence,",
+   "start": 19.86,
+   "end": 20.36,
+   "score": 0.996
+  },
+  {
+   "word": "des",
+   "start": 20.76,
+   "end": 20.9,
+   "score": 0.998
+  },
+  {
+   "word": "tirs",
+   "start": 20.9,
+   "end": 21.12,
+   "score": 0.998
+  },
+  {
+   "word": "d",
+   "start": 21.12,
+   "end": 21.24,
+   "score": 1.0
+  },
+  {
+   "word": "'artillerie",
+   "start": 21.24,
+   "end": 21.64,
+   "score": 0.998
+  },
+  {
+   "word": "sont",
+   "start": 21.64,
+   "end": 21.8,
+   "score": 1.0
+  },
+  {
+   "word": "ordonnés",
+   "start": 21.8,
+   "end": 22.24,
+   "score": 0.993
+  },
+  {
+   "word": "pendant",
+   "start": 22.24,
+   "end": 22.42,
+   "score": 1.0
+  },
+  {
+   "word": "la",
+   "start": 22.42,
+   "end": 22.56,
+   "score": 1.0
+  },
+  {
+   "word": "nuit",
+   "start": 22.56,
+   "end": 22.7,
+   "score": 1.0
+  },
+  {
+   "word": "de",
+   "start": 22.7,
+   "end": 22.78,
+   "score": 1.0
+  },
+  {
+   "word": "Noël",
+   "start": 22.78,
+   "end": 23.06,
+   "score": 1.0
+  },
+  {
+   "word": "et",
+   "start": 23.06,
+   "end": 23.32,
+   "score": 0.886
+  },
+  {
+   "word": "le",
+   "start": 23.32,
+   "end": 23.44,
+   "score": 1.0
+  },
+  {
+   "word": "jour",
+   "start": 23.44,
+   "end": 23.56,
+   "score": 1.0
+  },
+  {
+   "word": "même.",
+   "start": 23.56,
+   "end": 23.8,
+   "score": 0.993
+  },
+  {
+   "word": "Il",
+   "start": 24.22,
+   "end": 24.72,
+   "score": 0.999
+  },
+  {
+   "word": "y",
+   "start": 24.72,
+   "end": 24.8,
+   "score": 0.999
+  },
+  {
+   "word": "aura",
+   "start": 24.8,
+   "end": 25.08,
+   "score": 0.993
+  },
+  {
+   "word": "encore",
+   "start": 25.08,
+   "end": 25.46,
+   "score": 1.0
+  },
+  {
+   "word": "quelques",
+   "start": 25.46,
+   "end": 25.88,
+   "score": 1.0
+  },
+  {
+   "word": "rencontres",
+   "start": 25.88,
+   "end": 26.34,
+   "score": 1.0
+  },
+  {
+   "word": "isolées,",
+   "start": 26.34,
+   "end": 26.68,
+   "score": 0.999
+  },
+  {
+   "word": "mais",
+   "start": 26.86,
+   "end": 27.46,
+   "score": 1.0
+  },
+  {
+   "word": "plus",
+   "start": 27.46,
+   "end": 27.7,
+   "score": 0.999
+  },
+  {
+   "word": "jamais",
+   "start": 27.7,
+   "end": 27.92,
+   "score": 1.0
+  },
+  {
+   "word": "rien",
+   "start": 27.92,
+   "end": 28.1,
+   "score": 1.0
+  },
+  {
+   "word": "de",
+   "start": 28.1,
+   "end": 28.22,
+   "score": 1.0
+  },
+  {
+   "word": "comparable",
+   "start": 28.22,
+   "end": 28.62,
+   "score": 0.999
+  },
+  {
+   "word": "à",
+   "start": 28.62,
+   "end": 28.8,
+   "score": 0.96
+  },
+  {
+   "word": "1914.",
+   "start": 28.8,
+   "end": 29.28,
+   "score": 0.999
+  },
+  {
+   "word": "La",
+   "start": 30.0,
+   "end": 30.32,
+   "score": 0.953
+  },
+  {
+   "word": "guerre",
+   "start": 30.32,
+   "end": 30.5,
+   "score": 0.999
+  },
+  {
+   "word": "va",
+   "start": 30.5,
+   "end": 30.62,
+   "score": 1.0
+  },
+  {
+   "word": "durer",
+   "start": 30.62,
+   "end": 30.84,
+   "score": 1.0
+  },
+  {
+   "word": "encore",
+   "start": 30.84,
+   "end": 31.0,
+   "score": 1.0
+  },
+  {
+   "word": "trois",
+   "start": 31.0,
+   "end": 31.22,
+   "score": 0.87
+  },
+  {
+   "word": "ans.",
+   "start": 31.22,
+   "end": 31.4,
+   "score": 1.0
+  },
+  {
+   "word": "Elle",
+   "start": 31.78,
+   "end": 32.22,
+   "score": 0.998
+  },
+  {
+   "word": "fera",
+   "start": 32.22,
+   "end": 32.4,
+   "score": 0.999
+  },
+  {
+   "word": "près",
+   "start": 32.4,
+   "end": 32.6,
+   "score": 0.999
+  },
+  {
+   "word": "de",
+   "start": 32.6,
+   "end": 32.76,
+   "score": 1.0
+  },
+  {
+   "word": "10",
+   "start": 32.76,
+   "end": 32.88,
+   "score": 0.779
+  },
+  {
+   "word": "millions",
+   "start": 32.88,
+   "end": 33.1,
+   "score": 1.0
+  },
+  {
+   "word": "de",
+   "start": 33.1,
+   "end": 33.2,
+   "score": 1.0
+  },
+  {
+   "word": "morts",
+   "start": 33.2,
+   "end": 33.42,
+   "score": 0.999
+  },
+  {
+   "word": "parmi",
+   "start": 33.42,
+   "end": 33.72,
+   "score": 1.0
+  },
+  {
+   "word": "les",
+   "start": 33.72,
+   "end": 33.82,
+   "score": 1.0
+  },
+  {
+   "word": "soldats.",
+   "start": 33.82,
+   "end": 34.18,
+   "score": 1.0
+  },
+  {
+   "word": "Louis",
+   "start": 34.98,
+   "end": 35.14,
+   "score": 0.855
+  },
+  {
+   "word": "Bertas,",
+   "start": 35.14,
+   "end": 35.5,
+   "score": 0.744
+  },
+  {
+   "word": "lui,",
+   "start": 35.54,
+   "end": 35.66,
+   "score": 1.0
+  },
+  {
+   "word": "survivra.",
+   "start": 35.82,
+   "end": 36.14,
+   "score": 0.999
+  },
+  {
+   "word": "Il",
+   "start": 36.42,
+   "end": 36.76,
+   "score": 1.0
+  },
+  {
+   "word": "rentrera",
+   "start": 36.76,
+   "end": 37.28,
+   "score": 1.0
+  },
+  {
+   "word": "à",
+   "start": 37.28,
+   "end": 37.5,
+   "score": 1.0
+  },
+  {
+   "word": "Périac",
+   "start": 37.5,
+   "end": 37.86,
+   "score": 0.663
+  },
+  {
+   "word": "-Minervois",
+   "start": 37.86,
+   "end": 38.32,
+   "score": 0.815
+  },
+  {
+   "word": "et",
+   "start": 38.32,
+   "end": 38.44,
+   "score": 0.999
+  },
+  {
+   "word": "reprendra",
+   "start": 38.44,
+   "end": 38.82,
+   "score": 0.999
+  },
+  {
+   "word": "ses",
+   "start": 38.82,
+   "end": 39.0,
+   "score": 0.972
+  },
+  {
+   "word": "tonneaux.",
+   "start": 39.0,
+   "end": 39.26,
+   "score": 0.985
+  },
+  {
+   "word": "Ses",
+   "start": 39.82,
+   "end": 40.0,
+   "score": 0.803
+  },
+  {
+   "word": "cahiers",
+   "start": 40.0,
+   "end": 40.26,
+   "score": 0.992
+  },
+  {
+   "word": "publiés",
+   "start": 40.26,
+   "end": 40.64,
+   "score": 0.997
+  },
+  {
+   "word": "paraissent",
+   "start": 40.64,
+   "end": 40.96,
+   "score": 0.995
+  },
+  {
+   "word": "en",
+   "start": 40.96,
+   "end": 41.08,
+   "score": 1.0
+  },
+  {
+   "word": "1978",
+   "start": 41.08,
+   "end": 41.9,
+   "score": 0.999
+  },
+  {
+   "word": "et",
+   "start": 41.9,
+   "end": 42.66,
+   "score": 0.975
+  },
+  {
+   "word": "deviennent",
+   "start": 42.66,
+   "end": 42.98,
+   "score": 0.999
+  },
+  {
+   "word": "l",
+   "start": 42.98,
+   "end": 43.08,
+   "score": 1.0
+  },
+  {
+   "word": "'un",
+   "start": 43.08,
+   "end": 43.12,
+   "score": 1.0
+  },
+  {
+   "word": "des",
+   "start": 43.12,
+   "end": 43.22,
+   "score": 1.0
+  },
+  {
+   "word": "témoignages",
+   "start": 43.22,
+   "end": 43.66,
+   "score": 0.999
+  },
+  {
+   "word": "les",
+   "start": 43.66,
+   "end": 43.76,
+   "score": 0.999
+  },
+  {
+   "word": "plus",
+   "start": 43.76,
+   "end": 43.92,
+   "score": 1.0
+  },
+  {
+   "word": "lus",
+   "start": 43.92,
+   "end": 44.14,
+   "score": 0.984
+  },
+  {
+   "word": "de",
+   "start": 44.14,
+   "end": 44.24,
+   "score": 1.0
+  },
+  {
+   "word": "la",
+   "start": 44.24,
+   "end": 44.36,
+   "score": 1.0
+  },
+  {
+   "word": "Grande",
+   "start": 44.36,
+   "end": 44.52,
+   "score": 0.887
+  },
+  {
+   "word": "Guerre.",
+   "start": 44.52,
+   "end": 44.92,
+   "score": 0.997
+  }
+ ]
+}
