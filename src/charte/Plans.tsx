@@ -35,7 +35,9 @@ export const PlanImage: React.FC<{
   assombrir?: number;
   flou?: number;
   filtre?: string;
-}> = ({ src, duree, de = { zoom: 1.05 }, a = { zoom: 1.15 }, assombrir = 0, flou = 0, filtre }) => {
+  /** Calques posés sur l'image, qui suivent le même mouvement de caméra. */
+  children?: React.ReactNode;
+}> = ({ src, duree, de = { zoom: 1.05 }, a = { zoom: 1.15 }, assombrir = 0, flou = 0, filtre, children }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
   const k = interpolate(frame, [0, duree * fps], [0, 1], { ...borne, easing: douce });
@@ -46,17 +48,18 @@ export const PlanImage: React.FC<{
   const dy = A.dy + (B.dy - A.dy) * k;
   return (
     <AbsoluteFill style={{ overflow: "hidden", background: couleurs.cendre }}>
-      <Img
-        src={staticFile(src)}
-        style={{
-          width: "100%",
-          height: "100%",
-          objectFit: "cover",
-          translate: `${dx}% ${dy}%`,
-          scale: String(zoom),
-          filter: [flou ? `blur(${flou}px)` : "", filtre ?? ""].join(" ").trim() || undefined,
-        }}
-      />
+      <AbsoluteFill style={{ translate: `${dx}% ${dy}%`, scale: String(zoom) }}>
+        <Img
+          src={staticFile(src)}
+          style={{
+            width: "100%",
+            height: "100%",
+            objectFit: "cover",
+            filter: [flou ? `blur(${flou}px)` : "", filtre ?? ""].join(" ").trim() || undefined,
+          }}
+        />
+        {children}
+      </AbsoluteFill>
       {assombrir ? <AbsoluteFill style={{ background: couleurs.cendre, opacity: assombrir }} /> : null}
     </AbsoluteFill>
   );
@@ -69,16 +72,19 @@ export const PlanClip: React.FC<{
   dureeClip?: number;
   volume?: number;
   zoom?: number;
-}> = ({ src, duree, dureeClip = 7.9, volume = 0, zoom = 1.02 }) => {
+  /** Point de départ dans le clip (s). */
+  depuis?: number;
+}> = ({ src, duree, dureeClip = 7.9, volume = 0, zoom = 1.02, depuis = 0 }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
   // Ralentir jusqu'à 0,6× au maximum ; au-delà, le clip se fige sur sa dernière image.
-  const vitesse = Math.min(1, Math.max(0.6, dureeClip / duree));
+  const vitesse = Math.min(1, Math.max(0.6, (dureeClip - depuis) / duree));
   return (
     <AbsoluteFill style={{ overflow: "hidden", background: couleurs.cendre }}>
       <Video
         src={staticFile(src)}
         playbackRate={vitesse}
+        trimBefore={depuis ? Math.round(depuis * fps) : undefined}
         volume={volume}
         style={{
           width: "100%",

@@ -232,7 +232,7 @@ No text, no letters, no place names, no numbers, no arrows, no symbols, no flags
 
 ## Compte 2 — fonds de carte, versions bis « carte d'état-major 1944 » (essai)
 
-**Retenu (17 décembre 2026) : les versions bis pour les 4 cartes.** V2 bis, V3 bis et V4 bis remplacent aussi V2, V3 et V4 ; V4 bis est gardé entier.
+**Retenu (17 décembre 2026) : les versions bis pour les 4 cartes.** V2 bis, V3 bis et V4 bis remplacent aussi V2, V3 et V4 ; V4 bis est gardé entier. V6 bis est retenu pour la foule. On garde aussi V6 (environ de 4 à 8 s, après la gerbe de drapeaux) pour allonger la scène si la voix en a besoin.
 
 Essai : le même fond de carte, mais sous l'aspect d'une vraie carte imprimée de l'époque, comme celles de l'IGN ou de l'armée britannique utilisées par les Alliés en 1944 : papier jauni, plis, quadrillage, courbes de niveau brunes, routes rouges, forêts vertes. Garde la version qui te plaît le plus, l'ancienne ou la bis. Si Gemini dessine la carte en perspective ou posée sur une table, redemande « même carte, vue parfaitement à plat, remplissant toute l'image ». S'il écrit des noms, demande « même carte, sans aucun texte ».
 
@@ -330,6 +330,24 @@ No text, no letters, no insignia, no political symbols, no watermark. 16:9, wide
 
 ### Paris se soulève
 
+### D38 — L'occupant traque les maquis → `D38-traque-maquis.png`
+
+Passage : « Et plus la défaite approche, plus l'occupant devient brutal. Partout, il traque les maquis, fusille les otages, vide les prisons. » (vers 1:56 à 2:03). L'image des wagons (D7) reprend ensuite sur « Les derniers convois de déportés ».
+
+```
+Crée une image : Summer 1944, in the French countryside at dawn: a German patrol in grey-green uniforms and steel helmets searches a remote farm at the edge of a dark forest, looking for the maquis; soldiers with rifles push open the barn door and look through the hay, an officer points toward the woods, a guard dog strains on its leash, a grey military truck waits on the dirt road; the farmer and his wife stand against the stone wall, hands raised, frightened; low mist, cold morning light, long shadows. Oppressive and threatening mood, no shooting, no wounded, no blood.
+STYLE: Franco-Belgian "ligne claire" comic illustration, clean uniform black ink outlines, flat colors, one single hard-edged cel-shadow tone per color, light coming from the upper left, muted and slightly desaturated palette (steel grey, sepia, warm parchment, olive drab, slate blue, brick red), serious and dignified mood, semi-realistic proportions, no gradients, no texture noise.
+No text, no letters, no insignia, no political symbols, no watermark. Full-bleed image, no border, no frame. 16:9, wide cinematic framing.
+```
+
+Si Gemini refuse : **D38 bis** → `D38bis-traque-maquis.png`, la traque vue depuis la cachette.
+
+```
+Crée une image : Summer 1944, a dense French forest at dusk: in the foreground, three young French maquisards in civilian clothes and berets hide motionless behind rocks and ferns, holding their breath; in the background, between the trees, a line of German soldiers in grey-green uniforms and steel helmets advances slowly, sweeping the undergrowth with flashlights, a guard dog on a leash; blue evening light, beams of light through the trees. Tense, threatening mood, no shooting, no wounded, no blood.
+STYLE: Franco-Belgian "ligne claire" comic illustration, clean uniform black ink outlines, flat colors, one single hard-edged cel-shadow tone per color, light coming from the upper left, muted and slightly desaturated palette (steel grey, sepia, warm parchment, olive drab, slate blue, brick red), serious and dignified mood, semi-realistic proportions, no gradients, no texture noise.
+No text, no letters, no insignia, no political symbols, no watermark. Full-bleed image, no border, no frame. 16:9, wide cinematic framing.
+```
+
 ### D7 — La brutalité de l'occupant : les wagons de déportés → `D7-wagons.png`
 
 ```
@@ -344,6 +362,28 @@ La scène suggère le massacre sans le montrer. Si Gemini refuse, retirez les ca
 
 ```
 Crée une image : A small artificial waterfall in a dark Paris park at night, August 1944, surrounded by tall trees; two military trucks parked nearby with their headlights on, casting long beams through the mist; no people visible. Ominous, silent, grave.
+STYLE: Franco-Belgian "ligne claire" comic illustration, clean uniform black ink outlines, flat colors, one single hard-edged cel-shadow tone per color, night scene: deep slate-blue and charcoal palette, warm orange accents only from lamps, fires and headlights, serious and dignified mood, semi-realistic proportions, no gradients, no texture noise.
+No text, no letters, no insignia, no political symbols, no watermark. 16:9, wide cinematic framing.
+```
+
+### D8 bis — La cascade : les résistants à genoux, gardés par des soldats (essai) → `D8bis-cascade-prisonniers.png`
+
+**Joindre :** D8 (pour garder le même lieu)
+
+La scène reste suggérée : des prisonniers à genoux et des gardes armés qui attendent, sans tir, sans arme pointée sur quelqu'un, sans blessé. Si Gemini refuse, essaie D8 ter.
+
+```
+Crée une image : Using the attached image as the exact reference for the place, the lighting and the drawing style. The same small waterfall in a dark Paris park at night, August 1944, with the two military trucks and their headlights. Near the waterfall, a row of about ten young French men in civilian clothes, shirts and jackets, kneel on the grass with their hands on their heads, seen from behind and in three-quarter view, their faces in shadow. Around them, a few occupying soldiers in plain field-grey uniforms and steel helmets stand guard, rifles held at rest and pointed down at the ground. Everyone is still and silent. No shooting, no blood, no wounds, no weapon aimed at anyone. Ominous, silent, grave.
+STYLE: Franco-Belgian "ligne claire" comic illustration, clean uniform black ink outlines, flat colors, one single hard-edged cel-shadow tone per color, night scene: deep slate-blue and charcoal palette, warm orange accents only from lamps, fires and headlights, serious and dignified mood, semi-realistic proportions, no gradients, no texture noise.
+No text, no letters, no insignia, no political symbols, no watermark. 16:9, wide cinematic framing.
+```
+
+### D8 ter — Variante si D8 bis est refusée : l'arrivée à la cascade → `D8ter-cascade-arrivee.png`
+
+**Joindre :** D8
+
+```
+Crée une image : Using the attached image as the exact reference for the place, the lighting and the drawing style. The same small waterfall in a dark Paris park at night, August 1944. In the headlights of the two military trucks, a small group of young French men in civilian clothes walk slowly toward the waterfall with their hands raised, seen from behind, escorted by a few soldiers in plain field-grey uniforms and steel helmets, rifles slung on their shoulders. Long shadows on the grass. Silent and grave, no violence.
 STYLE: Franco-Belgian "ligne claire" comic illustration, clean uniform black ink outlines, flat colors, one single hard-edged cel-shadow tone per color, night scene: deep slate-blue and charcoal palette, warm orange accents only from lamps, fires and headlights, serious and dignified mood, semi-realistic proportions, no gradients, no texture noise.
 No text, no letters, no insignia, no political symbols, no watermark. 16:9, wide cinematic framing.
 ```
@@ -512,6 +552,34 @@ STYLE: Franco-Belgian "ligne claire" comic illustration, clean uniform black ink
 No text, no letters, no other symbol than the Cross of Lorraine, no watermark. 16:9, wide cinematic framing.
 ```
 
+### D26 bis — La jeep avec l'inscription « Mort aux cons »
+
+Gemini sait écrire de courts textes en lettres capitales. Pour qu'il l'écrive juste, le prompt donne l'inscription entre guillemets, en majuscules, et précise où la peindre : sur le panneau du bas du pare-brise, comme sur la vraie jeep de Dronne.
+
+Deux façons de faire : **A** (conseillée) retouche votre D26 actuelle, donc la jeep et Dronne restent identiques ; **B** refait l'image entière.
+
+Vérifiez l'orthographe de l'inscription avant de m'envoyer l'image : « MORT AUX CONS », avec un X et un S. S'il y a une faute, demandez : « Same image, but the painted text must read exactly MORT AUX CONS ».
+
+#### D26 bis A — Retouche de D26 (conseillée) → `D26bis-jeep-mort-aux-cons.png`
+
+**Joindre :** D26 (l'image actuelle de la jeep)
+
+```
+Crée une image : Using the attached image as the exact reference, keep everything identical: the same jeep, the same bearded officer at the wheel, the same road, the same framing, the same colors and drawing style. Only add one thing: on the flat olive drab panel of the windshield frame, just below the windshield glass and above the hood, the words "MORT AUX CONS" hand-painted in large white capital letters, one single line, centered, slightly irregular brush strokes, as painted by soldiers. The text must read exactly MORT AUX CONS, nothing else.
+STYLE: Franco-Belgian "ligne claire" comic illustration, clean uniform black ink outlines, flat colors, one single hard-edged cel-shadow tone per color, light coming from the upper left, muted and slightly desaturated palette (steel grey, sepia, warm parchment, olive drab, slate blue, brick red), serious and dignified mood, semi-realistic proportions, no gradients, no texture noise.
+No other text, no other letters, no other symbol than the Cross of Lorraine, no watermark. Full-bleed image, no border, no frame. 16:9, wide cinematic framing.
+```
+
+#### D26 bis B — Nouvelle image → `D26bis-jeep-mort-aux-cons.png`
+
+**Joindre :** P1 (la fiche de Dronne)
+
+```
+Crée une image : Using the attached character image as the exact reference for the face and uniform. August 1944, on a French country road lined with trees and a low stone wall: the American jeep of Captain Raymond Dronne of the Free French armoured division, seen from the front three-quarter view, filling most of the frame. Captain Raymond Dronne, about thirty-six, with a thick full dark beard and an olive drab M1 steel helmet, sits at the wheel, smiling. A small white Cross of Lorraine is painted on the hood. On the flat olive drab panel of the windshield frame, just below the windshield glass and above the hood, the words "MORT AUX CONS" are hand-painted in large white capital letters, one single line, centered, clearly readable, slightly irregular brush strokes. The text must read exactly MORT AUX CONS, nothing else.
+STYLE: Franco-Belgian "ligne claire" comic illustration, clean uniform black ink outlines, flat colors, one single hard-edged cel-shadow tone per color, light coming from the upper left, muted and slightly desaturated palette (steel grey, sepia, warm parchment, olive drab, slate blue, brick red), serious and dignified mood, semi-realistic proportions, no gradients, no texture noise.
+No other text, no other letters, no other symbol than the Cross of Lorraine, no watermark. Full-bleed image, no border, no frame. 16:9, wide cinematic framing.
+```
+
 ### 21 h 20 : l'Hôtel de Ville
 
 ### D27 — La colonne traverse Paris à la tombée de la nuit → `D27-colonne-paris-nuit.png`
@@ -597,6 +665,70 @@ Crée une image : Paris today, a calm sunny morning: a small green public garden
 STYLE: Franco-Belgian "ligne claire" comic illustration, clean uniform black ink outlines, flat colors, one single hard-edged cel-shadow tone per color, light coming from the upper left, muted and slightly desaturated palette (steel grey, sepia, warm parchment, olive drab, slate blue, brick red), serious and dignified mood, semi-realistic proportions, no gradients, no texture noise.
 No text, no letters, no watermark. 16:9, wide cinematic framing.
 ```
+
+## Miniatures (Gemini)
+
+Trois miniatures pour tester trois titres (YouTube « Tester et comparer »). Elles suivent les codes relevés par vidIQ : **un visage en gros plan**, un fond qui raconte l'histoire, **2 à 4 mots** de texte, des tons sépia avec le rouge comme seul accent fort, et aucun symbole nazi.
+
+**Le texte n'est pas dans l'image** : je l'ajoute ensuite dans Remotion (titre doré et bandeau rouge, comme pour Bir Hakeim). Chaque prompt laisse donc un côté sombre et vide pour le texte. La seule inscription demandée à Gemini est le nom peint sur le half-track (miniature 2).
+
+| Miniature | Titre testé | Texte ajouté au montage |
+|---|---|---|
+| 1 | Dronne : le capitaine entré le premier dans Paris | **21 H 20** / HÔTEL DE VILLE |
+| 2 | Les premiers libérateurs de Paris parlaient espagnol : l'histoire de la Nueve | **LA NUEVE** / 146 ESPAGNOLS |
+| 3 | (titre sur Leclerc et les Américains) | **DÉSOBÉIR** / AUX AMÉRICAINS |
+
+### Miniature 1 — Dronne à l'Hôtel de Ville → `M1-dronne.png`
+
+**Joindre :** P1 (fiche de Dronne)
+
+```
+Crée une image : Using the attached character image as the exact reference for the face and uniform. YouTube thumbnail, extreme close-up portrait of Captain Raymond Dronne of the Free French armoured division, the night of 24 August 1944: about thirty-six, a thick full dark beard, bushy eyebrows, an olive drab M1 steel helmet, olive drab field jacket. Head and shoulders fill the right half of the frame, three-quarter view, he looks straight at the viewer, determined and moved, his face lit from the side by warm orange light from street lamps and torches. Behind him, slightly blurred, the Hôtel de Ville of Paris at night, a half-track with its headlights on and a cheering crowd in silhouette. The left third of the image is a dark, calm night sky and shadow, empty, to leave room for a title.
+STYLE: Franco-Belgian "ligne claire" comic illustration, clean uniform black ink outlines, flat colors, one single hard-edged cel-shadow tone per color, strong contrast for a small screen, night palette: deep slate blue and charcoal with warm orange and sepia accents, serious and dignified mood, semi-realistic proportions, no gradients, no texture noise.
+No text, no letters, no insignia, no political symbols, no watermark. Full-bleed image, no border, no frame. 16:9.
+```
+
+### Miniature 2 — Un soldat espagnol de la Nueve → `M2-nueve.png`
+
+**Joindre :** P11 (visages de la Nueve) et D24 (le half-track « Guadalajara »)
+
+```
+Crée une image : Using the attached images as the exact reference for the faces, uniforms, the half-track and the drawing style. YouTube thumbnail, August 1944 in Paris: close-up of a young Spanish Republican soldier of the Free French armoured division, with a moustache and an olive drab M1 steel helmet, proud and moved, eyes shining, standing on an olive drab half-track. His head and shoulders fill the left half of the frame, three-quarter view, looking toward the viewer. On the side of the half-track, the name "GUADALAJARA" is hand-painted in large white capital letters, clearly readable, next to a small white Cross of Lorraine. A small ribbon in red, yellow and purple is pinned on his jacket. In the background, slightly blurred, Parisian buildings and a happy crowd waving French tricolour flags. The upper right part of the image is calm sky and facades, with no detail, to leave room for a title.
+STYLE: Franco-Belgian "ligne claire" comic illustration, clean uniform black ink outlines, flat colors, one single hard-edged cel-shadow tone per color, strong contrast for a small screen, light coming from the upper left, muted palette (olive drab, sepia, warm parchment, slate blue) with the red of the flags as the only bright accent, semi-realistic proportions, no gradients, no texture noise.
+No other text than GUADALAJARA, no other symbol than the Cross of Lorraine, no watermark. Full-bleed image, no border, no frame. 16:9.
+```
+
+Si Gemini écrit mal le nom, demandez : « Same image, but the painted name must read exactly GUADALAJARA ».
+
+### M2 bis — Le soldat bien installé dans le half-track → `M2bis-nueve.png`
+
+Le premier essai donne un soldat qui « flotte » derrière la tôle. Ici, la scène est vue de plus loin et plus bas : le soldat est **debout dans la caisse ouverte** du half-track, les mains posées sur le blindage, et le véhicule est montré en entier de trois quarts avant.
+
+**Joindre :** P11 (visages de la Nueve) et D24 (le half-track « Guadalajara »)
+
+```
+Crée une image : Using the attached images as the exact reference for the faces, uniforms, the half-track and the drawing style. YouTube thumbnail, 25 August 1944 in a Paris street: an olive drab M3 half-track of the Free French armoured division, seen from a low angle in three-quarter front view, drives slowly toward the viewer and fills the lower left two thirds of the frame. A young Spanish Republican soldier with a moustache and an olive drab M1 steel helmet stands INSIDE the open-top rear compartment of the half-track: the armoured side of the vehicle hides him from the waist down, both his hands rest on the top edge of the armour, his head and shoulders rise clearly above it, at the correct scale for the vehicle. He looks toward the viewer, proud and moved. On the side armour, the name "GUADALAJARA" is hand-painted in large white capital letters, clearly readable, next to a small white Cross of Lorraine. A small ribbon in red, yellow and purple is pinned on his jacket. Around the vehicle, a happy Parisian crowd waves French tricolour flags. The upper right part of the image is calm pale sky above the rooftops, with no detail, to leave room for a title.
+STYLE: Franco-Belgian "ligne claire" comic illustration, clean uniform black ink outlines, flat colors, one single hard-edged cel-shadow tone per color, strong contrast for a small screen, light coming from the upper left, muted palette (olive drab, sepia, warm parchment, slate blue) with the red of the flags as the only bright accent, semi-realistic proportions, no gradients, no texture noise.
+No other text than GUADALAJARA, no other symbol than the Cross of Lorraine, no watermark. Full-bleed image, no border, no frame. 16:9.
+```
+
+Vous pouvez aussi joindre votre M2 actuelle et demander : « Same scene, but the soldier must stand inside the open-top rear compartment of the half-track, his hands resting on the top edge of the armour, hidden from the waist down by the armour, at the correct scale for the vehicle ».
+
+### Miniature 3 — Leclerc face aux Américains → `M3-leclerc.png`
+
+**Joindre :** P3bis (fiche de Leclerc) et P7 (fiche d'Eisenhower)
+
+```
+Crée une image : Using the attached character images as the exact reference for the faces and uniforms. YouTube thumbnail, August 1944, inside a headquarters tent at night lit by a lantern: extreme close-up of General Philippe Leclerc, a tall lean French general with a thin moustache and a kepi with stars, in a khaki uniform, jaw set, eyes hard, defiant, ready to disobey. His face fills the left half of the frame, three-quarter view, strongly lit by the warm lantern light. Behind him on the right, out of focus and in shadow, General Dwight D. Eisenhower, an American general in an olive drab uniform, arms crossed, disapproving, standing in front of a large map of northern France with Paris circled in red. The upper right part of the image is dark tent canvas, empty, to leave room for a title.
+STYLE: Franco-Belgian "ligne claire" comic illustration, clean uniform black ink outlines, flat colors, one single hard-edged cel-shadow tone per color, strong contrast for a small screen, palette: khaki, olive drab, sepia and warm lantern orange, with the red circle on the map as the only bright accent, serious and dignified mood, semi-realistic proportions, no gradients, no texture noise.
+No text, no letters, no insignia, no political symbols, no watermark. Full-bleed image, no border, no frame. 16:9.
+```
+
+### Conseils
+
+- Regardez chaque image **en tout petit** (comme sur un téléphone) : le visage doit rester lisible.
+- Si le visage n'occupe pas assez de place, demandez : « Same image, but closer: the face must fill half of the frame ».
+- Si le côté réservé au texte est trop chargé : « Same image, but the empty area must be darker and plain ».
 
 ## Flow (Veo) — 6 clips
 

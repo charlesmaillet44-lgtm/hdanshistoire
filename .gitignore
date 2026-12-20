@@ -20,3 +20,14 @@ public/bir-hakeim/voix-v3.wav
 public/bir-hakeim/voix-v4.wav
 bir-hakeim/voix-v3/N*.wav
 bir-hakeim/voix-v3/voix-v4-sauvegarde.*
+
+# Libération de Paris : vidéos rendues (livrables, trop lourdes pour Git)
+liberation-paris/*.mp4
+liberation-paris/shorts/*.mp4
+# Voix : fichiers intermédiaires et anciennes versions (la voix finale est public/liberation-paris/voix/voix.wav)
+liberation-paris/voix/morceaux/
+liberation-paris/voix-v2/morceaux/
+liberation-paris/voix/*.wav
+liberation-paris/voix-v2/voix-v2.wav
+public/liberation-paris/voix/voix-v1.wav
+liberation-paris/voix-*-a-ecouter.mp3

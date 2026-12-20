@@ -1,0 +1,8185 @@
+{
+ "word_segments": [
+  {
+   "word": "Le",
+   "start": 0.0,
+   "end": 0.14
+  },
+  {
+   "word": "24",
+   "start": 0.14,
+   "end": 0.42
+  },
+  {
+   "word": "août",
+   "start": 0.42,
+   "end": 0.6
+  },
+  {
+   "word": "1944,",
+   "start": 0.6,
+   "end": 1.16
+  },
+  {
+   "word": "vers",
+   "start": 1.66,
+   "end": 1.86
+  },
+  {
+   "word": "5h",
+   "start": 1.86,
+   "end": 2.16
+  },
+  {
+   "word": "de",
+   "start": 2.16,
+   "end": 2.28
+  },
+  {
+   "word": "l",
+   "start": 2.28,
+   "end": 2.34
+  },
+  {
+   "word": "'après",
+   "start": 2.34,
+   "end": 2.44
+  },
+  {
+   "word": "-midi,",
+   "start": 2.44,
+   "end": 2.68
+  },
+  {
+   "word": "un",
+   "start": 2.96,
+   "end": 3.24
+  },
+  {
+   "word": "petit",
+   "start": 3.24,
+   "end": 3.44
+  },
+  {
+   "word": "avion",
+   "start": 3.44,
+   "end": 3.74
+  },
+  {
+   "word": "tourne",
+   "start": 3.74,
+   "end": 4.04
+  },
+  {
+   "word": "au",
+   "start": 4.04,
+   "end": 4.14
+  },
+  {
+   "word": "-dessus",
+   "start": 4.14,
+   "end": 4.24
+  },
+  {
+   "word": "des",
+   "start": 4.24,
+   "end": 4.38
+  },
+  {
+   "word": "toits",
+   "start": 4.38,
+   "end": 4.52
+  },
+  {
+   "word": "de",
+   "start": 4.52,
+   "end": 4.6
+  },
+  {
+   "word": "Paris.",
+   "start": 4.6,
+   "end": 4.82
+  },
+  {
+   "word": "C",
+   "start": 5.18,
+   "end": 5.58
+  },
+  {
+   "word": "'est",
+   "start": 5.58,
+   "end": 5.64
+  },
+  {
+   "word": "un",
+   "start": 5.64,
+   "end": 5.74
+  },
+  {
+   "word": "Piper,",
+   "start": 5.74,
+   "end": 6.08
+  },
+  {
+   "word": "un",
+   "start": 6.18,
+   "end": 6.28
+  },
+  {
+   "word": "avion",
+   "start": 6.28,
+   "end": 6.48
+  },
+  {
+   "word": "de",
+   "start": 6.48,
+   "end": 6.58
+  },
+  {
+   "word": "toile",
+   "start": 6.58,
+   "end": 6.84
+  },
+  {
+   "word": "à",
+   "start": 6.84,
+   "end": 6.98
+  },
+  {
+   "word": "peine",
+   "start": 6.98,
+   "end": 7.14
+  },
+  {
+   "word": "plus",
+   "start": 7.14,
+   "end": 7.3
+  },
+  {
+   "word": "lourd",
+   "start": 7.3,
+   "end": 7.46
+  },
+  {
+   "word": "qu",
+   "start": 7.46,
+   "end": 7.54
+  },
+  {
+   "word": "'une",
+   "start": 7.54,
+   "end": 7.62
+  },
+  {
+   "word": "voiture.",
+   "start": 7.62,
+   "end": 7.9
+  },
+  {
+   "word": "Aux",
+   "start": 8.56,
+   "end": 8.84
+  },
+  {
+   "word": "commandes,",
+   "start": 8.84,
+   "end": 9.12
+  },
+  {
+   "word": "le",
+   "start": 9.34,
+   "end": 9.62
+  },
+  {
+   "word": "capitaine",
+   "start": 9.62,
+   "end": 9.94
+  },
+  {
+   "word": "Calais",
+   "start": 9.94,
+   "end": 10.24
+  },
+  {
+   "word": "et",
+   "start": 10.24,
+   "end": 10.36
+  },
+  {
+   "word": "son",
+   "start": 10.36,
+   "end": 10.44
+  },
+  {
+   "word": "observateur,",
+   "start": 10.44,
+   "end": 11.04
+  },
+  {
+   "word": "le",
+   "start": 11.24,
+   "end": 11.42
+  },
+  {
+   "word": "lieutenant",
+   "start": 11.42,
+   "end": 11.68
+  },
+  {
+   "word": "Mantoux.",
+   "start": 11.68,
+   "end": 12.14
+  },
+  {
+   "word": "Au",
+   "start": 12.66,
+   "end": 13.0
+  },
+  {
+   "word": "-dessus",
+   "start": 13.0,
+   "end": 13.16
+  },
+  {
+   "word": "de",
+   "start": 13.16,
+   "end": 13.26
+  },
+  {
+   "word": "la",
+   "start": 13.26,
+   "end": 13.34
+  },
+  {
+   "word": "préfecture",
+   "start": 13.34,
+   "end": 13.7
+  },
+  {
+   "word": "de",
+   "start": 13.7,
+   "end": 13.82
+  },
+  {
+   "word": "Paris,",
+   "start": 13.82,
+   "end": 14.08
+  },
+  {
+   "word": "Mantoux",
+   "start": 14.34,
+   "end": 14.8
+  },
+  {
+   "word": "se",
+   "start": 14.8,
+   "end": 14.96
+  },
+  {
+   "word": "penche",
+   "start": 14.96,
+   "end": 15.36
+  },
+  {
+   "word": "et",
+   "start": 15.36,
+   "end": 15.8
+  },
+  {
+   "word": "lâche",
+   "start": 15.8,
+   "end": 16.08
+  },
+  {
+   "word": "un",
+   "start": 16.08,
+   "end": 16.18
+  },
+  {
+   "word": "petit",
+   "start": 16.18,
+   "end": 16.36
+  },
+  {
+   "word": "objet",
+   "start": 16.36,
+   "end": 16.6
+  },
+  {
+   "word": "lesté",
+   "start": 16.6,
+   "end": 16.94
+  },
+  {
+   "word": "qui",
+   "start": 16.94,
+   "end": 17.1
+  },
+  {
+   "word": "tombe",
+   "start": 17.1,
+   "end": 17.38
+  },
+  {
+   "word": "en",
+   "start": 17.38,
+   "end": 17.5
+  },
+  {
+   "word": "tournoyant",
+   "start": 17.5,
+   "end": 17.92
+  },
+  {
+   "word": "au",
+   "start": 17.92,
+   "end": 18.5
+  },
+  {
+   "word": "bout",
+   "start": 18.5,
+   "end": 18.62
+  },
+  {
+   "word": "d",
+   "start": 18.62,
+   "end": 18.72
+  },
+  {
+   "word": "'une",
+   "start": 18.72,
+   "end": 18.8
+  },
+  {
+   "word": "borderole.",
+   "start": 18.8,
+   "end": 19.18
+  },
+  {
+   "word": "Dans",
+   "start": 19.8,
+   "end": 19.92
+  },
+  {
+   "word": "la",
+   "start": 19.92,
+   "end": 20.04
+  },
+  {
+   "word": "cour,",
+   "start": 20.04,
+   "end": 20.26
+  },
+  {
+   "word": "des",
+   "start": 20.6,
+   "end": 21.02
+  },
+  {
+   "word": "policiers",
+   "start": 21.02,
+   "end": 21.36
+  },
+  {
+   "word": "insurgis",
+   "start": 21.36,
+   "end": 21.76
+  },
+  {
+   "word": "qui",
+   "start": 21.76,
+   "end": 21.92
+  },
+  {
+   "word": "tiennent",
+   "start": 21.92,
+   "end": 22.2
+  },
+  {
+   "word": "le",
+   "start": 22.2,
+   "end": 22.3
+  },
+  {
+   "word": "bâtiment",
+   "start": 22.3,
+   "end": 22.6
+  },
+  {
+   "word": "depuis",
+   "start": 22.6,
+   "end": 22.86
+  },
+  {
+   "word": "5",
+   "start": 22.86,
+   "end": 23.08
+  },
+  {
+   "word": "jours",
+   "start": 23.08,
+   "end": 23.26
+  },
+  {
+   "word": "face",
+   "start": 23.26,
+   "end": 23.5
+  },
+  {
+   "word": "aux",
+   "start": 23.5,
+   "end": 23.62
+  },
+  {
+   "word": "nazis",
+   "start": 23.62,
+   "end": 23.88
+  },
+  {
+   "word": "déplient",
+   "start": 23.88,
+   "end": 24.56
+  },
+  {
+   "word": "le",
+   "start": 24.56,
+   "end": 24.68
+  },
+  {
+   "word": "papier.",
+   "start": 24.68,
+   "end": 24.94
+  },
+  {
+   "word": "Un",
+   "start": 25.52,
+   "end": 26.0
+  },
+  {
+   "word": "message",
+   "start": 26.0,
+   "end": 26.28
+  },
+  {
+   "word": "du",
+   "start": 26.28,
+   "end": 26.42
+  },
+  {
+   "word": "général",
+   "start": 26.42,
+   "end": 26.72
+  },
+  {
+   "word": "Leclerc.",
+   "start": 26.72,
+   "end": 27.26
+  },
+  {
+   "word": "Tenez",
+   "start": 27.76,
+   "end": 28.24
+  },
+  {
+   "word": "bon,",
+   "start": 28.24,
+   "end": 28.44
+  },
+  {
+   "word": "nous",
+   "start": 28.62,
+   "end": 29.1
+  },
+  {
+   "word": "arrivons.",
+   "start": 29.1,
+   "end": 29.66
+  },
+  {
+   "word": "Ce",
+   "start": 30.5,
+   "end": 30.94
+  },
+  {
+   "word": "que",
+   "start": 30.94,
+   "end": 31.06
+  },
+  {
+   "word": "ces",
+   "start": 31.06,
+   "end": 31.22
+  },
+  {
+   "word": "hommes",
+   "start": 31.22,
+   "end": 31.38
+  },
+  {
+   "word": "ignorent,",
+   "start": 31.38,
+   "end": 31.74
+  },
+  {
+   "word": "c",
+   "start": 31.8,
+   "end": 31.84
+  },
+  {
+   "word": "'est",
+   "start": 31.84,
+   "end": 31.88
+  },
+  {
+   "word": "que",
+   "start": 31.88,
+   "end": 31.96
+  },
+  {
+   "word": "la",
+   "start": 31.96,
+   "end": 32.06
+  },
+  {
+   "word": "libération",
+   "start": 32.06,
+   "end": 32.48
+  },
+  {
+   "word": "de",
+   "start": 32.48,
+   "end": 32.64
+  },
+  {
+   "word": "Paris",
+   "start": 32.64,
+   "end": 32.86
+  },
+  {
+   "word": "ne",
+   "start": 32.86,
+   "end": 33.0
+  },
+  {
+   "word": "figurait",
+   "start": 33.0,
+   "end": 33.38
+  },
+  {
+   "word": "pas",
+   "start": 33.38,
+   "end": 33.52
+  },
+  {
+   "word": "dans",
+   "start": 33.52,
+   "end": 33.64
+  },
+  {
+   "word": "les",
+   "start": 33.64,
+   "end": 33.74
+  },
+  {
+   "word": "plans",
+   "start": 33.74,
+   "end": 33.88
+  },
+  {
+   "word": "américains,",
+   "start": 33.88,
+   "end": 34.36
+  },
+  {
+   "word": "et",
+   "start": 34.42,
+   "end": 34.9
+  },
+  {
+   "word": "que",
+   "start": 34.9,
+   "end": 35.02
+  },
+  {
+   "word": "pour",
+   "start": 35.02,
+   "end": 35.22
+  },
+  {
+   "word": "tenir",
+   "start": 35.22,
+   "end": 35.48
+  },
+  {
+   "word": "cette",
+   "start": 35.48,
+   "end": 35.72
+  },
+  {
+   "word": "promesse,",
+   "start": 35.72,
+   "end": 36.12
+  },
+  {
+   "word": "les",
+   "start": 36.36,
+   "end": 36.72
+  },
+  {
+   "word": "Français",
+   "start": 36.72,
+   "end": 37.0
+  },
+  {
+   "word": "ont",
+   "start": 37.0,
+   "end": 37.14
+  },
+  {
+   "word": "dû",
+   "start": 37.14,
+   "end": 37.24
+  },
+  {
+   "word": "forcer",
+   "start": 37.24,
+   "end": 37.56
+  },
+  {
+   "word": "la",
+   "start": 37.56,
+   "end": 37.68
+  },
+  {
+   "word": "main",
+   "start": 37.68,
+   "end": 37.82
+  },
+  {
+   "word": "de",
+   "start": 37.82,
+   "end": 37.94
+  },
+  {
+   "word": "leurs",
+   "start": 37.94,
+   "end": 38.08
+  },
+  {
+   "word": "propres",
+   "start": 38.08,
+   "end": 38.38
+  },
+  {
+   "word": "alliés.",
+   "start": 38.38,
+   "end": 38.72
+  },
+  {
+   "word": "En",
+   "start": 39.68,
+   "end": 40.12
+  },
+  {
+   "word": "1944,",
+   "start": 40.12,
+   "end": 40.56
+  },
+  {
+   "word": "à",
+   "start": 40.98,
+   "end": 41.1
+  },
+  {
+   "word": "Washington,",
+   "start": 41.1,
+   "end": 41.44
+  },
+  {
+   "word": "le",
+   "start": 41.94,
+   "end": 42.16
+  },
+  {
+   "word": "président",
+   "start": 42.16,
+   "end": 42.52
+  },
+  {
+   "word": "Roosevelt",
+   "start": 42.52,
+   "end": 42.94
+  },
+  {
+   "word": "se",
+   "start": 42.94,
+   "end": 43.22
+  },
+  {
+   "word": "méfie",
+   "start": 43.22,
+   "end": 43.5
+  },
+  {
+   "word": "du",
+   "start": 43.5,
+   "end": 43.62
+  },
+  {
+   "word": "général",
+   "start": 43.62,
+   "end": 43.9
+  },
+  {
+   "word": "de",
+   "start": 43.9,
+   "end": 44.06
+  },
+  {
+   "word": "Gaulle.",
+   "start": 44.06,
+   "end": 44.28
+  },
+  {
+   "word": "Les",
+   "start": 44.7,
+   "end": 45.14
+  },
+  {
+   "word": "alliés",
+   "start": 45.14,
+   "end": 45.36
+  },
+  {
+   "word": "ont",
+   "start": 45.36,
+   "end": 45.5
+  },
+  {
+   "word": "même",
+   "start": 45.5,
+   "end": 45.66
+  },
+  {
+   "word": "préparé",
+   "start": 45.66,
+   "end": 46.02
+  },
+  {
+   "word": "une",
+   "start": 46.02,
+   "end": 46.16
+  },
+  {
+   "word": "administration",
+   "start": 46.16,
+   "end": 46.64
+  },
+  {
+   "word": "militaire",
+   "start": 46.64,
+   "end": 47.18
+  },
+  {
+   "word": "pour",
+   "start": 47.18,
+   "end": 47.4
+  },
+  {
+   "word": "les",
+   "start": 47.4,
+   "end": 47.5
+  },
+  {
+   "word": "territoires",
+   "start": 47.5,
+   "end": 47.84
+  },
+  {
+   "word": "libérés",
+   "start": 47.84,
+   "end": 48.24
+  },
+  {
+   "word": "et",
+   "start": 48.24,
+   "end": 48.74
+  },
+  {
+   "word": "imprimé",
+   "start": 48.74,
+   "end": 49.1
+  },
+  {
+   "word": "leurs",
+   "start": 49.1,
+   "end": 49.26
+  },
+  {
+   "word": "propres",
+   "start": 49.26,
+   "end": 49.58
+  },
+  {
+   "word": "billets",
+   "start": 49.58,
+   "end": 49.82
+  },
+  {
+   "word": "en",
+   "start": 49.82,
+   "end": 50.0
+  },
+  {
+   "word": "francs,",
+   "start": 50.0,
+   "end": 50.32
+  },
+  {
+   "word": "que",
+   "start": 50.32,
+   "end": 50.52
+  },
+  {
+   "word": "de",
+   "start": 50.52,
+   "end": 50.64
+  },
+  {
+   "word": "Gaulle",
+   "start": 50.64,
+   "end": 50.8
+  },
+  {
+   "word": "appelle",
+   "start": 50.8,
+   "end": 51.1
+  },
+  {
+   "word": "de",
+   "start": 51.1,
+   "end": 51.26
+  },
+  {
+   "word": "la",
+   "start": 51.26,
+   "end": 51.38
+  },
+  {
+   "word": "fausse",
+   "start": 51.38,
+   "end": 51.7
+  },
+  {
+   "word": "monnaie.",
+   "start": 51.7,
+   "end": 52.02
+  },
+  {
+   "word": "L",
+   "start": 52.96,
+   "end": 53.4
+  },
+  {
+   "word": "'Angleterre",
+   "start": 53.4,
+   "end": 53.84
+  },
+  {
+   "word": "n",
+   "start": 53.84,
+   "end": 54.26
+  },
+  {
+   "word": "'a",
+   "start": 54.26,
+   "end": 54.34
+  },
+  {
+   "word": "pas",
+   "start": 54.34,
+   "end": 54.44
+  },
+  {
+   "word": "non",
+   "start": 54.44,
+   "end": 54.56
+  },
+  {
+   "word": "plus",
+   "start": 54.56,
+   "end": 54.74
+  },
+  {
+   "word": "les",
+   "start": 54.74,
+   "end": 54.92
+  },
+  {
+   "word": "intérêts",
+   "start": 54.92,
+   "end": 55.18
+  },
+  {
+   "word": "de",
+   "start": 55.18,
+   "end": 55.3
+  },
+  {
+   "word": "la",
+   "start": 55.3,
+   "end": 55.38
+  },
+  {
+   "word": "France",
+   "start": 55.38,
+   "end": 55.6
+  },
+  {
+   "word": "comme",
+   "start": 55.6,
+   "end": 55.78
+  },
+  {
+   "word": "priorité.",
+   "start": 55.78,
+   "end": 56.24
+  },
+  {
+   "word": "Le",
+   "start": 56.74,
+   "end": 57.18
+  },
+  {
+   "word": "4",
+   "start": 57.18,
+   "end": 57.38
+  },
+  {
+   "word": "juin",
+   "start": 57.38,
+   "end": 57.58
+  },
+  {
+   "word": "1944,",
+   "start": 57.58,
+   "end": 58.18
+  },
+  {
+   "word": "deux",
+   "start": 58.62,
+   "end": 58.72
+  },
+  {
+   "word": "jours",
+   "start": 58.72,
+   "end": 58.86
+  },
+  {
+   "word": "avant",
+   "start": 58.86,
+   "end": 59.02
+  },
+  {
+   "word": "le",
+   "start": 59.02,
+   "end": 59.1
+  },
+  {
+   "word": "débarquement",
+   "start": 59.1,
+   "end": 59.5
+  },
+  {
+   "word": "de",
+   "start": 59.5,
+   "end": 59.58
+  },
+  {
+   "word": "Normandie,",
+   "start": 59.58,
+   "end": 60.0
+  },
+  {
+   "word": "De",
+   "start": 60.6,
+   "end": 60.68
+  },
+  {
+   "word": "Gaulle",
+   "start": 60.68,
+   "end": 60.86
+  },
+  {
+   "word": "se",
+   "start": 60.86,
+   "end": 61.0
+  },
+  {
+   "word": "dispute",
+   "start": 61.0,
+   "end": 61.28
+  },
+  {
+   "word": "violemment",
+   "start": 61.28,
+   "end": 61.7
+  },
+  {
+   "word": "avec",
+   "start": 61.7,
+   "end": 61.9
+  },
+  {
+   "word": "Churchill,",
+   "start": 61.9,
+   "end": 62.28
+  },
+  {
+   "word": "pourtant",
+   "start": 62.58,
+   "end": 62.78
+  },
+  {
+   "word": "le",
+   "start": 62.78,
+   "end": 62.92
+  },
+  {
+   "word": "plus",
+   "start": 62.92,
+   "end": 63.04
+  },
+  {
+   "word": "fidèle",
+   "start": 63.04,
+   "end": 63.3
+  },
+  {
+   "word": "soutien",
+   "start": 63.3,
+   "end": 63.6
+  },
+  {
+   "word": "de",
+   "start": 63.6,
+   "end": 63.7
+  },
+  {
+   "word": "la",
+   "start": 63.7,
+   "end": 63.8
+  },
+  {
+   "word": "France",
+   "start": 63.8,
+   "end": 63.98
+  },
+  {
+   "word": "libre.",
+   "start": 63.98,
+   "end": 64.2
+  },
+  {
+   "word": "Selon",
+   "start": 65.18,
+   "end": 65.62
+  },
+  {
+   "word": "De",
+   "start": 65.62,
+   "end": 65.74
+  },
+  {
+   "word": "Gaulle,",
+   "start": 65.74,
+   "end": 65.96
+  },
+  {
+   "word": "Churchill",
+   "start": 66.34,
+   "end": 66.72
+  },
+  {
+   "word": "lui",
+   "start": 66.72,
+   "end": 66.9
+  },
+  {
+   "word": "lance",
+   "start": 66.9,
+   "end": 67.22
+  },
+  {
+   "word": "«",
+   "start": 67.22,
+   "end": 67.46
+  },
+  {
+   "word": "Chaque",
+   "start": 67.46,
+   "end": 68.2
+  },
+  {
+   "word": "fois",
+   "start": 68.2,
+   "end": 68.32
+  },
+  {
+   "word": "qu",
+   "start": 68.32,
+   "end": 68.42
+  },
+  {
+   "word": "'il",
+   "start": 68.42,
+   "end": 68.48
+  },
+  {
+   "word": "nous",
+   "start": 68.48,
+   "end": 68.58
+  },
+  {
+   "word": "faudra",
+   "start": 68.58,
+   "end": 68.82
+  },
+  {
+   "word": "choisir",
+   "start": 68.82,
+   "end": 69.2
+  },
+  {
+   "word": "entre",
+   "start": 69.2,
+   "end": 69.38
+  },
+  {
+   "word": "l",
+   "start": 69.38,
+   "end": 69.54
+  },
+  {
+   "word": "'Europe",
+   "start": 69.54,
+   "end": 69.7
+  },
+  {
+   "word": "et",
+   "start": 69.7,
+   "end": 69.84
+  },
+  {
+   "word": "le",
+   "start": 69.84,
+   "end": 69.92
+  },
+  {
+   "word": "Grand",
+   "start": 69.92,
+   "end": 70.06
+  },
+  {
+   "word": "Large,",
+   "start": 70.06,
+   "end": 70.34
+  },
+  {
+   "word": "nous",
+   "start": 70.54,
+   "end": 70.84
+  },
+  {
+   "word": "serons",
+   "start": 70.84,
+   "end": 71.1
+  },
+  {
+   "word": "toujours",
+   "start": 71.1,
+   "end": 71.42
+  },
+  {
+   "word": "pour",
+   "start": 71.42,
+   "end": 71.68
+  },
+  {
+   "word": "le",
+   "start": 71.68,
+   "end": 71.78
+  },
+  {
+   "word": "Grand",
+   "start": 71.78,
+   "end": 71.92
+  },
+  {
+   "word": "Large.",
+   "start": 71.92,
+   "end": 72.22
+  },
+  {
+   "word": "Chaque",
+   "start": 72.54,
+   "end": 72.92
+  },
+  {
+   "word": "fois",
+   "start": 72.92,
+   "end": 73.04
+  },
+  {
+   "word": "qu",
+   "start": 73.04,
+   "end": 73.14
+  },
+  {
+   "word": "'il",
+   "start": 73.14,
+   "end": 73.2
+  },
+  {
+   "word": "me",
+   "start": 73.2,
+   "end": 73.3
+  },
+  {
+   "word": "faudra",
+   "start": 73.3,
+   "end": 73.54
+  },
+  {
+   "word": "choisir",
+   "start": 73.54,
+   "end": 73.88
+  },
+  {
+   "word": "entre",
+   "start": 73.88,
+   "end": 74.04
+  },
+  {
+   "word": "vous",
+   "start": 74.04,
+   "end": 74.22
+  },
+  {
+   "word": "et",
+   "start": 74.22,
+   "end": 74.32
+  },
+  {
+   "word": "Roosevelt,",
+   "start": 74.32,
+   "end": 74.62
+  },
+  {
+   "word": "je",
+   "start": 75.2,
+   "end": 75.34
+  },
+  {
+   "word": "choisirai",
+   "start": 75.34,
+   "end": 75.76
+  },
+  {
+   "word": "toujours",
+   "start": 75.76,
+   "end": 76.02
+  },
+  {
+   "word": "Roosevelt.",
+   "start": 76.02,
+   "end": 76.54
+  },
+  {
+   "word": "»",
+   "start": 77.44,
+   "end": 77.88
+  },
+  {
+   "word": "La",
+   "start": 77.88,
+   "end": 77.94
+  },
+  {
+   "word": "France",
+   "start": 77.94,
+   "end": 78.14
+  },
+  {
+   "word": "est",
+   "start": 78.14,
+   "end": 78.26
+  },
+  {
+   "word": "donc",
+   "start": 78.26,
+   "end": 78.4
+  },
+  {
+   "word": "seule,",
+   "start": 78.4,
+   "end": 78.64
+  },
+  {
+   "word": "même",
+   "start": 78.84,
+   "end": 79.08
+  },
+  {
+   "word": "parmi",
+   "start": 79.08,
+   "end": 79.38
+  },
+  {
+   "word": "ses",
+   "start": 79.38,
+   "end": 79.56
+  },
+  {
+   "word": "alliés.",
+   "start": 79.56,
+   "end": 79.82
+  },
+  {
+   "word": "Celui",
+   "start": 80.48,
+   "end": 80.86
+  },
+  {
+   "word": "qui",
+   "start": 80.86,
+   "end": 80.98
+  },
+  {
+   "word": "libérera",
+   "start": 80.98,
+   "end": 81.4
+  },
+  {
+   "word": "Paris",
+   "start": 81.4,
+   "end": 81.74
+  },
+  {
+   "word": "gouvernera",
+   "start": 81.74,
+   "end": 82.54
+  },
+  {
+   "word": "la",
+   "start": 82.54,
+   "end": 82.64
+  },
+  {
+   "word": "France.",
+   "start": 82.64,
+   "end": 82.94
+  },
+  {
+   "word": "Si",
+   "start": 83.6,
+   "end": 83.82
+  },
+  {
+   "word": "ce",
+   "start": 83.82,
+   "end": 83.98
+  },
+  {
+   "word": "sont",
+   "start": 83.98,
+   "end": 84.12
+  },
+  {
+   "word": "les",
+   "start": 84.12,
+   "end": 84.3
+  },
+  {
+   "word": "Américains,",
+   "start": 84.3,
+   "end": 84.76
+  },
+  {
+   "word": "la",
+   "start": 84.96,
+   "end": 85.24
+  },
+  {
+   "word": "France",
+   "start": 85.24,
+   "end": 85.46
+  },
+  {
+   "word": "sortira",
+   "start": 85.46,
+   "end": 85.82
+  },
+  {
+   "word": "de",
+   "start": 85.82,
+   "end": 85.92
+  },
+  {
+   "word": "la",
+   "start": 85.92,
+   "end": 86.02
+  },
+  {
+   "word": "guerre",
+   "start": 86.02,
+   "end": 86.18
+  },
+  {
+   "word": "sous",
+   "start": 86.18,
+   "end": 86.36
+  },
+  {
+   "word": "tutelle.",
+   "start": 86.36,
+   "end": 86.72
+  },
+  {
+   "word": "Si",
+   "start": 87.04,
+   "end": 87.48
+  },
+  {
+   "word": "ce",
+   "start": 87.48,
+   "end": 87.6
+  },
+  {
+   "word": "sont",
+   "start": 87.6,
+   "end": 87.74
+  },
+  {
+   "word": "les",
+   "start": 87.74,
+   "end": 87.84
+  },
+  {
+   "word": "Français,",
+   "start": 87.84,
+   "end": 88.14
+  },
+  {
+   "word": "elle",
+   "start": 88.58,
+   "end": 88.82
+  },
+  {
+   "word": "redeviendra",
+   "start": 88.82,
+   "end": 89.34
+  },
+  {
+   "word": "souveraine",
+   "start": 89.34,
+   "end": 89.84
+  },
+  {
+   "word": "à",
+   "start": 89.84,
+   "end": 90.28
+  },
+  {
+   "word": "la",
+   "start": 90.28,
+   "end": 90.44
+  },
+  {
+   "word": "table",
+   "start": 90.44,
+   "end": 90.64
+  },
+  {
+   "word": "des",
+   "start": 90.64,
+   "end": 90.8
+  },
+  {
+   "word": "vainqueurs.",
+   "start": 90.8,
+   "end": 91.28
+  },
+  {
+   "word": "Début",
+   "start": 92.62,
+   "end": 93.06
+  },
+  {
+   "word": "août",
+   "start": 93.06,
+   "end": 93.3
+  },
+  {
+   "word": "1944,",
+   "start": 93.3,
+   "end": 93.94
+  },
+  {
+   "word": "la",
+   "start": 94.38,
+   "end": 94.62
+  },
+  {
+   "word": "France",
+   "start": 94.62,
+   "end": 94.84
+  },
+  {
+   "word": "est",
+   "start": 94.84,
+   "end": 94.96
+  },
+  {
+   "word": "coupée",
+   "start": 94.96,
+   "end": 95.2
+  },
+  {
+   "word": "en",
+   "start": 95.2,
+   "end": 95.3
+  },
+  {
+   "word": "deux.",
+   "start": 95.3,
+   "end": 95.38
+  },
+  {
+   "word": "A",
+   "start": 95.94,
+   "end": 96.18
+  },
+  {
+   "word": "l",
+   "start": 96.18,
+   "end": 96.28
+  },
+  {
+   "word": "'ouest,",
+   "start": 96.28,
+   "end": 96.46
+  },
+  {
+   "word": "les",
+   "start": 96.56,
+   "end": 96.66
+  },
+  {
+   "word": "Alliés",
+   "start": 96.66,
+   "end": 96.86
+  },
+  {
+   "word": "ont",
+   "start": 96.86,
+   "end": 96.96
+  },
+  {
+   "word": "enfin",
+   "start": 96.96,
+   "end": 97.16
+  },
+  {
+   "word": "percé",
+   "start": 97.16,
+   "end": 97.42
+  },
+  {
+   "word": "en",
+   "start": 97.42,
+   "end": 97.54
+  },
+  {
+   "word": "Normandie.",
+   "start": 97.54,
+   "end": 97.92
+  },
+  {
+   "word": "Les",
+   "start": 98.12,
+   "end": 98.56
+  },
+  {
+   "word": "Américains",
+   "start": 98.56,
+   "end": 98.96
+  },
+  {
+   "word": "foncent",
+   "start": 98.96,
+   "end": 99.24
+  },
+  {
+   "word": "vers",
+   "start": 99.24,
+   "end": 99.36
+  },
+  {
+   "word": "la",
+   "start": 99.36,
+   "end": 99.46
+  },
+  {
+   "word": "Bretagne",
+   "start": 99.46,
+   "end": 99.8
+  },
+  {
+   "word": "et",
+   "start": 99.8,
+   "end": 99.88
+  },
+  {
+   "word": "vers",
+   "start": 99.88,
+   "end": 99.98
+  },
+  {
+   "word": "la",
+   "start": 99.98,
+   "end": 100.08
+  },
+  {
+   "word": "Loire",
+   "start": 100.08,
+   "end": 100.38
+  },
+  {
+   "word": "et",
+   "start": 100.38,
+   "end": 100.76
+  },
+  {
+   "word": "les",
+   "start": 100.76,
+   "end": 100.92
+  },
+  {
+   "word": "armées",
+   "start": 100.92,
+   "end": 101.12
+  },
+  {
+   "word": "allemandes",
+   "start": 101.12,
+   "end": 101.42
+  },
+  {
+   "word": "reculent.",
+   "start": 101.42,
+   "end": 101.76
+  },
+  {
+   "word": "Le",
+   "start": 102.24,
+   "end": 102.52
+  },
+  {
+   "word": "15",
+   "start": 102.52,
+   "end": 102.74
+  },
+  {
+   "word": "août,",
+   "start": 102.74,
+   "end": 102.96
+  },
+  {
+   "word": "une",
+   "start": 103.26,
+   "end": 103.36
+  },
+  {
+   "word": "seconde",
+   "start": 103.36,
+   "end": 103.72
+  },
+  {
+   "word": "armée",
+   "start": 103.72,
+   "end": 103.92
+  },
+  {
+   "word": "débarque",
+   "start": 103.92,
+   "end": 104.34
+  },
+  {
+   "word": "en",
+   "start": 104.34,
+   "end": 104.44
+  },
+  {
+   "word": "Provence,",
+   "start": 104.44,
+   "end": 104.84
+  },
+  {
+   "word": "mais",
+   "start": 105.02,
+   "end": 105.56
+  },
+  {
+   "word": "tout",
+   "start": 105.56,
+   "end": 105.7
+  },
+  {
+   "word": "le",
+   "start": 105.7,
+   "end": 105.84
+  },
+  {
+   "word": "reste",
+   "start": 105.84,
+   "end": 106.02
+  },
+  {
+   "word": "du",
+   "start": 106.02,
+   "end": 106.18
+  },
+  {
+   "word": "pays,",
+   "start": 106.18,
+   "end": 106.42
+  },
+  {
+   "word": "le",
+   "start": 106.6,
+   "end": 106.9
+  },
+  {
+   "word": "nord,",
+   "start": 106.9,
+   "end": 107.14
+  },
+  {
+   "word": "l",
+   "start": 107.26,
+   "end": 107.42
+  },
+  {
+   "word": "'est,",
+   "start": 107.42,
+   "end": 107.56
+  },
+  {
+   "word": "le",
+   "start": 107.72,
+   "end": 107.84
+  },
+  {
+   "word": "centre",
+   "start": 107.84,
+   "end": 108.1
+  },
+  {
+   "word": "et",
+   "start": 108.1,
+   "end": 108.22
+  },
+  {
+   "word": "Paris,",
+   "start": 108.22,
+   "end": 108.52
+  },
+  {
+   "word": "est",
+   "start": 108.86,
+   "end": 108.98
+  },
+  {
+   "word": "encore",
+   "start": 108.98,
+   "end": 109.2
+  },
+  {
+   "word": "occupé.",
+   "start": 109.2,
+   "end": 109.64
+  },
+  {
+   "word": "Et",
+   "start": 110.24,
+   "end": 110.46
+  },
+  {
+   "word": "plus",
+   "start": 110.46,
+   "end": 110.64
+  },
+  {
+   "word": "la",
+   "start": 110.64,
+   "end": 110.78
+  },
+  {
+   "word": "défaite",
+   "start": 110.78,
+   "end": 111.06
+  },
+  {
+   "word": "approche,",
+   "start": 111.06,
+   "end": 111.42
+  },
+  {
+   "word": "plus",
+   "start": 111.62,
+   "end": 111.96
+  },
+  {
+   "word": "l",
+   "start": 111.96,
+   "end": 112.08
+  },
+  {
+   "word": "'occupant",
+   "start": 112.08,
+   "end": 112.4
+  },
+  {
+   "word": "devient",
+   "start": 112.4,
+   "end": 112.64
+  },
+  {
+   "word": "brutal.",
+   "start": 112.64,
+   "end": 113.0
+  },
+  {
+   "word": "Partout,",
+   "start": 113.62,
+   "end": 114.06
+  },
+  {
+   "word": "il",
+   "start": 114.16,
+   "end": 114.18
+  },
+  {
+   "word": "traque",
+   "start": 114.18,
+   "end": 114.44
+  },
+  {
+   "word": "les",
+   "start": 114.44,
+   "end": 114.54
+  },
+  {
+   "word": "maquis,",
+   "start": 114.54,
+   "end": 114.82
+  },
+  {
+   "word": "fusilent",
+   "start": 115.38,
+   "end": 115.68
+  },
+  {
+   "word": "les",
+   "start": 115.68,
+   "end": 115.78
+  },
+  {
+   "word": "otages,",
+   "start": 115.78,
+   "end": 116.2
+  },
+  {
+   "word": "vident",
+   "start": 116.4,
+   "end": 116.54
+  },
+  {
+   "word": "les",
+   "start": 116.54,
+   "end": 116.64
+  },
+  {
+   "word": "prisons.",
+   "start": 116.64,
+   "end": 116.92
+  },
+  {
+   "word": "Les",
+   "start": 117.5,
+   "end": 117.82
+  },
+  {
+   "word": "derniers",
+   "start": 117.82,
+   "end": 118.06
+  },
+  {
+   "word": "convois",
+   "start": 118.06,
+   "end": 118.34
+  },
+  {
+   "word": "de",
+   "start": 118.34,
+   "end": 118.46
+  },
+  {
+   "word": "déportés",
+   "start": 118.46,
+   "end": 118.84
+  },
+  {
+   "word": "quittent",
+   "start": 118.84,
+   "end": 119.12
+  },
+  {
+   "word": "Paris",
+   "start": 119.12,
+   "end": 119.3
+  },
+  {
+   "word": "à",
+   "start": 119.3,
+   "end": 119.44
+  },
+  {
+   "word": "la",
+   "start": 119.44,
+   "end": 119.5
+  },
+  {
+   "word": "mi",
+   "start": 119.5,
+   "end": 119.64
+  },
+  {
+   "word": "-août,",
+   "start": 119.64,
+   "end": 119.8
+  },
+  {
+   "word": "alors",
+   "start": 119.96,
+   "end": 120.38
+  },
+  {
+   "word": "que",
+   "start": 120.38,
+   "end": 120.52
+  },
+  {
+   "word": "les",
+   "start": 120.52,
+   "end": 120.68
+  },
+  {
+   "word": "alliés",
+   "start": 120.68,
+   "end": 120.9
+  },
+  {
+   "word": "ne",
+   "start": 120.9,
+   "end": 121.02
+  },
+  {
+   "word": "sont",
+   "start": 121.02,
+   "end": 121.16
+  },
+  {
+   "word": "plus",
+   "start": 121.16,
+   "end": 121.3
+  },
+  {
+   "word": "qu",
+   "start": 121.3,
+   "end": 121.4
+  },
+  {
+   "word": "'à",
+   "start": 121.4,
+   "end": 121.46
+  },
+  {
+   "word": "quelques",
+   "start": 121.46,
+   "end": 121.7
+  },
+  {
+   "word": "jours",
+   "start": 121.7,
+   "end": 121.92
+  },
+  {
+   "word": "de",
+   "start": 121.92,
+   "end": 122.04
+  },
+  {
+   "word": "route.",
+   "start": 122.04,
+   "end": 122.26
+  },
+  {
+   "word": "Le",
+   "start": 122.7,
+   "end": 123.04
+  },
+  {
+   "word": "16",
+   "start": 123.04,
+   "end": 123.24
+  },
+  {
+   "word": "août,",
+   "start": 123.24,
+   "end": 123.42
+  },
+  {
+   "word": "au",
+   "start": 123.8,
+   "end": 123.9
+  },
+  {
+   "word": "bois",
+   "start": 123.9,
+   "end": 124.02
+  },
+  {
+   "word": "de",
+   "start": 124.02,
+   "end": 124.1
+  },
+  {
+   "word": "Boulogne,",
+   "start": 124.1,
+   "end": 124.44
+  },
+  {
+   "word": "35",
+   "start": 124.8,
+   "end": 125.06
+  },
+  {
+   "word": "jeunes",
+   "start": 125.06,
+   "end": 125.42
+  },
+  {
+   "word": "résistants",
+   "start": 125.42,
+   "end": 125.92
+  },
+  {
+   "word": "tombés",
+   "start": 125.92,
+   "end": 126.24
+  },
+  {
+   "word": "dans",
+   "start": 126.24,
+   "end": 126.34
+  },
+  {
+   "word": "un",
+   "start": 126.34,
+   "end": 126.5
+  },
+  {
+   "word": "piège",
+   "start": 126.5,
+   "end": 126.78
+  },
+  {
+   "word": "sont",
+   "start": 126.78,
+   "end": 126.94
+  },
+  {
+   "word": "exécutés",
+   "start": 126.94,
+   "end": 127.48
+  },
+  {
+   "word": "près",
+   "start": 127.48,
+   "end": 127.66
+  },
+  {
+   "word": "de",
+   "start": 127.66,
+   "end": 127.76
+  },
+  {
+   "word": "la",
+   "start": 127.76,
+   "end": 127.86
+  },
+  {
+   "word": "cascade.",
+   "start": 127.86,
+   "end": 128.18
+  },
+  {
+   "word": "Mais",
+   "start": 128.92,
+   "end": 129.36
+  },
+  {
+   "word": "Paris",
+   "start": 129.36,
+   "end": 129.6
+  },
+  {
+   "word": "ne",
+   "start": 129.6,
+   "end": 129.72
+  },
+  {
+   "word": "veut",
+   "start": 129.72,
+   "end": 129.82
+  },
+  {
+   "word": "plus",
+   "start": 129.82,
+   "end": 130.0
+  },
+  {
+   "word": "attendre.",
+   "start": 130.0,
+   "end": 130.44
+  },
+  {
+   "word": "Le",
+   "start": 130.84,
+   "end": 131.24
+  },
+  {
+   "word": "10",
+   "start": 131.24,
+   "end": 131.42
+  },
+  {
+   "word": "août,",
+   "start": 131.42,
+   "end": 131.62
+  },
+  {
+   "word": "les",
+   "start": 131.8,
+   "end": 132.14
+  },
+  {
+   "word": "cheminots",
+   "start": 132.14,
+   "end": 132.46
+  },
+  {
+   "word": "se",
+   "start": 132.46,
+   "end": 132.62
+  },
+  {
+   "word": "mettent",
+   "start": 132.62,
+   "end": 132.8
+  },
+  {
+   "word": "en",
+   "start": 132.8,
+   "end": 132.92
+  },
+  {
+   "word": "grève.",
+   "start": 132.92,
+   "end": 133.22
+  },
+  {
+   "word": "Le",
+   "start": 133.54,
+   "end": 133.88
+  },
+  {
+   "word": "15,",
+   "start": 133.88,
+   "end": 134.12
+  },
+  {
+   "word": "c",
+   "start": 134.26,
+   "end": 134.34
+  },
+  {
+   "word": "'est",
+   "start": 134.34,
+   "end": 134.44
+  },
+  {
+   "word": "au",
+   "start": 134.44,
+   "end": 134.56
+  },
+  {
+   "word": "tour",
+   "start": 134.56,
+   "end": 134.6
+  },
+  {
+   "word": "des",
+   "start": 134.6,
+   "end": 134.76
+  },
+  {
+   "word": "policiers.",
+   "start": 134.76,
+   "end": 135.18
+  },
+  {
+   "word": "Le",
+   "start": 135.48,
+   "end": 135.78
+  },
+  {
+   "word": "18,",
+   "start": 135.78,
+   "end": 136.0
+  },
+  {
+   "word": "le",
+   "start": 136.28,
+   "end": 136.62
+  },
+  {
+   "word": "colonel",
+   "start": 136.62,
+   "end": 136.98
+  },
+  {
+   "word": "Roel",
+   "start": 136.98,
+   "end": 137.18
+  },
+  {
+   "word": "Tanguy,",
+   "start": 137.18,
+   "end": 137.56
+  },
+  {
+   "word": "chef",
+   "start": 137.8,
+   "end": 138.0
+  },
+  {
+   "word": "des",
+   "start": 138.0,
+   "end": 138.12
+  },
+  {
+   "word": "forces",
+   "start": 138.12,
+   "end": 138.32
+  },
+  {
+   "word": "françaises",
+   "start": 138.32,
+   "end": 138.74
+  },
+  {
+   "word": "de",
+   "start": 138.74,
+   "end": 138.82
+  },
+  {
+   "word": "l",
+   "start": 138.82,
+   "end": 138.9
+  },
+  {
+   "word": "'intérieur,",
+   "start": 138.9,
+   "end": 139.18
+  },
+  {
+   "word": "donne",
+   "start": 139.64,
+   "end": 139.98
+  },
+  {
+   "word": "l",
+   "start": 139.98,
+   "end": 140.14
+  },
+  {
+   "word": "'ordre",
+   "start": 140.14,
+   "end": 140.28
+  },
+  {
+   "word": "d",
+   "start": 140.28,
+   "end": 140.44
+  },
+  {
+   "word": "'insurrection.",
+   "start": 140.44,
+   "end": 140.84
+  },
+  {
+   "word": "Le",
+   "start": 141.4,
+   "end": 141.8
+  },
+  {
+   "word": "19",
+   "start": 141.8,
+   "end": 142.08
+  },
+  {
+   "word": "août",
+   "start": 142.08,
+   "end": 142.26
+  },
+  {
+   "word": "au",
+   "start": 142.26,
+   "end": 142.42
+  },
+  {
+   "word": "matin,",
+   "start": 142.42,
+   "end": 142.62
+  },
+  {
+   "word": "les",
+   "start": 142.9,
+   "end": 143.26
+  },
+  {
+   "word": "policiers",
+   "start": 143.26,
+   "end": 143.62
+  },
+  {
+   "word": "s",
+   "start": 143.62,
+   "end": 143.76
+  },
+  {
+   "word": "'emparent",
+   "start": 143.76,
+   "end": 143.94
+  },
+  {
+   "word": "de",
+   "start": 143.94,
+   "end": 144.06
+  },
+  {
+   "word": "la",
+   "start": 144.06,
+   "end": 144.16
+  },
+  {
+   "word": "préfecture",
+   "start": 144.16,
+   "end": 144.5
+  },
+  {
+   "word": "de",
+   "start": 144.5,
+   "end": 144.64
+  },
+  {
+   "word": "police.",
+   "start": 144.64,
+   "end": 144.94
+  },
+  {
+   "word": "Dans",
+   "start": 145.48,
+   "end": 145.82
+  },
+  {
+   "word": "les",
+   "start": 145.82,
+   "end": 145.92
+  },
+  {
+   "word": "jours",
+   "start": 145.92,
+   "end": 146.04
+  },
+  {
+   "word": "qui",
+   "start": 146.04,
+   "end": 146.16
+  },
+  {
+   "word": "suivent,",
+   "start": 146.16,
+   "end": 146.46
+  },
+  {
+   "word": "les",
+   "start": 146.52,
+   "end": 146.58
+  },
+  {
+   "word": "résistants",
+   "start": 146.58,
+   "end": 147.0
+  },
+  {
+   "word": "attaquent",
+   "start": 147.0,
+   "end": 147.28
+  },
+  {
+   "word": "les",
+   "start": 147.28,
+   "end": 147.42
+  },
+  {
+   "word": "Allemands.",
+   "start": 147.42,
+   "end": 147.7
+  },
+  {
+   "word": "On",
+   "start": 148.06,
+   "end": 148.46
+  },
+  {
+   "word": "dépave",
+   "start": 148.46,
+   "end": 148.74
+  },
+  {
+   "word": "les",
+   "start": 148.74,
+   "end": 148.86
+  },
+  {
+   "word": "rues,",
+   "start": 148.86,
+   "end": 149.02
+  },
+  {
+   "word": "on",
+   "start": 149.24,
+   "end": 149.52
+  },
+  {
+   "word": "abat",
+   "start": 149.52,
+   "end": 149.68
+  },
+  {
+   "word": "des",
+   "start": 149.68,
+   "end": 149.86
+  },
+  {
+   "word": "arbres,",
+   "start": 149.86,
+   "end": 150.16
+  },
+  {
+   "word": "on",
+   "start": 150.4,
+   "end": 150.46
+  },
+  {
+   "word": "renverse",
+   "start": 150.46,
+   "end": 150.84
+  },
+  {
+   "word": "des",
+   "start": 150.84,
+   "end": 150.96
+  },
+  {
+   "word": "voitures.",
+   "start": 150.96,
+   "end": 151.32
+  },
+  {
+   "word": "Paris",
+   "start": 151.96,
+   "end": 152.36
+  },
+  {
+   "word": "se",
+   "start": 152.36,
+   "end": 152.56
+  },
+  {
+   "word": "couvre",
+   "start": 152.56,
+   "end": 152.84
+  },
+  {
+   "word": "de",
+   "start": 152.84,
+   "end": 152.96
+  },
+  {
+   "word": "barricades.",
+   "start": 152.96,
+   "end": 153.46
+  },
+  {
+   "word": "Mais",
+   "start": 153.94,
+   "end": 154.34
+  },
+  {
+   "word": "les",
+   "start": 154.34,
+   "end": 154.5
+  },
+  {
+   "word": "insurgés",
+   "start": 154.5,
+   "end": 154.98
+  },
+  {
+   "word": "ont",
+   "start": 154.98,
+   "end": 155.1
+  },
+  {
+   "word": "peu",
+   "start": 155.1,
+   "end": 155.26
+  },
+  {
+   "word": "d",
+   "start": 155.26,
+   "end": 155.4
+  },
+  {
+   "word": "'armes",
+   "start": 155.4,
+   "end": 155.54
+  },
+  {
+   "word": "face",
+   "start": 155.54,
+   "end": 155.72
+  },
+  {
+   "word": "aux",
+   "start": 155.72,
+   "end": 155.8
+  },
+  {
+   "word": "chars",
+   "start": 155.8,
+   "end": 155.98
+  },
+  {
+   "word": "allemands",
+   "start": 155.98,
+   "end": 156.24
+  },
+  {
+   "word": "et",
+   "start": 156.24,
+   "end": 156.78
+  },
+  {
+   "word": "Hitler",
+   "start": 156.78,
+   "end": 157.0
+  },
+  {
+   "word": "a",
+   "start": 157.0,
+   "end": 157.16
+  },
+  {
+   "word": "donné",
+   "start": 157.16,
+   "end": 157.34
+  },
+  {
+   "word": "un",
+   "start": 157.34,
+   "end": 157.46
+  },
+  {
+   "word": "ordre.",
+   "start": 157.46,
+   "end": 157.76
+  },
+  {
+   "word": "Paris",
+   "start": 158.2,
+   "end": 158.6
+  },
+  {
+   "word": "ne",
+   "start": 158.6,
+   "end": 158.74
+  },
+  {
+   "word": "doit",
+   "start": 158.74,
+   "end": 158.88
+  },
+  {
+   "word": "pas",
+   "start": 158.88,
+   "end": 159.04
+  },
+  {
+   "word": "tomber",
+   "start": 159.04,
+   "end": 159.34
+  },
+  {
+   "word": "entre",
+   "start": 159.34,
+   "end": 159.62
+  },
+  {
+   "word": "les",
+   "start": 159.62,
+   "end": 159.78
+  },
+  {
+   "word": "mains",
+   "start": 159.78,
+   "end": 159.9
+  },
+  {
+   "word": "de",
+   "start": 159.9,
+   "end": 160.0
+  },
+  {
+   "word": "l",
+   "start": 160.0,
+   "end": 160.08
+  },
+  {
+   "word": "'ennemi",
+   "start": 160.08,
+   "end": 160.32
+  },
+  {
+   "word": "ou",
+   "start": 160.32,
+   "end": 160.8
+  },
+  {
+   "word": "alors",
+   "start": 160.8,
+   "end": 160.94
+  },
+  {
+   "word": "seulement",
+   "start": 160.94,
+   "end": 161.28
+  },
+  {
+   "word": "comme",
+   "start": 161.28,
+   "end": 161.6
+  },
+  {
+   "word": "un",
+   "start": 161.6,
+   "end": 161.74
+  },
+  {
+   "word": "champ",
+   "start": 161.74,
+   "end": 161.88
+  },
+  {
+   "word": "de",
+   "start": 161.88,
+   "end": 162.04
+  },
+  {
+   "word": "ruines.",
+   "start": 162.04,
+   "end": 162.42
+  },
+  {
+   "word": "Mais",
+   "start": 163.34,
+   "end": 163.74
+  },
+  {
+   "word": "pour",
+   "start": 163.74,
+   "end": 163.96
+  },
+  {
+   "word": "les",
+   "start": 163.96,
+   "end": 164.12
+  },
+  {
+   "word": "alliés,",
+   "start": 164.12,
+   "end": 164.38
+  },
+  {
+   "word": "Paris",
+   "start": 164.8,
+   "end": 165.0
+  },
+  {
+   "word": "n",
+   "start": 165.0,
+   "end": 165.1
+  },
+  {
+   "word": "'est",
+   "start": 165.1,
+   "end": 165.16
+  },
+  {
+   "word": "pas",
+   "start": 165.16,
+   "end": 165.28
+  },
+  {
+   "word": "un",
+   "start": 165.28,
+   "end": 165.4
+  },
+  {
+   "word": "objectif.",
+   "start": 165.4,
+   "end": 165.9
+  },
+  {
+   "word": "Eisenhower",
+   "start": 166.56,
+   "end": 167.0
+  },
+  {
+   "word": "veut",
+   "start": 167.0,
+   "end": 167.24
+  },
+  {
+   "word": "contourner",
+   "start": 167.24,
+   "end": 167.66
+  },
+  {
+   "word": "leur",
+   "start": 167.66,
+   "end": 167.8
+  },
+  {
+   "word": "capitale.",
+   "start": 167.8,
+   "end": 168.28
+  },
+  {
+   "word": "Pas",
+   "start": 168.6,
+   "end": 169.04
+  },
+  {
+   "word": "de",
+   "start": 169.04,
+   "end": 169.12
+  },
+  {
+   "word": "combat",
+   "start": 169.12,
+   "end": 169.36
+  },
+  {
+   "word": "de",
+   "start": 169.36,
+   "end": 169.48
+  },
+  {
+   "word": "rue",
+   "start": 169.48,
+   "end": 169.6
+  },
+  {
+   "word": "qui",
+   "start": 169.6,
+   "end": 169.72
+  },
+  {
+   "word": "détruira",
+   "start": 169.72,
+   "end": 170.1
+  },
+  {
+   "word": "la",
+   "start": 170.1,
+   "end": 170.26
+  },
+  {
+   "word": "ville",
+   "start": 170.26,
+   "end": 170.44
+  },
+  {
+   "word": "et",
+   "start": 170.44,
+   "end": 170.94
+  },
+  {
+   "word": "pas",
+   "start": 170.94,
+   "end": 171.08
+  },
+  {
+   "word": "les",
+   "start": 171.08,
+   "end": 171.22
+  },
+  {
+   "word": "millions",
+   "start": 171.22,
+   "end": 171.44
+  },
+  {
+   "word": "d",
+   "start": 171.44,
+   "end": 171.56
+  },
+  {
+   "word": "'habitants",
+   "start": 171.56,
+   "end": 171.84
+  },
+  {
+   "word": "à",
+   "start": 171.84,
+   "end": 171.96
+  },
+  {
+   "word": "nourrir",
+   "start": 171.96,
+   "end": 172.32
+  },
+  {
+   "word": "avec",
+   "start": 172.32,
+   "end": 172.54
+  },
+  {
+   "word": "l",
+   "start": 172.54,
+   "end": 172.66
+  },
+  {
+   "word": "'essence",
+   "start": 172.66,
+   "end": 172.9
+  },
+  {
+   "word": "et",
+   "start": 172.9,
+   "end": 173.02
+  },
+  {
+   "word": "les",
+   "start": 173.02,
+   "end": 173.1
+  },
+  {
+   "word": "camions",
+   "start": 173.1,
+   "end": 173.38
+  },
+  {
+   "word": "dont",
+   "start": 173.38,
+   "end": 173.52
+  },
+  {
+   "word": "il",
+   "start": 173.52,
+   "end": 173.66
+  },
+  {
+   "word": "a",
+   "start": 173.66,
+   "end": 173.74
+  },
+  {
+   "word": "besoin",
+   "start": 173.74,
+   "end": 174.0
+  },
+  {
+   "word": "pour",
+   "start": 174.0,
+   "end": 174.22
+  },
+  {
+   "word": "foncer",
+   "start": 174.22,
+   "end": 174.62
+  },
+  {
+   "word": "vers",
+   "start": 174.62,
+   "end": 174.78
+  },
+  {
+   "word": "le",
+   "start": 174.78,
+   "end": 174.92
+  },
+  {
+   "word": "Rhin.",
+   "start": 174.92,
+   "end": 175.04
+  },
+  {
+   "word": "Le",
+   "start": 175.62,
+   "end": 176.06
+  },
+  {
+   "word": "21",
+   "start": 176.06,
+   "end": 176.3
+  },
+  {
+   "word": "août,",
+   "start": 176.3,
+   "end": 176.6
+  },
+  {
+   "word": "de",
+   "start": 177.12,
+   "end": 177.2
+  },
+  {
+   "word": "Gaulle",
+   "start": 177.2,
+   "end": 177.38
+  },
+  {
+   "word": "vient",
+   "start": 177.38,
+   "end": 177.54
+  },
+  {
+   "word": "le",
+   "start": 177.54,
+   "end": 177.64
+  },
+  {
+   "word": "voir.",
+   "start": 177.64,
+   "end": 177.9
+  },
+  {
+   "word": "Il",
+   "start": 178.32,
+   "end": 178.66
+  },
+  {
+   "word": "lui",
+   "start": 178.66,
+   "end": 178.78
+  },
+  {
+   "word": "rappelle",
+   "start": 178.78,
+   "end": 179.04
+  },
+  {
+   "word": "la",
+   "start": 179.04,
+   "end": 179.16
+  },
+  {
+   "word": "promesse",
+   "start": 179.16,
+   "end": 179.54
+  },
+  {
+   "word": "faite",
+   "start": 179.54,
+   "end": 179.78
+  },
+  {
+   "word": "à",
+   "start": 179.78,
+   "end": 179.86
+  },
+  {
+   "word": "Alger",
+   "start": 179.86,
+   "end": 180.08
+  },
+  {
+   "word": "en",
+   "start": 180.08,
+   "end": 180.28
+  },
+  {
+   "word": "décembre",
+   "start": 180.28,
+   "end": 180.66
+  },
+  {
+   "word": "1943.",
+   "start": 180.66,
+   "end": 181.08
+  },
+  {
+   "word": "Le",
+   "start": 181.78,
+   "end": 182.2
+  },
+  {
+   "word": "moment",
+   "start": 182.2,
+   "end": 182.4
+  },
+  {
+   "word": "venu,",
+   "start": 182.4,
+   "end": 182.7
+  },
+  {
+   "word": "ce",
+   "start": 182.84,
+   "end": 183.14
+  },
+  {
+   "word": "seront",
+   "start": 183.14,
+   "end": 183.32
+  },
+  {
+   "word": "des",
+   "start": 183.32,
+   "end": 183.48
+  },
+  {
+   "word": "Français",
+   "start": 183.48,
+   "end": 183.76
+  },
+  {
+   "word": "qui",
+   "start": 183.76,
+   "end": 183.94
+  },
+  {
+   "word": "libéreront",
+   "start": 183.94,
+   "end": 184.34
+  },
+  {
+   "word": "Paris.",
+   "start": 184.34,
+   "end": 184.58
+  },
+  {
+   "word": "Puis",
+   "start": 185.24,
+   "end": 185.68
+  },
+  {
+   "word": "il",
+   "start": 185.68,
+   "end": 185.78
+  },
+  {
+   "word": "le",
+   "start": 185.78,
+   "end": 185.9
+  },
+  {
+   "word": "prévient,",
+   "start": 185.9,
+   "end": 186.18
+  },
+  {
+   "word": "si",
+   "start": 186.5,
+   "end": 186.86
+  },
+  {
+   "word": "les",
+   "start": 186.86,
+   "end": 187.02
+  },
+  {
+   "word": "alliés",
+   "start": 187.02,
+   "end": 187.22
+  },
+  {
+   "word": "ne",
+   "start": 187.22,
+   "end": 187.34
+  },
+  {
+   "word": "vont",
+   "start": 187.34,
+   "end": 187.46
+  },
+  {
+   "word": "pas",
+   "start": 187.46,
+   "end": 187.6
+  },
+  {
+   "word": "à",
+   "start": 187.6,
+   "end": 187.7
+  },
+  {
+   "word": "Paris,",
+   "start": 187.7,
+   "end": 187.9
+  },
+  {
+   "word": "il",
+   "start": 188.08,
+   "end": 188.36
+  },
+  {
+   "word": "y",
+   "start": 188.36,
+   "end": 188.44
+  },
+  {
+   "word": "enverra",
+   "start": 188.44,
+   "end": 188.72
+  },
+  {
+   "word": "lui",
+   "start": 188.72,
+   "end": 188.86
+  },
+  {
+   "word": "-même",
+   "start": 188.86,
+   "end": 189.0
+  },
+  {
+   "word": "ses",
+   "start": 189.0,
+   "end": 189.16
+  },
+  {
+   "word": "soldats",
+   "start": 189.16,
+   "end": 189.5
+  },
+  {
+   "word": "sans",
+   "start": 189.5,
+   "end": 189.84
+  },
+  {
+   "word": "leur",
+   "start": 189.84,
+   "end": 190.0
+  },
+  {
+   "word": "accord.",
+   "start": 190.0,
+   "end": 190.3
+  },
+  {
+   "word": "Entre",
+   "start": 190.84,
+   "end": 191.28
+  },
+  {
+   "word": "les",
+   "start": 191.28,
+   "end": 191.42
+  },
+  {
+   "word": "deux",
+   "start": 191.42,
+   "end": 191.5
+  },
+  {
+   "word": "hommes,",
+   "start": 191.5,
+   "end": 191.74
+  },
+  {
+   "word": "le",
+   "start": 192.16,
+   "end": 192.24
+  },
+  {
+   "word": "ton",
+   "start": 192.24,
+   "end": 192.36
+  },
+  {
+   "word": "monte.",
+   "start": 192.36,
+   "end": 192.64
+  },
+  {
+   "word": "Eisenhower",
+   "start": 193.2,
+   "end": 193.64
+  },
+  {
+   "word": "refuse",
+   "start": 193.64,
+   "end": 193.96
+  },
+  {
+   "word": "encore.",
+   "start": 193.96,
+   "end": 194.24
+  },
+  {
+   "word": "Les",
+   "start": 194.92,
+   "end": 195.36
+  },
+  {
+   "word": "soldats",
+   "start": 195.36,
+   "end": 195.64
+  },
+  {
+   "word": "de",
+   "start": 195.64,
+   "end": 195.74
+  },
+  {
+   "word": "De",
+   "start": 195.74,
+   "end": 195.84
+  },
+  {
+   "word": "Gaulle",
+   "start": 195.84,
+   "end": 196.04
+  },
+  {
+   "word": "sont",
+   "start": 196.04,
+   "end": 196.22
+  },
+  {
+   "word": "ceux",
+   "start": 196.22,
+   "end": 196.42
+  },
+  {
+   "word": "de",
+   "start": 196.42,
+   "end": 196.54
+  },
+  {
+   "word": "la",
+   "start": 196.54,
+   "end": 196.64
+  },
+  {
+   "word": "deuxième",
+   "start": 196.64,
+   "end": 196.84
+  },
+  {
+   "word": "division",
+   "start": 196.84,
+   "end": 197.22
+  },
+  {
+   "word": "blindée",
+   "start": 197.22,
+   "end": 197.62
+  },
+  {
+   "word": "du",
+   "start": 197.62,
+   "end": 197.82
+  },
+  {
+   "word": "général",
+   "start": 197.82,
+   "end": 198.1
+  },
+  {
+   "word": "Leclerc.",
+   "start": 198.1,
+   "end": 198.56
+  },
+  {
+   "word": "Une",
+   "start": 198.94,
+   "end": 199.36
+  },
+  {
+   "word": "division",
+   "start": 199.36,
+   "end": 199.68
+  },
+  {
+   "word": "française",
+   "start": 199.68,
+   "end": 200.14
+  },
+  {
+   "word": "équipée",
+   "start": 200.14,
+   "end": 200.78
+  },
+  {
+   "word": "de",
+   "start": 200.78,
+   "end": 200.88
+  },
+  {
+   "word": "chars",
+   "start": 200.88,
+   "end": 201.08
+  },
+  {
+   "word": "américains",
+   "start": 201.08,
+   "end": 201.52
+  },
+  {
+   "word": "et",
+   "start": 201.52,
+   "end": 201.64
+  },
+  {
+   "word": "sous",
+   "start": 201.64,
+   "end": 201.82
+  },
+  {
+   "word": "commandement",
+   "start": 201.82,
+   "end": 202.3
+  },
+  {
+   "word": "américain.",
+   "start": 202.3,
+   "end": 202.8
+  },
+  {
+   "word": "Leclerc",
+   "start": 203.42,
+   "end": 203.9
+  },
+  {
+   "word": "ne",
+   "start": 203.9,
+   "end": 203.98
+  },
+  {
+   "word": "doit",
+   "start": 203.98,
+   "end": 204.12
+  },
+  {
+   "word": "pas",
+   "start": 204.12,
+   "end": 204.24
+  },
+  {
+   "word": "bouger",
+   "start": 204.24,
+   "end": 204.5
+  },
+  {
+   "word": "sans",
+   "start": 204.5,
+   "end": 204.66
+  },
+  {
+   "word": "ordre,",
+   "start": 204.66,
+   "end": 204.98
+  },
+  {
+   "word": "mais",
+   "start": 205.14,
+   "end": 205.58
+  },
+  {
+   "word": "il",
+   "start": 205.58,
+   "end": 205.82
+  },
+  {
+   "word": "bouge",
+   "start": 205.82,
+   "end": 206.0
+  },
+  {
+   "word": "quand",
+   "start": 206.0,
+   "end": 206.14
+  },
+  {
+   "word": "même.",
+   "start": 206.14,
+   "end": 206.32
+  },
+  {
+   "word": "Le",
+   "start": 206.94,
+   "end": 207.32
+  },
+  {
+   "word": "jour",
+   "start": 207.32,
+   "end": 207.46
+  },
+  {
+   "word": "même,",
+   "start": 207.46,
+   "end": 207.68
+  },
+  {
+   "word": "sans",
+   "start": 207.88,
+   "end": 208.0
+  },
+  {
+   "word": "prévenir",
+   "start": 208.0,
+   "end": 208.3
+  },
+  {
+   "word": "le",
+   "start": 208.3,
+   "end": 208.44
+  },
+  {
+   "word": "commandement",
+   "start": 208.44,
+   "end": 208.72
+  },
+  {
+   "word": "allié,",
+   "start": 208.72,
+   "end": 208.94
+  },
+  {
+   "word": "il",
+   "start": 209.16,
+   "end": 209.44
+  },
+  {
+   "word": "envoie",
+   "start": 209.44,
+   "end": 209.66
+  },
+  {
+   "word": "vers",
+   "start": 209.66,
+   "end": 209.82
+  },
+  {
+   "word": "Paris",
+   "start": 209.82,
+   "end": 210.06
+  },
+  {
+   "word": "quelques",
+   "start": 210.06,
+   "end": 210.34
+  },
+  {
+   "word": "blindés",
+   "start": 210.34,
+   "end": 210.62
+  },
+  {
+   "word": "légers",
+   "start": 210.62,
+   "end": 210.88
+  },
+  {
+   "word": "sous",
+   "start": 210.88,
+   "end": 211.08
+  },
+  {
+   "word": "les",
+   "start": 211.08,
+   "end": 211.22
+  },
+  {
+   "word": "ordres",
+   "start": 211.22,
+   "end": 211.46
+  },
+  {
+   "word": "du",
+   "start": 211.46,
+   "end": 211.6
+  },
+  {
+   "word": "commandant",
+   "start": 211.6,
+   "end": 211.92
+  },
+  {
+   "word": "de",
+   "start": 211.92,
+   "end": 212.04
+  },
+  {
+   "word": "Guilbon.",
+   "start": 212.04,
+   "end": 212.32
+  },
+  {
+   "word": "Il",
+   "start": 212.74,
+   "end": 213.16
+  },
+  {
+   "word": "poute",
+   "start": 213.16,
+   "end": 213.34
+  },
+  {
+   "word": "jusqu",
+   "start": 213.34,
+   "end": 213.48
+  },
+  {
+   "word": "'à",
+   "start": 213.48,
+   "end": 213.72
+  },
+  {
+   "word": "Trappes,",
+   "start": 213.72,
+   "end": 214.04
+  },
+  {
+   "word": "à",
+   "start": 214.24,
+   "end": 214.3
+  },
+  {
+   "word": "une",
+   "start": 214.3,
+   "end": 214.4
+  },
+  {
+   "word": "trentaine",
+   "start": 214.4,
+   "end": 214.76
+  },
+  {
+   "word": "de",
+   "start": 214.76,
+   "end": 214.86
+  },
+  {
+   "word": "kilomètres",
+   "start": 214.86,
+   "end": 215.18
+  },
+  {
+   "word": "de",
+   "start": 215.18,
+   "end": 215.28
+  },
+  {
+   "word": "la",
+   "start": 215.28,
+   "end": 215.38
+  },
+  {
+   "word": "capitale.",
+   "start": 215.38,
+   "end": 215.84
+  },
+  {
+   "word": "C",
+   "start": 216.24,
+   "end": 216.5
+  },
+  {
+   "word": "'est",
+   "start": 216.5,
+   "end": 216.6
+  },
+  {
+   "word": "une",
+   "start": 216.6,
+   "end": 216.72
+  },
+  {
+   "word": "désobéissance",
+   "start": 216.72,
+   "end": 217.36
+  },
+  {
+   "word": "pure",
+   "start": 217.36,
+   "end": 217.66
+  },
+  {
+   "word": "et",
+   "start": 217.66,
+   "end": 217.76
+  },
+  {
+   "word": "simple.",
+   "start": 217.76,
+   "end": 218.06
+  },
+  {
+   "word": "Les",
+   "start": 218.94,
+   "end": 219.42
+  },
+  {
+   "word": "américains",
+   "start": 219.42,
+   "end": 219.86
+  },
+  {
+   "word": "sont",
+   "start": 219.86,
+   "end": 220.0
+  },
+  {
+   "word": "devant",
+   "start": 220.0,
+   "end": 220.2
+  },
+  {
+   "word": "le",
+   "start": 220.2,
+   "end": 220.32
+  },
+  {
+   "word": "fait",
+   "start": 220.32,
+   "end": 220.44
+  },
+  {
+   "word": "accompli.",
+   "start": 220.44,
+   "end": 220.92
+  },
+  {
+   "word": "Paris",
+   "start": 221.2,
+   "end": 221.68
+  },
+  {
+   "word": "est",
+   "start": 221.68,
+   "end": 221.86
+  },
+  {
+   "word": "insurgé.",
+   "start": 221.86,
+   "end": 222.28
+  },
+  {
+   "word": "Les",
+   "start": 222.54,
+   "end": 222.92
+  },
+  {
+   "word": "français",
+   "start": 222.92,
+   "end": 223.18
+  },
+  {
+   "word": "menacent",
+   "start": 223.18,
+   "end": 223.52
+  },
+  {
+   "word": "d",
+   "start": 223.52,
+   "end": 223.62
+  },
+  {
+   "word": "'y",
+   "start": 223.62,
+   "end": 223.66
+  },
+  {
+   "word": "aller",
+   "start": 223.66,
+   "end": 223.76
+  },
+  {
+   "word": "seul",
+   "start": 223.76,
+   "end": 224.0
+  },
+  {
+   "word": "et",
+   "start": 224.0,
+   "end": 224.46
+  },
+  {
+   "word": "leur",
+   "start": 224.46,
+   "end": 224.6
+  },
+  {
+   "word": "avant",
+   "start": 224.6,
+   "end": 224.82
+  },
+  {
+   "word": "-garde",
+   "start": 224.82,
+   "end": 225.1
+  },
+  {
+   "word": "est",
+   "start": 225.1,
+   "end": 225.32
+  },
+  {
+   "word": "déjà",
+   "start": 225.32,
+   "end": 225.56
+  },
+  {
+   "word": "en",
+   "start": 225.56,
+   "end": 225.7
+  },
+  {
+   "word": "route.",
+   "start": 225.7,
+   "end": 225.92
+  },
+  {
+   "word": "Si",
+   "start": 226.54,
+   "end": 226.82
+  },
+  {
+   "word": "les",
+   "start": 226.82,
+   "end": 227.0
+  },
+  {
+   "word": "Allemands",
+   "start": 227.0,
+   "end": 227.22
+  },
+  {
+   "word": "écrasent",
+   "start": 227.22,
+   "end": 227.56
+  },
+  {
+   "word": "le",
+   "start": 227.56,
+   "end": 227.66
+  },
+  {
+   "word": "soulèvement,",
+   "start": 227.66,
+   "end": 228.06
+  },
+  {
+   "word": "le",
+   "start": 228.3,
+   "end": 228.62
+  },
+  {
+   "word": "massacre",
+   "start": 228.62,
+   "end": 228.94
+  },
+  {
+   "word": "sera",
+   "start": 228.94,
+   "end": 229.24
+  },
+  {
+   "word": "aussi",
+   "start": 229.24,
+   "end": 229.48
+  },
+  {
+   "word": "sur",
+   "start": 229.48,
+   "end": 229.64
+  },
+  {
+   "word": "la",
+   "start": 229.64,
+   "end": 229.74
+  },
+  {
+   "word": "conscience",
+   "start": 229.74,
+   "end": 230.04
+  },
+  {
+   "word": "des",
+   "start": 230.04,
+   "end": 230.26
+  },
+  {
+   "word": "alliés.",
+   "start": 230.26,
+   "end": 230.54
+  },
+  {
+   "word": "Le",
+   "start": 230.9,
+   "end": 231.42
+  },
+  {
+   "word": "22",
+   "start": 231.42,
+   "end": 231.62
+  },
+  {
+   "word": "août,",
+   "start": 231.62,
+   "end": 231.96
+  },
+  {
+   "word": "Eisenhower",
+   "start": 232.26,
+   "end": 232.78
+  },
+  {
+   "word": "cède.",
+   "start": 232.78,
+   "end": 233.14
+  },
+  {
+   "word": "Mais",
+   "start": 233.42,
+   "end": 233.72
+  },
+  {
+   "word": "les",
+   "start": 233.72,
+   "end": 233.86
+  },
+  {
+   "word": "Américains",
+   "start": 233.86,
+   "end": 234.22
+  },
+  {
+   "word": "ne",
+   "start": 234.22,
+   "end": 234.32
+  },
+  {
+   "word": "laisseront",
+   "start": 234.32,
+   "end": 234.58
+  },
+  {
+   "word": "pas",
+   "start": 234.58,
+   "end": 234.68
+  },
+  {
+   "word": "les",
+   "start": 234.68,
+   "end": 234.78
+  },
+  {
+   "word": "Français",
+   "start": 234.78,
+   "end": 235.02
+  },
+  {
+   "word": "seuls.",
+   "start": 235.02,
+   "end": 235.32
+  },
+  {
+   "word": "Une",
+   "start": 235.64,
+   "end": 236.06
+  },
+  {
+   "word": "division",
+   "start": 236.06,
+   "end": 236.36
+  },
+  {
+   "word": "américaine",
+   "start": 236.36,
+   "end": 236.78
+  },
+  {
+   "word": "marchera,",
+   "start": 236.78,
+   "end": 237.22
+  },
+  {
+   "word": "elle",
+   "start": 237.38,
+   "end": 237.7
+  },
+  {
+   "word": "aussi,",
+   "start": 237.7,
+   "end": 237.94
+  },
+  {
+   "word": "sur",
+   "start": 238.08,
+   "end": 238.26
+  },
+  {
+   "word": "Paris.",
+   "start": 238.26,
+   "end": 238.54
+  },
+  {
+   "word": "La",
+   "start": 239.1,
+   "end": 239.38
+  },
+  {
+   "word": "course",
+   "start": 239.38,
+   "end": 239.6
+  },
+  {
+   "word": "est",
+   "start": 239.6,
+   "end": 239.78
+  },
+  {
+   "word": "lancée.",
+   "start": 239.78,
+   "end": 240.04
+  },
+  {
+   "word": "Le",
+   "start": 240.82,
+   "end": 241.34
+  },
+  {
+   "word": "24",
+   "start": 241.34,
+   "end": 241.64
+  },
+  {
+   "word": "août,",
+   "start": 241.64,
+   "end": 241.88
+  },
+  {
+   "word": "la",
+   "start": 242.22,
+   "end": 242.38
+  },
+  {
+   "word": "deuxième",
+   "start": 242.38,
+   "end": 242.58
+  },
+  {
+   "word": "division",
+   "start": 242.58,
+   "end": 242.98
+  },
+  {
+   "word": "blindée",
+   "start": 242.98,
+   "end": 243.32
+  },
+  {
+   "word": "attaque",
+   "start": 243.32,
+   "end": 243.6
+  },
+  {
+   "word": "par",
+   "start": 243.6,
+   "end": 243.72
+  },
+  {
+   "word": "le",
+   "start": 243.72,
+   "end": 243.88
+  },
+  {
+   "word": "sud.",
+   "start": 243.88,
+   "end": 244.04
+  },
+  {
+   "word": "Mais",
+   "start": 244.46,
+   "end": 244.98
+  },
+  {
+   "word": "à",
+   "start": 244.98,
+   "end": 245.26
+  },
+  {
+   "word": "Antony,",
+   "start": 245.26,
+   "end": 245.68
+  },
+  {
+   "word": "à",
+   "start": 245.86,
+   "end": 246.08
+  },
+  {
+   "word": "la",
+   "start": 246.08,
+   "end": 246.2
+  },
+  {
+   "word": "Croix",
+   "start": 246.2,
+   "end": 246.36
+  },
+  {
+   "word": "de",
+   "start": 246.36,
+   "end": 246.4
+  },
+  {
+   "word": "Berny",
+   "start": 246.4,
+   "end": 246.76
+  },
+  {
+   "word": "et",
+   "start": 246.76,
+   "end": 247.02
+  },
+  {
+   "word": "devant",
+   "start": 247.02,
+   "end": 247.22
+  },
+  {
+   "word": "la",
+   "start": 247.22,
+   "end": 247.34
+  },
+  {
+   "word": "prison",
+   "start": 247.34,
+   "end": 247.54
+  },
+  {
+   "word": "de",
+   "start": 247.54,
+   "end": 247.68
+  },
+  {
+   "word": "Frennes,",
+   "start": 247.68,
+   "end": 247.94
+  },
+  {
+   "word": "les",
+   "start": 248.24,
+   "end": 248.52
+  },
+  {
+   "word": "canaux",
+   "start": 248.52,
+   "end": 248.78
+  },
+  {
+   "word": "allemands",
+   "start": 248.78,
+   "end": 249.02
+  },
+  {
+   "word": "bloquent",
+   "start": 249.02,
+   "end": 249.34
+  },
+  {
+   "word": "la",
+   "start": 249.34,
+   "end": 249.46
+  },
+  {
+   "word": "route.",
+   "start": 249.46,
+   "end": 249.66
+  },
+  {
+   "word": "C",
+   "start": 250.14,
+   "end": 250.66
+  },
+  {
+   "word": "'est",
+   "start": 250.66,
+   "end": 250.72
+  },
+  {
+   "word": "ce",
+   "start": 250.72,
+   "end": 250.84
+  },
+  {
+   "word": "jour",
+   "start": 250.84,
+   "end": 250.96
+  },
+  {
+   "word": "-là,",
+   "start": 250.96,
+   "end": 251.1
+  },
+  {
+   "word": "vers",
+   "start": 251.18,
+   "end": 251.36
+  },
+  {
+   "word": "17h,",
+   "start": 251.36,
+   "end": 251.78
+  },
+  {
+   "word": "que",
+   "start": 251.86,
+   "end": 251.98
+  },
+  {
+   "word": "Calais",
+   "start": 251.98,
+   "end": 252.28
+  },
+  {
+   "word": "et",
+   "start": 252.28,
+   "end": 252.38
+  },
+  {
+   "word": "Mantoux",
+   "start": 252.38,
+   "end": 252.64
+  },
+  {
+   "word": "survolent",
+   "start": 252.64,
+   "end": 253.02
+  },
+  {
+   "word": "la",
+   "start": 253.02,
+   "end": 253.16
+  },
+  {
+   "word": "préfecture",
+   "start": 253.16,
+   "end": 253.56
+  },
+  {
+   "word": "avec",
+   "start": 253.56,
+   "end": 253.8
+  },
+  {
+   "word": "leur",
+   "start": 253.8,
+   "end": 253.96
+  },
+  {
+   "word": "message",
+   "start": 253.96,
+   "end": 254.34
+  },
+  {
+   "word": "«",
+   "start": 254.34,
+   "end": 254.6
+  },
+  {
+   "word": "Tenez",
+   "start": 254.6,
+   "end": 255.02
+  },
+  {
+   "word": "bon,",
+   "start": 255.02,
+   "end": 255.2
+  },
+  {
+   "word": "nous",
+   "start": 255.42,
+   "end": 255.6
+  },
+  {
+   "word": "arrivons",
+   "start": 255.6,
+   "end": 256.04
+  },
+  {
+   "word": "».",
+   "start": 256.04,
+   "end": 256.36
+  },
+  {
+   "word": "Le",
+   "start": 256.36,
+   "end": 257.18
+  },
+  {
+   "word": "soir",
+   "start": 257.18,
+   "end": 257.36
+  },
+  {
+   "word": "tombe",
+   "start": 257.36,
+   "end": 257.62
+  },
+  {
+   "word": "et",
+   "start": 257.62,
+   "end": 257.96
+  },
+  {
+   "word": "la",
+   "start": 257.96,
+   "end": 258.06
+  },
+  {
+   "word": "division",
+   "start": 258.06,
+   "end": 258.32
+  },
+  {
+   "word": "est",
+   "start": 258.32,
+   "end": 258.46
+  },
+  {
+   "word": "toujours",
+   "start": 258.46,
+   "end": 258.64
+  },
+  {
+   "word": "bloquée",
+   "start": 258.64,
+   "end": 258.9
+  },
+  {
+   "word": "en",
+   "start": 258.9,
+   "end": 259.0
+  },
+  {
+   "word": "banlieue.",
+   "start": 259.0,
+   "end": 259.3
+  },
+  {
+   "word": "Si",
+   "start": 259.84,
+   "end": 260.36
+  },
+  {
+   "word": "les",
+   "start": 260.36,
+   "end": 260.54
+  },
+  {
+   "word": "Français",
+   "start": 260.54,
+   "end": 260.86
+  },
+  {
+   "word": "ne",
+   "start": 260.86,
+   "end": 261.04
+  },
+  {
+   "word": "passent",
+   "start": 261.04,
+   "end": 261.26
+  },
+  {
+   "word": "pas",
+   "start": 261.26,
+   "end": 261.36
+  },
+  {
+   "word": "cette",
+   "start": 261.36,
+   "end": 261.54
+  },
+  {
+   "word": "nuit,",
+   "start": 261.54,
+   "end": 261.7
+  },
+  {
+   "word": "les",
+   "start": 262.08,
+   "end": 262.26
+  },
+  {
+   "word": "Américains",
+   "start": 262.26,
+   "end": 262.66
+  },
+  {
+   "word": "seront",
+   "start": 262.66,
+   "end": 262.88
+  },
+  {
+   "word": "les",
+   "start": 262.88,
+   "end": 263.02
+  },
+  {
+   "word": "premiers",
+   "start": 263.02,
+   "end": 263.3
+  },
+  {
+   "word": "dans",
+   "start": 263.3,
+   "end": 263.46
+  },
+  {
+   "word": "Paris.",
+   "start": 263.46,
+   "end": 263.72
+  },
+  {
+   "word": "Vers",
+   "start": 264.44,
+   "end": 264.8
+  },
+  {
+   "word": "20h,",
+   "start": 264.8,
+   "end": 265.18
+  },
+  {
+   "word": "Leclerc",
+   "start": 265.6,
+   "end": 265.9
+  },
+  {
+   "word": "fait",
+   "start": 265.9,
+   "end": 266.04
+  },
+  {
+   "word": "appeler",
+   "start": 266.04,
+   "end": 266.3
+  },
+  {
+   "word": "un",
+   "start": 266.3,
+   "end": 266.44
+  },
+  {
+   "word": "officier",
+   "start": 266.44,
+   "end": 266.84
+  },
+  {
+   "word": "à",
+   "start": 266.84,
+   "end": 266.94
+  },
+  {
+   "word": "la",
+   "start": 266.94,
+   "end": 267.04
+  },
+  {
+   "word": "barbe",
+   "start": 267.04,
+   "end": 267.24
+  },
+  {
+   "word": "épaisse,",
+   "start": 267.24,
+   "end": 267.56
+  },
+  {
+   "word": "le",
+   "start": 267.84,
+   "end": 268.16
+  },
+  {
+   "word": "capitaine",
+   "start": 268.16,
+   "end": 268.6
+  },
+  {
+   "word": "Raymond",
+   "start": 268.6,
+   "end": 268.9
+  },
+  {
+   "word": "Drone.",
+   "start": 268.9,
+   "end": 269.24
+  },
+  {
+   "word": "Il",
+   "start": 269.7,
+   "end": 270.16
+  },
+  {
+   "word": "lui",
+   "start": 270.16,
+   "end": 270.3
+  },
+  {
+   "word": "donne",
+   "start": 270.3,
+   "end": 270.48
+  },
+  {
+   "word": "un",
+   "start": 270.48,
+   "end": 270.62
+  },
+  {
+   "word": "ordre.",
+   "start": 270.62,
+   "end": 270.94
+  },
+  {
+   "word": "Prendre",
+   "start": 271.14,
+   "end": 271.52
+  },
+  {
+   "word": "quelques",
+   "start": 271.52,
+   "end": 271.84
+  },
+  {
+   "word": "véhicules,",
+   "start": 271.84,
+   "end": 272.26
+  },
+  {
+   "word": "éviter",
+   "start": 272.6,
+   "end": 273.06
+  },
+  {
+   "word": "les",
+   "start": 273.06,
+   "end": 273.18
+  },
+  {
+   "word": "points",
+   "start": 273.18,
+   "end": 273.3
+  },
+  {
+   "word": "de",
+   "start": 273.3,
+   "end": 273.38
+  },
+  {
+   "word": "résistance",
+   "start": 273.38,
+   "end": 273.76
+  },
+  {
+   "word": "par",
+   "start": 273.76,
+   "end": 273.94
+  },
+  {
+   "word": "les",
+   "start": 273.94,
+   "end": 274.04
+  },
+  {
+   "word": "petites",
+   "start": 274.04,
+   "end": 274.28
+  },
+  {
+   "word": "routes",
+   "start": 274.28,
+   "end": 274.5
+  },
+  {
+   "word": "et",
+   "start": 274.5,
+   "end": 275.0
+  },
+  {
+   "word": "entrer",
+   "start": 275.0,
+   "end": 275.26
+  },
+  {
+   "word": "dans",
+   "start": 275.26,
+   "end": 275.36
+  },
+  {
+   "word": "Paris",
+   "start": 275.36,
+   "end": 275.66
+  },
+  {
+   "word": "le",
+   "start": 275.66,
+   "end": 275.92
+  },
+  {
+   "word": "soir",
+   "start": 275.92,
+   "end": 276.22
+  },
+  {
+   "word": "même.",
+   "start": 276.22,
+   "end": 276.54
+  },
+  {
+   "word": "Drone",
+   "start": 277.46,
+   "end": 277.98
+  },
+  {
+   "word": "commande",
+   "start": 277.98,
+   "end": 278.28
+  },
+  {
+   "word": "la",
+   "start": 278.28,
+   "end": 278.38
+  },
+  {
+   "word": "9e",
+   "start": 278.38,
+   "end": 278.64
+  },
+  {
+   "word": "compagnie",
+   "start": 278.64,
+   "end": 279.02
+  },
+  {
+   "word": "du",
+   "start": 279.02,
+   "end": 279.16
+  },
+  {
+   "word": "régiment",
+   "start": 279.16,
+   "end": 279.46
+  },
+  {
+   "word": "de",
+   "start": 279.46,
+   "end": 279.58
+  },
+  {
+   "word": "marche",
+   "start": 279.58,
+   "end": 279.8
+  },
+  {
+   "word": "du",
+   "start": 279.8,
+   "end": 280.0
+  },
+  {
+   "word": "Tchad.",
+   "start": 280.0,
+   "end": 280.34
+  },
+  {
+   "word": "Tout",
+   "start": 280.64,
+   "end": 281.04
+  },
+  {
+   "word": "le",
+   "start": 281.04,
+   "end": 281.16
+  },
+  {
+   "word": "monde",
+   "start": 281.16,
+   "end": 281.34
+  },
+  {
+   "word": "l",
+   "start": 281.34,
+   "end": 281.46
+  },
+  {
+   "word": "'appelle",
+   "start": 281.46,
+   "end": 281.7
+  },
+  {
+   "word": "la",
+   "start": 281.7,
+   "end": 282.14
+  },
+  {
+   "word": "Noébé,",
+   "start": 282.14,
+   "end": 282.56
+  },
+  {
+   "word": "la",
+   "start": 282.76,
+   "end": 283.06
+  },
+  {
+   "word": "9e",
+   "start": 283.06,
+   "end": 283.42
+  },
+  {
+   "word": "en",
+   "start": 283.42,
+   "end": 283.6
+  },
+  {
+   "word": "espagnol.",
+   "start": 283.6,
+   "end": 284.02
+  },
+  {
+   "word": "Car",
+   "start": 284.7,
+   "end": 285.26
+  },
+  {
+   "word": "sur",
+   "start": 285.26,
+   "end": 285.48
+  },
+  {
+   "word": "ces",
+   "start": 285.48,
+   "end": 285.66
+  },
+  {
+   "word": "quelques",
+   "start": 285.66,
+   "end": 285.94
+  },
+  {
+   "word": "160",
+   "start": 285.94,
+   "end": 286.26
+  },
+  {
+   "word": "hommes,",
+   "start": 286.26,
+   "end": 286.74
+  },
+  {
+   "word": "146",
+   "start": 287.08,
+   "end": 287.78
+  },
+  {
+   "word": "sont",
+   "start": 287.78,
+   "end": 287.94
+  },
+  {
+   "word": "espagnols.",
+   "start": 287.94,
+   "end": 288.46
+  },
+  {
+   "word": "Ce",
+   "start": 288.82,
+   "end": 289.38
+  },
+  {
+   "word": "sont",
+   "start": 289.38,
+   "end": 289.52
+  },
+  {
+   "word": "des",
+   "start": 289.52,
+   "end": 289.62
+  },
+  {
+   "word": "républicains,",
+   "start": 289.62,
+   "end": 290.16
+  },
+  {
+   "word": "les",
+   "start": 290.3,
+   "end": 290.62
+  },
+  {
+   "word": "vaincus",
+   "start": 290.62,
+   "end": 290.9
+  },
+  {
+   "word": "de",
+   "start": 290.9,
+   "end": 291.0
+  },
+  {
+   "word": "la",
+   "start": 291.0,
+   "end": 291.08
+  },
+  {
+   "word": "guerre",
+   "start": 291.08,
+   "end": 291.24
+  },
+  {
+   "word": "civile.",
+   "start": 291.24,
+   "end": 291.68
+  },
+  {
+   "word": "En",
+   "start": 292.04,
+   "end": 292.42
+  },
+  {
+   "word": "1936,",
+   "start": 292.42,
+   "end": 293.1
+  },
+  {
+   "word": "quand",
+   "start": 293.22,
+   "end": 293.32
+  },
+  {
+   "word": "Franco",
+   "start": 293.32,
+   "end": 293.58
+  },
+  {
+   "word": "se",
+   "start": 293.58,
+   "end": 293.78
+  },
+  {
+   "word": "soulève",
+   "start": 293.78,
+   "end": 294.1
+  },
+  {
+   "word": "avec",
+   "start": 294.1,
+   "end": 294.3
+  },
+  {
+   "word": "l",
+   "start": 294.3,
+   "end": 294.42
+  },
+  {
+   "word": "'appui",
+   "start": 294.42,
+   "end": 294.58
+  },
+  {
+   "word": "d",
+   "start": 294.58,
+   "end": 294.68
+  },
+  {
+   "word": "'Hitler",
+   "start": 294.68,
+   "end": 294.9
+  },
+  {
+   "word": "et",
+   "start": 294.9,
+   "end": 295.0
+  },
+  {
+   "word": "de",
+   "start": 295.0,
+   "end": 295.08
+  },
+  {
+   "word": "Mussolini,",
+   "start": 295.08,
+   "end": 295.52
+  },
+  {
+   "word": "le",
+   "start": 295.82,
+   "end": 296.24
+  },
+  {
+   "word": "gouvernement",
+   "start": 296.24,
+   "end": 296.6
+  },
+  {
+   "word": "français",
+   "start": 296.6,
+   "end": 296.98
+  },
+  {
+   "word": "choisit",
+   "start": 296.98,
+   "end": 297.32
+  },
+  {
+   "word": "de",
+   "start": 297.32,
+   "end": 297.42
+  },
+  {
+   "word": "ne",
+   "start": 297.42,
+   "end": 297.48
+  },
+  {
+   "word": "pas",
+   "start": 297.48,
+   "end": 297.64
+  },
+  {
+   "word": "intervenir.",
+   "start": 297.64,
+   "end": 298.22
+  },
+  {
+   "word": "Mais",
+   "start": 298.66,
+   "end": 299.08
+  },
+  {
+   "word": "environ",
+   "start": 299.08,
+   "end": 299.34
+  },
+  {
+   "word": "10",
+   "start": 299.34,
+   "end": 299.48
+  },
+  {
+   "word": "000",
+   "start": 299.48,
+   "end": 299.6
+  },
+  {
+   "word": "français",
+   "start": 299.6,
+   "end": 299.9
+  },
+  {
+   "word": "partent",
+   "start": 299.9,
+   "end": 300.26
+  },
+  {
+   "word": "pour",
+   "start": 300.26,
+   "end": 300.38
+  },
+  {
+   "word": "se",
+   "start": 300.38,
+   "end": 300.5
+  },
+  {
+   "word": "battre",
+   "start": 300.5,
+   "end": 300.82
+  },
+  {
+   "word": "pour",
+   "start": 300.82,
+   "end": 301.0
+  },
+  {
+   "word": "la",
+   "start": 301.0,
+   "end": 301.12
+  },
+  {
+   "word": "République",
+   "start": 301.12,
+   "end": 301.5
+  },
+  {
+   "word": "espagnole",
+   "start": 301.5,
+   "end": 302.3
+  },
+  {
+   "word": "dans",
+   "start": 302.3,
+   "end": 302.8
+  },
+  {
+   "word": "les",
+   "start": 302.8,
+   "end": 302.92
+  },
+  {
+   "word": "brigades",
+   "start": 302.92,
+   "end": 303.28
+  },
+  {
+   "word": "internationales.",
+   "start": 303.28,
+   "end": 304.12
+  },
+  {
+   "word": "En",
+   "start": 304.64,
+   "end": 305.1
+  },
+  {
+   "word": "1939,",
+   "start": 305.1,
+   "end": 305.62
+  },
+  {
+   "word": "près",
+   "start": 306.32,
+   "end": 306.42
+  },
+  {
+   "word": "d",
+   "start": 306.42,
+   "end": 306.52
+  },
+  {
+   "word": "'un",
+   "start": 306.52,
+   "end": 306.6
+  },
+  {
+   "word": "demi",
+   "start": 306.6,
+   "end": 306.8
+  },
+  {
+   "word": "-million",
+   "start": 306.8,
+   "end": 307.04
+  },
+  {
+   "word": "d",
+   "start": 307.04,
+   "end": 307.16
+  },
+  {
+   "word": "'Espagnols",
+   "start": 307.16,
+   "end": 307.58
+  },
+  {
+   "word": "fut",
+   "start": 307.58,
+   "end": 307.78
+  },
+  {
+   "word": "en",
+   "start": 307.78,
+   "end": 307.9
+  },
+  {
+   "word": "France",
+   "start": 307.9,
+   "end": 308.16
+  },
+  {
+   "word": "après",
+   "start": 308.16,
+   "end": 308.4
+  },
+  {
+   "word": "la",
+   "start": 308.4,
+   "end": 308.54
+  },
+  {
+   "word": "défaite.",
+   "start": 308.54,
+   "end": 308.9
+  },
+  {
+   "word": "Mais",
+   "start": 309.5,
+   "end": 310.02
+  },
+  {
+   "word": "en",
+   "start": 310.02,
+   "end": 310.28
+  },
+  {
+   "word": "guise",
+   "start": 310.28,
+   "end": 310.46
+  },
+  {
+   "word": "d",
+   "start": 310.46,
+   "end": 310.56
+  },
+  {
+   "word": "'accueil,",
+   "start": 310.56,
+   "end": 310.86
+  },
+  {
+   "word": "le",
+   "start": 311.06,
+   "end": 311.34
+  },
+  {
+   "word": "gouvernement",
+   "start": 311.34,
+   "end": 311.7
+  },
+  {
+   "word": "les",
+   "start": 311.7,
+   "end": 311.94
+  },
+  {
+   "word": "enferme",
+   "start": 311.94,
+   "end": 312.32
+  },
+  {
+   "word": "en",
+   "start": 312.32,
+   "end": 312.44
+  },
+  {
+   "word": "plein",
+   "start": 312.44,
+   "end": 312.58
+  },
+  {
+   "word": "hiver",
+   "start": 312.58,
+   "end": 312.9
+  },
+  {
+   "word": "dans",
+   "start": 312.9,
+   "end": 313.28
+  },
+  {
+   "word": "des",
+   "start": 313.28,
+   "end": 313.44
+  },
+  {
+   "word": "camps",
+   "start": 313.44,
+   "end": 313.62
+  },
+  {
+   "word": "sur",
+   "start": 313.62,
+   "end": 313.88
+  },
+  {
+   "word": "les",
+   "start": 313.88,
+   "end": 314.0
+  },
+  {
+   "word": "plages",
+   "start": 314.0,
+   "end": 314.34
+  },
+  {
+   "word": "du",
+   "start": 314.34,
+   "end": 314.52
+  },
+  {
+   "word": "Roussillon.",
+   "start": 314.52,
+   "end": 314.96
+  },
+  {
+   "word": "Et",
+   "start": 315.58,
+   "end": 316.1
+  },
+  {
+   "word": "pourtant,",
+   "start": 316.1,
+   "end": 316.36
+  },
+  {
+   "word": "quand",
+   "start": 316.68,
+   "end": 316.92
+  },
+  {
+   "word": "la",
+   "start": 316.92,
+   "end": 317.04
+  },
+  {
+   "word": "France",
+   "start": 317.04,
+   "end": 317.24
+  },
+  {
+   "word": "tombe",
+   "start": 317.24,
+   "end": 317.5
+  },
+  {
+   "word": "à",
+   "start": 317.5,
+   "end": 317.58
+  },
+  {
+   "word": "son",
+   "start": 317.58,
+   "end": 317.7
+  },
+  {
+   "word": "tour,",
+   "start": 317.7,
+   "end": 317.92
+  },
+  {
+   "word": "ils",
+   "start": 318.18,
+   "end": 318.26
+  },
+  {
+   "word": "s",
+   "start": 318.26,
+   "end": 318.42
+  },
+  {
+   "word": "'engagent",
+   "start": 318.42,
+   "end": 318.66
+  },
+  {
+   "word": "pour",
+   "start": 318.66,
+   "end": 318.84
+  },
+  {
+   "word": "elle.",
+   "start": 318.84,
+   "end": 318.98
+  },
+  {
+   "word": "Sur",
+   "start": 319.62,
+   "end": 320.14
+  },
+  {
+   "word": "leur",
+   "start": 320.14,
+   "end": 320.34
+  },
+  {
+   "word": "half",
+   "start": 320.34,
+   "end": 320.58
+  },
+  {
+   "word": "-track,",
+   "start": 320.58,
+   "end": 320.78
+  },
+  {
+   "word": "ils",
+   "start": 321.26,
+   "end": 321.44
+  },
+  {
+   "word": "ont",
+   "start": 321.44,
+   "end": 321.58
+  },
+  {
+   "word": "peint",
+   "start": 321.58,
+   "end": 321.76
+  },
+  {
+   "word": "les",
+   "start": 321.76,
+   "end": 321.88
+  },
+  {
+   "word": "noms",
+   "start": 321.88,
+   "end": 322.02
+  },
+  {
+   "word": "des",
+   "start": 322.02,
+   "end": 322.12
+  },
+  {
+   "word": "batailles",
+   "start": 322.12,
+   "end": 322.38
+  },
+  {
+   "word": "d",
+   "start": 322.38,
+   "end": 322.48
+  },
+  {
+   "word": "'Espagne.",
+   "start": 322.48,
+   "end": 322.82
+  },
+  {
+   "word": "Guadalajaja,",
+   "start": 323.6,
+   "end": 324.12
+  },
+  {
+   "word": "Teruel,",
+   "start": 324.66,
+   "end": 325.04
+  },
+  {
+   "word": "Bruneté,",
+   "start": 325.48,
+   "end": 326.02
+  },
+  {
+   "word": "Hébro.",
+   "start": 326.28,
+   "end": 326.6
+  },
+  {
+   "word": "L",
+   "start": 327.04,
+   "end": 327.56
+  },
+  {
+   "word": "'adjoint",
+   "start": 327.56,
+   "end": 327.8
+  },
+  {
+   "word": "de",
+   "start": 327.8,
+   "end": 327.94
+  },
+  {
+   "word": "Drone,",
+   "start": 327.94,
+   "end": 328.24
+  },
+  {
+   "word": "le",
+   "start": 328.6,
+   "end": 328.78
+  },
+  {
+   "word": "lieutenant",
+   "start": 328.78,
+   "end": 329.08
+  },
+  {
+   "word": "Amado",
+   "start": 329.08,
+   "end": 329.6
+  },
+  {
+   "word": "Granel,",
+   "start": 329.6,
+   "end": 330.04
+  },
+  {
+   "word": "est",
+   "start": 330.12,
+   "end": 330.32
+  },
+  {
+   "word": "espagnol.",
+   "start": 330.32,
+   "end": 330.8
+  },
+  {
+   "word": "La",
+   "start": 331.44,
+   "end": 331.82
+  },
+  {
+   "word": "Jeep",
+   "start": 331.82,
+   "end": 331.98
+  },
+  {
+   "word": "de",
+   "start": 331.98,
+   "end": 332.12
+  },
+  {
+   "word": "Drone",
+   "start": 332.12,
+   "end": 332.42
+  },
+  {
+   "word": "porte",
+   "start": 332.42,
+   "end": 332.76
+  },
+  {
+   "word": "une",
+   "start": 332.76,
+   "end": 332.92
+  },
+  {
+   "word": "inscription",
+   "start": 332.92,
+   "end": 333.24
+  },
+  {
+   "word": "qui",
+   "start": 333.24,
+   "end": 333.6
+  },
+  {
+   "word": "résume",
+   "start": 333.6,
+   "end": 333.9
+  },
+  {
+   "word": "l",
+   "start": 333.9,
+   "end": 334.0
+  },
+  {
+   "word": "'esprit",
+   "start": 334.0,
+   "end": 334.22
+  },
+  {
+   "word": "de",
+   "start": 334.22,
+   "end": 334.36
+  },
+  {
+   "word": "la",
+   "start": 334.36,
+   "end": 334.46
+  },
+  {
+   "word": "compagnie.",
+   "start": 334.46,
+   "end": 334.86
+  },
+  {
+   "word": "Mort",
+   "start": 335.36,
+   "end": 335.84
+  },
+  {
+   "word": "au",
+   "start": 335.84,
+   "end": 336.0
+  },
+  {
+   "word": "con.",
+   "start": 336.0,
+   "end": 336.16
+  },
+  {
+   "word": "En",
+   "start": 337.22,
+   "end": 337.7
+  },
+  {
+   "word": "1936,",
+   "start": 337.7,
+   "end": 338.18
+  },
+  {
+   "word": "des",
+   "start": 338.5,
+   "end": 338.82
+  },
+  {
+   "word": "Français",
+   "start": 338.82,
+   "end": 339.1
+  },
+  {
+   "word": "étaient",
+   "start": 339.1,
+   "end": 339.28
+  },
+  {
+   "word": "partis",
+   "start": 339.28,
+   "end": 339.52
+  },
+  {
+   "word": "se",
+   "start": 339.52,
+   "end": 339.7
+  },
+  {
+   "word": "battre",
+   "start": 339.7,
+   "end": 339.96
+  },
+  {
+   "word": "pour",
+   "start": 339.96,
+   "end": 340.12
+  },
+  {
+   "word": "l",
+   "start": 340.12,
+   "end": 340.26
+  },
+  {
+   "word": "'Espagne.",
+   "start": 340.26,
+   "end": 340.56
+  },
+  {
+   "word": "En",
+   "start": 340.96,
+   "end": 341.34
+  },
+  {
+   "word": "1944,",
+   "start": 341.34,
+   "end": 341.92
+  },
+  {
+   "word": "ce",
+   "start": 342.66,
+   "end": 342.74
+  },
+  {
+   "word": "sont",
+   "start": 342.74,
+   "end": 342.86
+  },
+  {
+   "word": "des",
+   "start": 342.86,
+   "end": 343.02
+  },
+  {
+   "word": "Espagnols",
+   "start": 343.02,
+   "end": 343.5
+  },
+  {
+   "word": "qui",
+   "start": 343.5,
+   "end": 343.66
+  },
+  {
+   "word": "vont",
+   "start": 343.66,
+   "end": 343.78
+  },
+  {
+   "word": "libérer",
+   "start": 343.78,
+   "end": 344.12
+  },
+  {
+   "word": "Paris.",
+   "start": 344.12,
+   "end": 344.4
+  },
+  {
+   "word": "La",
+   "start": 345.24,
+   "end": 345.72
+  },
+  {
+   "word": "petite",
+   "start": 345.72,
+   "end": 345.96
+  },
+  {
+   "word": "colonne",
+   "start": 345.96,
+   "end": 346.26
+  },
+  {
+   "word": "s",
+   "start": 346.26,
+   "end": 346.38
+  },
+  {
+   "word": "'élance.",
+   "start": 346.38,
+   "end": 346.68
+  },
+  {
+   "word": "Une",
+   "start": 347.08,
+   "end": 347.2
+  },
+  {
+   "word": "quinzaine",
+   "start": 347.2,
+   "end": 347.56
+  },
+  {
+   "word": "de",
+   "start": 347.56,
+   "end": 347.68
+  },
+  {
+   "word": "half",
+   "start": 347.68,
+   "end": 347.92
+  },
+  {
+   "word": "-track",
+   "start": 347.92,
+   "end": 348.12
+  },
+  {
+   "word": "et",
+   "start": 348.12,
+   "end": 348.42
+  },
+  {
+   "word": "trois",
+   "start": 348.42,
+   "end": 348.6
+  },
+  {
+   "word": "chars",
+   "start": 348.6,
+   "end": 348.84
+  },
+  {
+   "word": "Sherman.",
+   "start": 348.84,
+   "end": 349.14
+  },
+  {
+   "word": "Elle",
+   "start": 349.64,
+   "end": 350.1
+  },
+  {
+   "word": "entre",
+   "start": 350.1,
+   "end": 350.3
+  },
+  {
+   "word": "dans",
+   "start": 350.3,
+   "end": 350.52
+  },
+  {
+   "word": "Paris",
+   "start": 350.52,
+   "end": 350.8
+  },
+  {
+   "word": "par",
+   "start": 350.8,
+   "end": 350.98
+  },
+  {
+   "word": "la",
+   "start": 350.98,
+   "end": 351.1
+  },
+  {
+   "word": "porte",
+   "start": 351.1,
+   "end": 351.3
+  },
+  {
+   "word": "d",
+   "start": 351.3,
+   "end": 351.46
+  },
+  {
+   "word": "'Italie",
+   "start": 351.46,
+   "end": 351.7
+  },
+  {
+   "word": "et",
+   "start": 351.7,
+   "end": 352.2
+  },
+  {
+   "word": "traverse",
+   "start": 352.2,
+   "end": 352.5
+  },
+  {
+   "word": "la",
+   "start": 352.5,
+   "end": 352.64
+  },
+  {
+   "word": "ville",
+   "start": 352.64,
+   "end": 352.74
+  },
+  {
+   "word": "à",
+   "start": 352.74,
+   "end": 352.88
+  },
+  {
+   "word": "toute",
+   "start": 352.88,
+   "end": 353.02
+  },
+  {
+   "word": "allure.",
+   "start": 353.02,
+   "end": 353.3
+  },
+  {
+   "word": "Vers",
+   "start": 353.92,
+   "end": 354.26
+  },
+  {
+   "word": "21h20,",
+   "start": 354.26,
+   "end": 354.84
+  },
+  {
+   "word": "elle",
+   "start": 355.1,
+   "end": 355.16
+  },
+  {
+   "word": "débouche",
+   "start": 355.16,
+   "end": 355.46
+  },
+  {
+   "word": "sur",
+   "start": 355.46,
+   "end": 355.62
+  },
+  {
+   "word": "la",
+   "start": 355.62,
+   "end": 355.72
+  },
+  {
+   "word": "place",
+   "start": 355.72,
+   "end": 355.88
+  },
+  {
+   "word": "de",
+   "start": 355.88,
+   "end": 355.98
+  },
+  {
+   "word": "l",
+   "start": 355.98,
+   "end": 356.08
+  },
+  {
+   "word": "'hôtel",
+   "start": 356.08,
+   "end": 356.26
+  },
+  {
+   "word": "de",
+   "start": 356.26,
+   "end": 356.36
+  },
+  {
+   "word": "ville.",
+   "start": 356.36,
+   "end": 356.56
+  },
+  {
+   "word": "Des",
+   "start": 357.16,
+   "end": 357.3
+  },
+  {
+   "word": "coups",
+   "start": 357.3,
+   "end": 357.48
+  },
+  {
+   "word": "de",
+   "start": 357.48,
+   "end": 357.48
+  },
+  {
+   "word": "feu",
+   "start": 357.48,
+   "end": 357.56
+  },
+  {
+   "word": "claquent",
+   "start": 357.56,
+   "end": 357.86
+  },
+  {
+   "word": "contre",
+   "start": 357.86,
+   "end": 358.1
+  },
+  {
+   "word": "les",
+   "start": 358.1,
+   "end": 358.3
+  },
+  {
+   "word": "Allemands",
+   "start": 358.3,
+   "end": 358.56
+  },
+  {
+   "word": "qui",
+   "start": 358.56,
+   "end": 359.04
+  },
+  {
+   "word": "tiennent",
+   "start": 359.04,
+   "end": 359.26
+  },
+  {
+   "word": "encore",
+   "start": 359.26,
+   "end": 359.46
+  },
+  {
+   "word": "le",
+   "start": 359.46,
+   "end": 359.58
+  },
+  {
+   "word": "quartier.",
+   "start": 359.58,
+   "end": 359.94
+  },
+  {
+   "word": "Et",
+   "start": 360.44,
+   "end": 360.86
+  },
+  {
+   "word": "soudain,",
+   "start": 360.86,
+   "end": 361.18
+  },
+  {
+   "word": "dans",
+   "start": 361.5,
+   "end": 361.72
+  },
+  {
+   "word": "la",
+   "start": 361.72,
+   "end": 361.84
+  },
+  {
+   "word": "nuit,",
+   "start": 361.84,
+   "end": 362.0
+  },
+  {
+   "word": "Le",
+   "start": 362.42,
+   "end": 362.72
+  },
+  {
+   "word": "bourdon",
+   "start": 362.72,
+   "end": 363.04
+  },
+  {
+   "word": "de",
+   "start": 363.04,
+   "end": 363.2
+  },
+  {
+   "word": "Notre",
+   "start": 363.2,
+   "end": 363.42
+  },
+  {
+   "word": "-Dame",
+   "start": 363.42,
+   "end": 363.72
+  },
+  {
+   "word": "se",
+   "start": 363.72,
+   "end": 363.88
+  },
+  {
+   "word": "met",
+   "start": 363.88,
+   "end": 364.02
+  },
+  {
+   "word": "à",
+   "start": 364.02,
+   "end": 364.16
+  },
+  {
+   "word": "sonner.",
+   "start": 364.16,
+   "end": 364.42
+  },
+  {
+   "word": "Puis",
+   "start": 365.1,
+   "end": 365.58
+  },
+  {
+   "word": "une",
+   "start": 365.58,
+   "end": 365.74
+  },
+  {
+   "word": "autre",
+   "start": 365.74,
+   "end": 365.82
+  },
+  {
+   "word": "cloche,",
+   "start": 365.82,
+   "end": 366.22
+  },
+  {
+   "word": "puis",
+   "start": 366.44,
+   "end": 366.62
+  },
+  {
+   "word": "une",
+   "start": 366.62,
+   "end": 366.74
+  },
+  {
+   "word": "autre.",
+   "start": 366.74,
+   "end": 366.92
+  },
+  {
+   "word": "En",
+   "start": 367.22,
+   "end": 367.6
+  },
+  {
+   "word": "quelques",
+   "start": 367.6,
+   "end": 367.82
+  },
+  {
+   "word": "minutes,",
+   "start": 367.82,
+   "end": 368.06
+  },
+  {
+   "word": "toutes",
+   "start": 368.16,
+   "end": 368.28
+  },
+  {
+   "word": "les",
+   "start": 368.28,
+   "end": 368.42
+  },
+  {
+   "word": "églises",
+   "start": 368.42,
+   "end": 368.66
+  },
+  {
+   "word": "de",
+   "start": 368.66,
+   "end": 368.76
+  },
+  {
+   "word": "Paris",
+   "start": 368.76,
+   "end": 368.98
+  },
+  {
+   "word": "sonnent.",
+   "start": 368.98,
+   "end": 369.36
+  },
+  {
+   "word": "Alors",
+   "start": 369.76,
+   "end": 370.22
+  },
+  {
+   "word": "tout",
+   "start": 370.22,
+   "end": 370.38
+  },
+  {
+   "word": "Paris",
+   "start": 370.38,
+   "end": 370.62
+  },
+  {
+   "word": "comprend.",
+   "start": 370.62,
+   "end": 370.96
+  },
+  {
+   "word": "Les",
+   "start": 371.32,
+   "end": 371.62
+  },
+  {
+   "word": "libérateurs",
+   "start": 371.62,
+   "end": 372.06
+  },
+  {
+   "word": "sont",
+   "start": 372.06,
+   "end": 372.22
+  },
+  {
+   "word": "là.",
+   "start": 372.22,
+   "end": 372.36
+  },
+  {
+   "word": "Les",
+   "start": 372.82,
+   "end": 373.02
+  },
+  {
+   "word": "premiers",
+   "start": 373.02,
+   "end": 373.24
+  },
+  {
+   "word": "soldats",
+   "start": 373.24,
+   "end": 373.62
+  },
+  {
+   "word": "entrés",
+   "start": 373.62,
+   "end": 374.0
+  },
+  {
+   "word": "dans",
+   "start": 374.0,
+   "end": 374.08
+  },
+  {
+   "word": "la",
+   "start": 374.08,
+   "end": 374.18
+  },
+  {
+   "word": "capitale",
+   "start": 374.18,
+   "end": 374.54
+  },
+  {
+   "word": "sont",
+   "start": 374.54,
+   "end": 374.66
+  },
+  {
+   "word": "français",
+   "start": 374.66,
+   "end": 375.0
+  },
+  {
+   "word": "et",
+   "start": 375.0,
+   "end": 375.68
+  },
+  {
+   "word": "ils",
+   "start": 375.68,
+   "end": 375.8
+  },
+  {
+   "word": "parlent",
+   "start": 375.8,
+   "end": 375.98
+  },
+  {
+   "word": "espagnol.",
+   "start": 375.98,
+   "end": 376.48
+  },
+  {
+   "word": "Le",
+   "start": 377.34,
+   "end": 377.82
+  },
+  {
+   "word": "25",
+   "start": 377.82,
+   "end": 378.08
+  },
+  {
+   "word": "août",
+   "start": 378.08,
+   "end": 378.22
+  },
+  {
+   "word": "au",
+   "start": 378.22,
+   "end": 378.42
+  },
+  {
+   "word": "matin,",
+   "start": 378.42,
+   "end": 378.58
+  },
+  {
+   "word": "toute",
+   "start": 379.06,
+   "end": 379.16
+  },
+  {
+   "word": "la",
+   "start": 379.16,
+   "end": 379.28
+  },
+  {
+   "word": "deuxième",
+   "start": 379.28,
+   "end": 379.46
+  },
+  {
+   "word": "division",
+   "start": 379.46,
+   "end": 379.84
+  },
+  {
+   "word": "blindée",
+   "start": 379.84,
+   "end": 380.16
+  },
+  {
+   "word": "entre",
+   "start": 380.16,
+   "end": 380.4
+  },
+  {
+   "word": "dans",
+   "start": 380.4,
+   "end": 380.52
+  },
+  {
+   "word": "Paris.",
+   "start": 380.52,
+   "end": 380.78
+  },
+  {
+   "word": "Les",
+   "start": 381.2,
+   "end": 381.68
+  },
+  {
+   "word": "Américains",
+   "start": 381.68,
+   "end": 382.04
+  },
+  {
+   "word": "de",
+   "start": 382.04,
+   "end": 382.14
+  },
+  {
+   "word": "la",
+   "start": 382.14,
+   "end": 382.24
+  },
+  {
+   "word": "quatrième",
+   "start": 382.24,
+   "end": 382.58
+  },
+  {
+   "word": "division",
+   "start": 382.58,
+   "end": 382.9
+  },
+  {
+   "word": "d",
+   "start": 382.9,
+   "end": 383.02
+  },
+  {
+   "word": "'infanterie",
+   "start": 383.02,
+   "end": 383.42
+  },
+  {
+   "word": "arrivent",
+   "start": 383.42,
+   "end": 383.74
+  },
+  {
+   "word": "par",
+   "start": 383.74,
+   "end": 383.92
+  },
+  {
+   "word": "l",
+   "start": 383.92,
+   "end": 384.04
+  },
+  {
+   "word": "'est.",
+   "start": 384.04,
+   "end": 384.16
+  },
+  {
+   "word": "Dans",
+   "start": 384.86,
+   "end": 385.22
+  },
+  {
+   "word": "l",
+   "start": 385.22,
+   "end": 385.3
+  },
+  {
+   "word": "'après",
+   "start": 385.3,
+   "end": 385.42
+  },
+  {
+   "word": "-midi,",
+   "start": 385.42,
+   "end": 385.66
+  },
+  {
+   "word": "le",
+   "start": 386.04,
+   "end": 386.16
+  },
+  {
+   "word": "général",
+   "start": 386.16,
+   "end": 386.4
+  },
+  {
+   "word": "von",
+   "start": 386.4,
+   "end": 386.72
+  },
+  {
+   "word": "Scholtitz",
+   "start": 386.72,
+   "end": 387.2
+  },
+  {
+   "word": "signe",
+   "start": 387.2,
+   "end": 387.5
+  },
+  {
+   "word": "la",
+   "start": 387.5,
+   "end": 387.64
+  },
+  {
+   "word": "réédition",
+   "start": 387.64,
+   "end": 388.0
+  },
+  {
+   "word": "des",
+   "start": 388.0,
+   "end": 388.14
+  },
+  {
+   "word": "troupes",
+   "start": 388.14,
+   "end": 388.38
+  },
+  {
+   "word": "allemandes.",
+   "start": 388.38,
+   "end": 388.78
+  },
+  {
+   "word": "Devant",
+   "start": 388.86,
+   "end": 389.32
+  },
+  {
+   "word": "Leclerc,",
+   "start": 389.32,
+   "end": 389.68
+  },
+  {
+   "word": "à",
+   "start": 389.84,
+   "end": 390.0
+  },
+  {
+   "word": "la",
+   "start": 390.0,
+   "end": 390.14
+  },
+  {
+   "word": "préfecture",
+   "start": 390.14,
+   "end": 390.46
+  },
+  {
+   "word": "de",
+   "start": 390.46,
+   "end": 390.62
+  },
+  {
+   "word": "police,",
+   "start": 390.62,
+   "end": 390.92
+  },
+  {
+   "word": "la",
+   "start": 391.24,
+   "end": 391.62
+  },
+  {
+   "word": "même",
+   "start": 391.62,
+   "end": 391.8
+  },
+  {
+   "word": "où,",
+   "start": 391.8,
+   "end": 392.0
+  },
+  {
+   "word": "la",
+   "start": 392.14,
+   "end": 392.42
+  },
+  {
+   "word": "veille,",
+   "start": 392.42,
+   "end": 392.7
+  },
+  {
+   "word": "le",
+   "start": 392.94,
+   "end": 393.08
+  },
+  {
+   "word": "message",
+   "start": 393.08,
+   "end": 393.34
+  },
+  {
+   "word": "était",
+   "start": 393.34,
+   "end": 393.54
+  },
+  {
+   "word": "tombé",
+   "start": 393.54,
+   "end": 393.8
+  },
+  {
+   "word": "du",
+   "start": 393.8,
+   "end": 393.9
+  },
+  {
+   "word": "ciel.",
+   "start": 393.9,
+   "end": 394.14
+  },
+  {
+   "word": "Le",
+   "start": 394.92,
+   "end": 395.3
+  },
+  {
+   "word": "soir,",
+   "start": 395.3,
+   "end": 395.52
+  },
+  {
+   "word": "à",
+   "start": 395.64,
+   "end": 395.7
+  },
+  {
+   "word": "l",
+   "start": 395.7,
+   "end": 395.74
+  },
+  {
+   "word": "'hôtel",
+   "start": 395.74,
+   "end": 395.92
+  },
+  {
+   "word": "de",
+   "start": 395.92,
+   "end": 396.02
+  },
+  {
+   "word": "ville,",
+   "start": 396.02,
+   "end": 396.22
+  },
+  {
+   "word": "De",
+   "start": 396.6,
+   "end": 396.66
+  },
+  {
+   "word": "Gaulle",
+   "start": 396.66,
+   "end": 396.84
+  },
+  {
+   "word": "prononce",
+   "start": 396.84,
+   "end": 397.22
+  },
+  {
+   "word": "les",
+   "start": 397.22,
+   "end": 397.34
+  },
+  {
+   "word": "mots",
+   "start": 397.34,
+   "end": 397.5
+  },
+  {
+   "word": "qui",
+   "start": 397.5,
+   "end": 397.62
+  },
+  {
+   "word": "comptent.",
+   "start": 397.62,
+   "end": 398.12
+  },
+  {
+   "word": "Paris,",
+   "start": 398.72,
+   "end": 399.42
+  },
+  {
+   "word": "Paris",
+   "start": 399.78,
+   "end": 400.8
+  },
+  {
+   "word": "outragé,",
+   "start": 400.8,
+   "end": 401.58
+  },
+  {
+   "word": "Paris",
+   "start": 402.68,
+   "end": 403.16
+  },
+  {
+   "word": "brisé,",
+   "start": 403.16,
+   "end": 403.98
+  },
+  {
+   "word": "Paris",
+   "start": 404.66,
+   "end": 405.06
+  },
+  {
+   "word": "martyrisé,",
+   "start": 405.06,
+   "end": 406.26
+  },
+  {
+   "word": "mais",
+   "start": 406.88,
+   "end": 407.36
+  },
+  {
+   "word": "Paris",
+   "start": 407.36,
+   "end": 408.02
+  },
+  {
+   "word": "libéré,",
+   "start": 408.02,
+   "end": 409.84
+  },
+  {
+   "word": "libéré",
+   "start": 410.56,
+   "end": 411.36
+  },
+  {
+   "word": "par",
+   "start": 411.36,
+   "end": 411.82
+  },
+  {
+   "word": "lui",
+   "start": 411.82,
+   "end": 412.06
+  },
+  {
+   "word": "-même,",
+   "start": 412.06,
+   "end": 412.56
+  },
+  {
+   "word": "libéré",
+   "start": 413.26,
+   "end": 413.82
+  },
+  {
+   "word": "par",
+   "start": 413.82,
+   "end": 414.24
+  },
+  {
+   "word": "son",
+   "start": 414.24,
+   "end": 414.54
+  },
+  {
+   "word": "peuple",
+   "start": 414.54,
+   "end": 415.1
+  },
+  {
+   "word": "avec",
+   "start": 415.1,
+   "end": 415.66
+  },
+  {
+   "word": "le",
+   "start": 415.66,
+   "end": 416.08
+  },
+  {
+   "word": "concours.",
+   "start": 416.08,
+   "end": 416.46
+  },
+  {
+   "word": "Les",
+   "start": 417.08,
+   "end": 417.7
+  },
+  {
+   "word": "armées",
+   "start": 417.7,
+   "end": 418.28
+  },
+  {
+   "word": "de",
+   "start": 418.28,
+   "end": 418.52
+  },
+  {
+   "word": "la",
+   "start": 418.52,
+   "end": 418.64
+  },
+  {
+   "word": "France",
+   "start": 418.64,
+   "end": 419.16
+  },
+  {
+   "word": "avec",
+   "start": 419.16,
+   "end": 419.92
+  },
+  {
+   "word": "l",
+   "start": 419.92,
+   "end": 420.26
+  },
+  {
+   "word": "'appui",
+   "start": 420.26,
+   "end": 420.68
+  },
+  {
+   "word": "et",
+   "start": 420.68,
+   "end": 421.0
+  },
+  {
+   "word": "le",
+   "start": 421.0,
+   "end": 421.16
+  },
+  {
+   "word": "concours",
+   "start": 421.16,
+   "end": 421.96
+  },
+  {
+   "word": "de",
+   "start": 421.96,
+   "end": 422.42
+  },
+  {
+   "word": "la",
+   "start": 422.42,
+   "end": 422.56
+  },
+  {
+   "word": "France",
+   "start": 422.56,
+   "end": 423.06
+  },
+  {
+   "word": "toute",
+   "start": 423.06,
+   "end": 423.4
+  },
+  {
+   "word": "entière,",
+   "start": 423.4,
+   "end": 424.26
+  },
+  {
+   "word": "c",
+   "start": 424.62,
+   "end": 424.7
+  },
+  {
+   "word": "'est",
+   "start": 424.7,
+   "end": 424.84
+  },
+  {
+   "word": "-à",
+   "start": 424.84,
+   "end": 424.98
+  },
+  {
+   "word": "-dire",
+   "start": 424.98,
+   "end": 425.4
+  },
+  {
+   "word": "de",
+   "start": 425.4,
+   "end": 426.02
+  },
+  {
+   "word": "la",
+   "start": 426.02,
+   "end": 426.16
+  },
+  {
+   "word": "France",
+   "start": 426.16,
+   "end": 426.56
+  },
+  {
+   "word": "qui",
+   "start": 426.56,
+   "end": 426.82
+  },
+  {
+   "word": "se",
+   "start": 426.82,
+   "end": 427.1
+  },
+  {
+   "word": "porte,",
+   "start": 427.1,
+   "end": 427.6
+  },
+  {
+   "word": "c",
+   "start": 428.02,
+   "end": 428.14
+  },
+  {
+   "word": "'est",
+   "start": 428.14,
+   "end": 428.3
+  },
+  {
+   "word": "-à",
+   "start": 428.3,
+   "end": 428.4
+  },
+  {
+   "word": "-dire",
+   "start": 428.4,
+   "end": 428.68
+  },
+  {
+   "word": "de",
+   "start": 428.68,
+   "end": 429.12
+  },
+  {
+   "word": "la",
+   "start": 429.12,
+   "end": 429.26
+  },
+  {
+   "word": "seule",
+   "start": 429.26,
+   "end": 429.6
+  },
+  {
+   "word": "France,",
+   "start": 429.6,
+   "end": 430.26
+  },
+  {
+   "word": "de",
+   "start": 430.42,
+   "end": 431.02
+  },
+  {
+   "word": "la",
+   "start": 431.02,
+   "end": 431.18
+  },
+  {
+   "word": "vraie",
+   "start": 431.18,
+   "end": 431.58
+  },
+  {
+   "word": "France,",
+   "start": 431.58,
+   "end": 432.1
+  },
+  {
+   "word": "de",
+   "start": 432.3,
+   "end": 432.7
+  },
+  {
+   "word": "la",
+   "start": 432.7,
+   "end": 432.8
+  },
+  {
+   "word": "France",
+   "start": 432.8,
+   "end": 433.38
+  },
+  {
+   "word": "éternelle.",
+   "start": 433.38,
+   "end": 434.5
+  },
+  {
+   "word": "Pas",
+   "start": 435.8,
+   "end": 436.42
+  },
+  {
+   "word": "un",
+   "start": 436.42,
+   "end": 436.62
+  },
+  {
+   "word": "mot",
+   "start": 436.62,
+   "end": 436.76
+  },
+  {
+   "word": "sur",
+   "start": 436.76,
+   "end": 436.94
+  },
+  {
+   "word": "les",
+   "start": 436.94,
+   "end": 437.08
+  },
+  {
+   "word": "Américains.",
+   "start": 437.08,
+   "end": 437.58
+  },
+  {
+   "word": "Le",
+   "start": 437.76,
+   "end": 438.28
+  },
+  {
+   "word": "message",
+   "start": 438.28,
+   "end": 438.5
+  },
+  {
+   "word": "est",
+   "start": 438.5,
+   "end": 438.68
+  },
+  {
+   "word": "adressé",
+   "start": 438.68,
+   "end": 439.0
+  },
+  {
+   "word": "aux",
+   "start": 439.0,
+   "end": 439.08
+  },
+  {
+   "word": "Parisiens,",
+   "start": 439.08,
+   "end": 439.46
+  },
+  {
+   "word": "mais",
+   "start": 439.5,
+   "end": 439.72
+  },
+  {
+   "word": "aussi",
+   "start": 439.72,
+   "end": 439.9
+  },
+  {
+   "word": "à",
+   "start": 439.9,
+   "end": 440.0
+  },
+  {
+   "word": "Washington.",
+   "start": 440.0,
+   "end": 440.34
+  },
+  {
+   "word": "La",
+   "start": 440.8,
+   "end": 441.1
+  },
+  {
+   "word": "France",
+   "start": 441.1,
+   "end": 441.3
+  },
+  {
+   "word": "est",
+   "start": 441.3,
+   "end": 441.42
+  },
+  {
+   "word": "libérée,",
+   "start": 441.42,
+   "end": 441.82
+  },
+  {
+   "word": "elle",
+   "start": 442.02,
+   "end": 442.3
+  },
+  {
+   "word": "se",
+   "start": 442.3,
+   "end": 442.42
+  },
+  {
+   "word": "gouvernera",
+   "start": 442.42,
+   "end": 442.94
+  },
+  {
+   "word": "seule.",
+   "start": 442.94,
+   "end": 443.16
+  },
+  {
+   "word": "Quelques",
+   "start": 443.66,
+   "end": 444.14
+  },
+  {
+   "word": "jours",
+   "start": 444.14,
+   "end": 444.26
+  },
+  {
+   "word": "plus",
+   "start": 444.26,
+   "end": 444.44
+  },
+  {
+   "word": "tard,",
+   "start": 444.44,
+   "end": 444.62
+  },
+  {
+   "word": "les",
+   "start": 444.9,
+   "end": 445.2
+  },
+  {
+   "word": "billets",
+   "start": 445.2,
+   "end": 445.44
+  },
+  {
+   "word": "imprimés",
+   "start": 445.44,
+   "end": 445.78
+  },
+  {
+   "word": "par",
+   "start": 445.78,
+   "end": 445.92
+  },
+  {
+   "word": "les",
+   "start": 445.92,
+   "end": 446.06
+  },
+  {
+   "word": "alliés",
+   "start": 446.06,
+   "end": 446.3
+  },
+  {
+   "word": "disparaissent.",
+   "start": 446.3,
+   "end": 446.86
+  },
+  {
+   "word": "Mais",
+   "start": 447.84,
+   "end": 448.32
+  },
+  {
+   "word": "la",
+   "start": 448.32,
+   "end": 448.54
+  },
+  {
+   "word": "bataille",
+   "start": 448.54,
+   "end": 448.8
+  },
+  {
+   "word": "des",
+   "start": 448.8,
+   "end": 448.96
+  },
+  {
+   "word": "images",
+   "start": 448.96,
+   "end": 449.16
+  },
+  {
+   "word": "n",
+   "start": 449.16,
+   "end": 449.32
+  },
+  {
+   "word": "'est",
+   "start": 449.32,
+   "end": 449.32
+  },
+  {
+   "word": "pas",
+   "start": 449.32,
+   "end": 449.44
+  },
+  {
+   "word": "finie.",
+   "start": 449.44,
+   "end": 449.72
+  },
+  {
+   "word": "Le",
+   "start": 450.1,
+   "end": 450.34
+  },
+  {
+   "word": "29",
+   "start": 450.34,
+   "end": 450.6
+  },
+  {
+   "word": "août,",
+   "start": 450.6,
+   "end": 450.88
+  },
+  {
+   "word": "quatre",
+   "start": 451.52,
+   "end": 451.7
+  },
+  {
+   "word": "jours",
+   "start": 451.7,
+   "end": 451.9
+  },
+  {
+   "word": "après",
+   "start": 451.9,
+   "end": 452.1
+  },
+  {
+   "word": "la",
+   "start": 452.1,
+   "end": 452.22
+  },
+  {
+   "word": "libération,",
+   "start": 452.22,
+   "end": 452.6
+  },
+  {
+   "word": "une",
+   "start": 452.88,
+   "end": 453.02
+  },
+  {
+   "word": "division",
+   "start": 453.02,
+   "end": 453.3
+  },
+  {
+   "word": "américaine",
+   "start": 453.3,
+   "end": 453.74
+  },
+  {
+   "word": "entière,",
+   "start": 453.74,
+   "end": 454.08
+  },
+  {
+   "word": "la",
+   "start": 454.16,
+   "end": 454.28
+  },
+  {
+   "word": "28e,",
+   "start": 454.28,
+   "end": 454.72
+  },
+  {
+   "word": "défile",
+   "start": 454.96,
+   "end": 455.28
+  },
+  {
+   "word": "sur",
+   "start": 455.28,
+   "end": 455.44
+  },
+  {
+   "word": "les",
+   "start": 455.44,
+   "end": 455.56
+  },
+  {
+   "word": "Champs",
+   "start": 455.56,
+   "end": 455.76
+  },
+  {
+   "word": "-Elysées,",
+   "start": 455.76,
+   "end": 456.06
+  },
+  {
+   "word": "sous",
+   "start": 456.22,
+   "end": 456.56
+  },
+  {
+   "word": "l",
+   "start": 456.56,
+   "end": 456.68
+  },
+  {
+   "word": "'arc",
+   "start": 456.68,
+   "end": 456.76
+  },
+  {
+   "word": "de",
+   "start": 456.76,
+   "end": 456.92
+  },
+  {
+   "word": "triomphe.",
+   "start": 456.92,
+   "end": 457.36
+  },
+  {
+   "word": "Officiellement,",
+   "start": 457.96,
+   "end": 458.44
+  },
+  {
+   "word": "elle",
+   "start": 458.64,
+   "end": 458.9
+  },
+  {
+   "word": "traverse",
+   "start": 458.9,
+   "end": 459.2
+  },
+  {
+   "word": "Paris",
+   "start": 459.2,
+   "end": 459.44
+  },
+  {
+   "word": "pour",
+   "start": 459.44,
+   "end": 459.64
+  },
+  {
+   "word": "rejoindre",
+   "start": 459.64,
+   "end": 459.92
+  },
+  {
+   "word": "le",
+   "start": 459.92,
+   "end": 460.12
+  },
+  {
+   "word": "front.",
+   "start": 460.12,
+   "end": 460.26
+  },
+  {
+   "word": "Mais",
+   "start": 460.66,
+   "end": 461.04
+  },
+  {
+   "word": "les",
+   "start": 461.04,
+   "end": 461.22
+  },
+  {
+   "word": "photographes",
+   "start": 461.22,
+   "end": 461.66
+  },
+  {
+   "word": "de",
+   "start": 461.66,
+   "end": 461.74
+  },
+  {
+   "word": "l",
+   "start": 461.74,
+   "end": 461.8
+  },
+  {
+   "word": "'armée",
+   "start": 461.8,
+   "end": 461.98
+  },
+  {
+   "word": "américaine",
+   "start": 461.98,
+   "end": 462.38
+  },
+  {
+   "word": "sont",
+   "start": 462.38,
+   "end": 462.54
+  },
+  {
+   "word": "là.",
+   "start": 462.54,
+   "end": 462.68
+  },
+  {
+   "word": "Et",
+   "start": 462.98,
+   "end": 463.42
+  },
+  {
+   "word": "la",
+   "start": 463.42,
+   "end": 463.52
+  },
+  {
+   "word": "légende",
+   "start": 463.52,
+   "end": 463.8
+  },
+  {
+   "word": "des",
+   "start": 463.8,
+   "end": 463.94
+  },
+  {
+   "word": "photos",
+   "start": 463.94,
+   "end": 464.16
+  },
+  {
+   "word": "parle",
+   "start": 464.16,
+   "end": 464.42
+  },
+  {
+   "word": "d",
+   "start": 464.42,
+   "end": 464.54
+  },
+  {
+   "word": "'un",
+   "start": 464.54,
+   "end": 464.64
+  },
+  {
+   "word": "défilé",
+   "start": 464.64,
+   "end": 465.1
+  },
+  {
+   "word": "de",
+   "start": 465.1,
+   "end": 465.2
+  },
+  {
+   "word": "la",
+   "start": 465.2,
+   "end": 465.32
+  },
+  {
+   "word": "victoire.",
+   "start": 465.32,
+   "end": 465.76
+  },
+  {
+   "word": "Ces",
+   "start": 466.22,
+   "end": 466.52
+  },
+  {
+   "word": "images",
+   "start": 466.52,
+   "end": 466.78
+  },
+  {
+   "word": "feront",
+   "start": 466.78,
+   "end": 467.0
+  },
+  {
+   "word": "le",
+   "start": 467.0,
+   "end": 467.16
+  },
+  {
+   "word": "tour",
+   "start": 467.16,
+   "end": 467.28
+  },
+  {
+   "word": "des",
+   "start": 467.28,
+   "end": 467.44
+  },
+  {
+   "word": "Etats",
+   "start": 467.44,
+   "end": 467.68
+  },
+  {
+   "word": "-Unis.",
+   "start": 467.68,
+   "end": 467.82
+  },
+  {
+   "word": "Chacun",
+   "start": 468.44,
+   "end": 468.74
+  },
+  {
+   "word": "gardera",
+   "start": 468.74,
+   "end": 469.08
+  },
+  {
+   "word": "sa",
+   "start": 469.08,
+   "end": 469.26
+  },
+  {
+   "word": "version",
+   "start": 469.26,
+   "end": 469.54
+  },
+  {
+   "word": "de",
+   "start": 469.54,
+   "end": 469.72
+  },
+  {
+   "word": "la",
+   "start": 469.72,
+   "end": 469.82
+  },
+  {
+   "word": "libération",
+   "start": 469.82,
+   "end": 470.18
+  },
+  {
+   "word": "de",
+   "start": 470.18,
+   "end": 470.32
+  },
+  {
+   "word": "Paris.",
+   "start": 470.32,
+   "end": 470.52
+  },
+  {
+   "word": "Pour",
+   "start": 471.46,
+   "end": 471.94
+  },
+  {
+   "word": "les",
+   "start": 471.94,
+   "end": 472.06
+  },
+  {
+   "word": "hommes",
+   "start": 472.06,
+   "end": 472.24
+  },
+  {
+   "word": "de",
+   "start": 472.24,
+   "end": 472.36
+  },
+  {
+   "word": "la",
+   "start": 472.36,
+   "end": 472.48
+  },
+  {
+   "word": "Noébé,",
+   "start": 472.48,
+   "end": 472.78
+  },
+  {
+   "word": "La",
+   "start": 473.16,
+   "end": 473.34
+  },
+  {
+   "word": "guerre",
+   "start": 473.34,
+   "end": 473.52
+  },
+  {
+   "word": "continue",
+   "start": 473.52,
+   "end": 473.86
+  },
+  {
+   "word": "jusqu",
+   "start": 473.86,
+   "end": 474.04
+  },
+  {
+   "word": "'en",
+   "start": 474.04,
+   "end": 474.2
+  },
+  {
+   "word": "Allemagne,",
+   "start": 474.2,
+   "end": 474.58
+  },
+  {
+   "word": "avec",
+   "start": 474.7,
+   "end": 474.9
+  },
+  {
+   "word": "un",
+   "start": 474.9,
+   "end": 475.02
+  },
+  {
+   "word": "espoir,",
+   "start": 475.02,
+   "end": 475.48
+  },
+  {
+   "word": "qu",
+   "start": 475.7,
+   "end": 476.08
+  },
+  {
+   "word": "'après",
+   "start": 476.08,
+   "end": 476.22
+  },
+  {
+   "word": "Hitler,",
+   "start": 476.22,
+   "end": 476.5
+  },
+  {
+   "word": "les",
+   "start": 476.96,
+   "end": 477.18
+  },
+  {
+   "word": "alliés",
+   "start": 477.18,
+   "end": 477.4
+  },
+  {
+   "word": "les",
+   "start": 477.4,
+   "end": 477.6
+  },
+  {
+   "word": "aident",
+   "start": 477.6,
+   "end": 477.78
+  },
+  {
+   "word": "à",
+   "start": 477.78,
+   "end": 477.94
+  },
+  {
+   "word": "chasser",
+   "start": 477.94,
+   "end": 478.2
+  },
+  {
+   "word": "Franco.",
+   "start": 478.2,
+   "end": 478.5
+  },
+  {
+   "word": "Cela",
+   "start": 479.28,
+   "end": 479.62
+  },
+  {
+   "word": "n",
+   "start": 479.62,
+   "end": 479.74
+  },
+  {
+   "word": "'arrivera",
+   "start": 479.74,
+   "end": 480.02
+  },
+  {
+   "word": "jamais.",
+   "start": 480.02,
+   "end": 480.26
+  },
+  {
+   "word": "Franco",
+   "start": 480.78,
+   "end": 481.18
+  },
+  {
+   "word": "restera",
+   "start": 481.18,
+   "end": 481.56
+  },
+  {
+   "word": "au",
+   "start": 481.56,
+   "end": 481.7
+  },
+  {
+   "word": "pouvoir",
+   "start": 481.7,
+   "end": 481.94
+  },
+  {
+   "word": "jusqu",
+   "start": 481.94,
+   "end": 482.12
+  },
+  {
+   "word": "'à",
+   "start": 482.12,
+   "end": 482.28
+  },
+  {
+   "word": "sa",
+   "start": 482.28,
+   "end": 482.42
+  },
+  {
+   "word": "mort",
+   "start": 482.42,
+   "end": 482.62
+  },
+  {
+   "word": "en",
+   "start": 482.62,
+   "end": 482.82
+  },
+  {
+   "word": "1975.",
+   "start": 482.82,
+   "end": 483.48
+  },
+  {
+   "word": "La",
+   "start": 484.28,
+   "end": 484.62
+  },
+  {
+   "word": "plupart",
+   "start": 484.62,
+   "end": 484.84
+  },
+  {
+   "word": "des",
+   "start": 484.84,
+   "end": 484.98
+  },
+  {
+   "word": "hommes",
+   "start": 484.98,
+   "end": 485.16
+  },
+  {
+   "word": "de",
+   "start": 485.16,
+   "end": 485.28
+  },
+  {
+   "word": "la",
+   "start": 485.28,
+   "end": 485.4
+  },
+  {
+   "word": "Noébé",
+   "start": 485.4,
+   "end": 485.7
+  },
+  {
+   "word": "ne",
+   "start": 485.7,
+   "end": 485.88
+  },
+  {
+   "word": "reverront",
+   "start": 485.88,
+   "end": 486.22
+  },
+  {
+   "word": "jamais",
+   "start": 486.22,
+   "end": 486.44
+  },
+  {
+   "word": "leur",
+   "start": 486.44,
+   "end": 486.6
+  },
+  {
+   "word": "pays",
+   "start": 486.6,
+   "end": 486.78
+  },
+  {
+   "word": "libre.",
+   "start": 486.78,
+   "end": 487.04
+  },
+  {
+   "word": "Longtemps",
+   "start": 487.74,
+   "end": 488.14
+  },
+  {
+   "word": "oubliés,",
+   "start": 488.14,
+   "end": 488.48
+  },
+  {
+   "word": "ils",
+   "start": 488.74,
+   "end": 489.12
+  },
+  {
+   "word": "sont",
+   "start": 489.12,
+   "end": 489.24
+  },
+  {
+   "word": "aujourd",
+   "start": 489.24,
+   "end": 489.44
+  },
+  {
+   "word": "'hui",
+   "start": 489.44,
+   "end": 489.56
+  },
+  {
+   "word": "honorés.",
+   "start": 489.56,
+   "end": 489.9
+  },
+  {
+   "word": "La",
+   "start": 490.52,
+   "end": 490.92
+  },
+  {
+   "word": "ville",
+   "start": 490.92,
+   "end": 491.08
+  },
+  {
+   "word": "de",
+   "start": 491.08,
+   "end": 491.2
+  },
+  {
+   "word": "Paris",
+   "start": 491.2,
+   "end": 491.42
+  },
+  {
+   "word": "leur",
+   "start": 491.42,
+   "end": 491.62
+  },
+  {
+   "word": "rend",
+   "start": 491.62,
+   "end": 491.82
+  },
+  {
+   "word": "hommage",
+   "start": 491.82,
+   "end": 492.26
+  },
+  {
+   "word": "chaque",
+   "start": 492.26,
+   "end": 492.52
+  },
+  {
+   "word": "24",
+   "start": 492.52,
+   "end": 492.86
+  },
+  {
+   "word": "août,",
+   "start": 492.86,
+   "end": 493.18
+  },
+  {
+   "word": "et",
+   "start": 493.36,
+   "end": 493.78
+  },
+  {
+   "word": "un",
+   "start": 493.78,
+   "end": 493.9
+  },
+  {
+   "word": "jardin",
+   "start": 493.9,
+   "end": 494.16
+  },
+  {
+   "word": "porte",
+   "start": 494.16,
+   "end": 494.4
+  },
+  {
+   "word": "leur",
+   "start": 494.4,
+   "end": 494.56
+  },
+  {
+   "word": "nom,",
+   "start": 494.56,
+   "end": 494.74
+  },
+  {
+   "word": "à",
+   "start": 494.9,
+   "end": 495.08
+  },
+  {
+   "word": "deux",
+   "start": 495.08,
+   "end": 495.22
+  },
+  {
+   "word": "pattes",
+   "start": 495.22,
+   "end": 495.36
+  },
+  {
+   "word": "de",
+   "start": 495.36,
+   "end": 495.44
+  },
+  {
+   "word": "l",
+   "start": 495.44,
+   "end": 495.52
+  },
+  {
+   "word": "'hôtel",
+   "start": 495.52,
+   "end": 495.7
+  },
+  {
+   "word": "de",
+   "start": 495.7,
+   "end": 495.8
+  },
+  {
+   "word": "ville,",
+   "start": 495.8,
+   "end": 496.02
+  },
+  {
+   "word": "où",
+   "start": 496.16,
+   "end": 496.3
+  },
+  {
+   "word": "ils",
+   "start": 496.3,
+   "end": 496.4
+  },
+  {
+   "word": "sont",
+   "start": 496.4,
+   "end": 496.54
+  },
+  {
+   "word": "arrivés",
+   "start": 496.54,
+   "end": 496.86
+  },
+  {
+   "word": "ce",
+   "start": 496.86,
+   "end": 496.98
+  },
+  {
+   "word": "soir",
+   "start": 496.98,
+   "end": 497.14
+  },
+  {
+   "word": "-là.",
+   "start": 497.14,
+   "end": 497.3
+  },
+  {
+   "word": "Alors,",
+   "start": 498.34,
+   "end": 498.74
+  },
+  {
+   "word": "la",
+   "start": 498.98,
+   "end": 499.18
+  },
+  {
+   "word": "prochaine",
+   "start": 499.18,
+   "end": 499.44
+  },
+  {
+   "word": "fois",
+   "start": 499.44,
+   "end": 499.58
+  },
+  {
+   "word": "que",
+   "start": 499.58,
+   "end": 499.68
+  },
+  {
+   "word": "vous",
+   "start": 499.68,
+   "end": 499.78
+  },
+  {
+   "word": "passerez",
+   "start": 499.78,
+   "end": 500.2
+  },
+  {
+   "word": "devant",
+   "start": 500.2,
+   "end": 500.46
+  },
+  {
+   "word": "l",
+   "start": 500.46,
+   "end": 500.58
+  },
+  {
+   "word": "'hôtel",
+   "start": 500.58,
+   "end": 500.76
+  },
+  {
+   "word": "de",
+   "start": 500.76,
+   "end": 500.86
+  },
+  {
+   "word": "ville,",
+   "start": 500.86,
+   "end": 501.06
+  },
+  {
+   "word": "Pensez",
+   "start": 501.6,
+   "end": 501.86
+  },
+  {
+   "word": "à",
+   "start": 501.86,
+   "end": 501.92
+  },
+  {
+   "word": "eux.",
+   "start": 501.92,
+   "end": 502.04
+  },
+  {
+   "word": "Aux",
+   "start": 502.54,
+   "end": 502.9
+  },
+  {
+   "word": "résistants",
+   "start": 502.9,
+   "end": 503.28
+  },
+  {
+   "word": "qui",
+   "start": 503.28,
+   "end": 503.38
+  },
+  {
+   "word": "avaient",
+   "start": 503.38,
+   "end": 503.54
+  },
+  {
+   "word": "repris",
+   "start": 503.54,
+   "end": 503.8
+  },
+  {
+   "word": "la",
+   "start": 503.8,
+   "end": 503.92
+  },
+  {
+   "word": "préfecture.",
+   "start": 503.92,
+   "end": 504.38
+  },
+  {
+   "word": "A",
+   "start": 504.7,
+   "end": 505.04
+  },
+  {
+   "word": "Calais",
+   "start": 505.04,
+   "end": 505.32
+  },
+  {
+   "word": "et",
+   "start": 505.32,
+   "end": 505.4
+  },
+  {
+   "word": "Mantoux.",
+   "start": 505.4,
+   "end": 505.68
+  },
+  {
+   "word": "A",
+   "start": 505.92,
+   "end": 506.24
+  },
+  {
+   "word": "leur",
+   "start": 506.24,
+   "end": 506.38
+  },
+  {
+   "word": "message",
+   "start": 506.38,
+   "end": 506.7
+  },
+  {
+   "word": "tombé",
+   "start": 506.7,
+   "end": 506.96
+  },
+  {
+   "word": "du",
+   "start": 506.96,
+   "end": 507.06
+  },
+  {
+   "word": "ciel.",
+   "start": 507.06,
+   "end": 507.34
+  },
+  {
+   "word": "Tenez",
+   "start": 507.7,
+   "end": 507.96
+  },
+  {
+   "word": "bon,",
+   "start": 507.96,
+   "end": 508.12
+  },
+  {
+   "word": "nous",
+   "start": 508.2,
+   "end": 508.28
+  },
+  {
+   "word": "arrivons.",
+   "start": 508.28,
+   "end": 508.66
+  },
+  {
+   "word": "A",
+   "start": 509.26,
+   "end": 509.74
+  },
+  {
+   "word": "Leclerc",
+   "start": 509.74,
+   "end": 510.12
+  },
+  {
+   "word": "qui",
+   "start": 510.12,
+   "end": 510.24
+  },
+  {
+   "word": "a",
+   "start": 510.24,
+   "end": 510.32
+  },
+  {
+   "word": "désobéi",
+   "start": 510.32,
+   "end": 510.72
+  },
+  {
+   "word": "pour",
+   "start": 510.72,
+   "end": 510.9
+  },
+  {
+   "word": "établir",
+   "start": 510.9,
+   "end": 511.24
+  },
+  {
+   "word": "la",
+   "start": 511.24,
+   "end": 511.36
+  },
+  {
+   "word": "souveraineté",
+   "start": 511.36,
+   "end": 511.8
+  },
+  {
+   "word": "de",
+   "start": 511.8,
+   "end": 511.88
+  },
+  {
+   "word": "la",
+   "start": 511.88,
+   "end": 511.98
+  },
+  {
+   "word": "France.",
+   "start": 511.98,
+   "end": 512.32
+  },
+  {
+   "word": "A",
+   "start": 512.86,
+   "end": 513.32
+  },
+  {
+   "word": "Dronne",
+   "start": 513.32,
+   "end": 513.68
+  },
+  {
+   "word": "et",
+   "start": 513.68,
+   "end": 513.98
+  },
+  {
+   "word": "à",
+   "start": 513.98,
+   "end": 514.08
+  },
+  {
+   "word": "ses",
+   "start": 514.08,
+   "end": 514.22
+  },
+  {
+   "word": "Épagnols",
+   "start": 514.22,
+   "end": 514.7
+  },
+  {
+   "word": "qui",
+   "start": 514.7,
+   "end": 515.08
+  },
+  {
+   "word": "ont",
+   "start": 515.08,
+   "end": 515.16
+  },
+  {
+   "word": "libéré",
+   "start": 515.16,
+   "end": 515.48
+  },
+  {
+   "word": "la",
+   "start": 515.48,
+   "end": 515.6
+  },
+  {
+   "word": "capitale",
+   "start": 515.6,
+   "end": 516.06
+  },
+  {
+   "word": "d",
+   "start": 516.06,
+   "end": 516.16
+  },
+  {
+   "word": "'un",
+   "start": 516.16,
+   "end": 516.26
+  },
+  {
+   "word": "pays",
+   "start": 516.26,
+   "end": 516.42
+  },
+  {
+   "word": "qui",
+   "start": 516.42,
+   "end": 516.56
+  },
+  {
+   "word": "ne",
+   "start": 516.56,
+   "end": 516.64
+  },
+  {
+   "word": "les",
+   "start": 516.64,
+   "end": 516.76
+  },
+  {
+   "word": "avait",
+   "start": 516.76,
+   "end": 516.92
+  },
+  {
+   "word": "pas",
+   "start": 516.92,
+   "end": 517.12
+  },
+  {
+   "word": "toujours",
+   "start": 517.12,
+   "end": 517.34
+  },
+  {
+   "word": "bien",
+   "start": 517.34,
+   "end": 517.52
+  },
+  {
+   "word": "accueillis.",
+   "start": 517.52,
+   "end": 517.92
+  },
+  {
+   "word": "Si",
+   "start": 518.7,
+   "end": 519.18
+  },
+  {
+   "word": "vous",
+   "start": 519.18,
+   "end": 519.32
+  },
+  {
+   "word": "voulez",
+   "start": 519.32,
+   "end": 519.52
+  },
+  {
+   "word": "découvrir",
+   "start": 519.52,
+   "end": 519.88
+  },
+  {
+   "word": "d",
+   "start": 519.88,
+   "end": 520.1
+  },
+  {
+   "word": "'autres",
+   "start": 520.1,
+   "end": 520.24
+  },
+  {
+   "word": "héros",
+   "start": 520.24,
+   "end": 520.48
+  },
+  {
+   "word": "oubliés,",
+   "start": 520.48,
+   "end": 520.88
+  },
+  {
+   "word": "abonnez",
+   "start": 521.08,
+   "end": 521.78
+  },
+  {
+   "word": "-vous.",
+   "start": 521.78,
+   "end": 521.86
+  }
+ ],
+ "text": "Le 24 août 1944, vers 5h de l'après-midi, un petit avion tourne au-dessus des toits de Paris. C'est un Piper, un avion de toile à peine plus lourd qu'une voiture. Aux commandes, le capitaine Calais et son observateur, le lieutenant Mantoux. Au-dessus de la préfecture de Paris, Mantoux se penche et lâche un petit objet lesté qui tombe en tournoyant au bout d'une borderole. Dans la cour, des policiers insurgis qui tiennent le bâtiment depuis 5 jours face aux nazis déplient le papier. Un message du général Leclerc. Tenez bon, nous arrivons. Ce que ces hommes ignorent, c'est que la libération de Paris ne figurait pas dans les plans américains, et que pour tenir cette promesse, les Français ont dû forcer la main de leurs propres alliés. En 1944, à Washington, le président Roosevelt se méfie du général de Gaulle. Les alliés ont même préparé une administration militaire pour les territoires libérés et imprimé leurs propres billets en francs, que de Gaulle appelle de la fausse monnaie. L'Angleterre n'a pas non plus les intérêts de la France comme priorité. Le 4 juin 1944, deux jours avant le débarquement de Normandie, De Gaulle se dispute violemment avec Churchill, pourtant le plus fidèle soutien de la France libre. Selon De Gaulle, Churchill lui lance « Chaque fois qu'il nous faudra choisir entre l'Europe et le Grand Large, nous serons toujours pour le Grand Large. Chaque fois qu'il me faudra choisir entre vous et Roosevelt, je choisirai toujours Roosevelt. » La France est donc seule, même parmi ses alliés. Celui qui libérera Paris gouvernera la France. Si ce sont les Américains, la France sortira de la guerre sous tutelle. Si ce sont les Français, elle redeviendra souveraine à la table des vainqueurs. Début août 1944, la France est coupée en deux. A l'ouest, les Alliés ont enfin percé en Normandie. Les Américains foncent vers la Bretagne et vers la Loire et les armées allemandes reculent. Le 15 août, une seconde armée débarque en Provence, mais tout le reste du pays, le nord, l'est, le centre et Paris, est encore occupé. Et plus la défaite approche, plus l'occupant devient brutal. Partout, il traque les maquis, fusilent les otages, vident les prisons. Les derniers convois de déportés quittent Paris à la mi-août, alors que les alliés ne sont plus qu'à quelques jours de route. Le 16 août, au bois de Boulogne, 35 jeunes résistants tombés dans un piège sont exécutés près de la cascade. Mais Paris ne veut plus attendre. Le 10 août, les cheminots se mettent en grève. Le 15, c'est au tour des policiers. Le 18, le colonel Roel Tanguy, chef des forces françaises de l'intérieur, donne l'ordre d'insurrection. Le 19 août au matin, les policiers s'emparent de la préfecture de police. Dans les jours qui suivent, les résistants attaquent les Allemands. On dépave les rues, on abat des arbres, on renverse des voitures. Paris se couvre de barricades. Mais les insurgés ont peu d'armes face aux chars allemands et Hitler a donné un ordre. Paris ne doit pas tomber entre les mains de l'ennemi ou alors seulement comme un champ de ruines. Mais pour les alliés, Paris n'est pas un objectif. Eisenhower veut contourner leur capitale. Pas de combat de rue qui détruira la ville et pas les millions d'habitants à nourrir avec l'essence et les camions dont il a besoin pour foncer vers le Rhin. Le 21 août, de Gaulle vient le voir. Il lui rappelle la promesse faite à Alger en décembre 1943. Le moment venu, ce seront des Français qui libéreront Paris. Puis il le prévient, si les alliés ne vont pas à Paris, il y enverra lui-même ses soldats sans leur accord. Entre les deux hommes, le ton monte. Eisenhower refuse encore. Les soldats de De Gaulle sont ceux de la deuxième division blindée du général Leclerc. Une division française équipée de chars américains et sous commandement américain. Leclerc ne doit pas bouger sans ordre, mais il bouge quand même. Le jour même, sans prévenir le commandement allié, il envoie vers Paris quelques blindés légers sous les ordres du commandant de Guilbon. Il poute jusqu'à Trappes, à une trentaine de kilomètres de la capitale. C'est une désobéissance pure et simple. Les américains sont devant le fait accompli. Paris est insurgé. Les français menacent d'y aller seul et leur avant-garde est déjà en route. Si les Allemands écrasent le soulèvement, le massacre sera aussi sur la conscience des alliés. Le 22 août, Eisenhower cède. Mais les Américains ne laisseront pas les Français seuls. Une division américaine marchera, elle aussi, sur Paris. La course est lancée. Le 24 août, la deuxième division blindée attaque par le sud. Mais à Antony, à la Croix de Berny et devant la prison de Frennes, les canaux allemands bloquent la route. C'est ce jour-là, vers 17h, que Calais et Mantoux survolent la préfecture avec leur message « Tenez bon, nous arrivons ». Le soir tombe et la division est toujours bloquée en banlieue. Si les Français ne passent pas cette nuit, les Américains seront les premiers dans Paris. Vers 20h, Leclerc fait appeler un officier à la barbe épaisse, le capitaine Raymond Drone. Il lui donne un ordre. Prendre quelques véhicules, éviter les points de résistance par les petites routes et entrer dans Paris le soir même. Drone commande la 9e compagnie du régiment de marche du Tchad. Tout le monde l'appelle la Noébé, la 9e en espagnol. Car sur ces quelques 160 hommes, 146 sont espagnols. Ce sont des républicains, les vaincus de la guerre civile. En 1936, quand Franco se soulève avec l'appui d'Hitler et de Mussolini, le gouvernement français choisit de ne pas intervenir. Mais environ 10 000 français partent pour se battre pour la République espagnole dans les brigades internationales. En 1939, près d'un demi-million d'Espagnols fut en France après la défaite. Mais en guise d'accueil, le gouvernement les enferme en plein hiver dans des camps sur les plages du Roussillon. Et pourtant, quand la France tombe à son tour, ils s'engagent pour elle. Sur leur half-track, ils ont peint les noms des batailles d'Espagne. Guadalajaja, Teruel, Bruneté, Hébro. L'adjoint de Drone, le lieutenant Amado Granel, est espagnol. La Jeep de Drone porte une inscription qui résume l'esprit de la compagnie. Mort au con. En 1936, des Français étaient partis se battre pour l'Espagne. En 1944, ce sont des Espagnols qui vont libérer Paris. La petite colonne s'élance. Une quinzaine de half-track et trois chars Sherman. Elle entre dans Paris par la porte d'Italie et traverse la ville à toute allure. Vers 21h20, elle débouche sur la place de l'hôtel de ville. Des coups de feu claquent contre les Allemands qui tiennent encore le quartier. Et soudain, dans la nuit, Le bourdon de Notre-Dame se met à sonner. Puis une autre cloche, puis une autre. En quelques minutes, toutes les églises de Paris sonnent. Alors tout Paris comprend. Les libérateurs sont là. Les premiers soldats entrés dans la capitale sont français et ils parlent espagnol. Le 25 août au matin, toute la deuxième division blindée entre dans Paris. Les Américains de la quatrième division d'infanterie arrivent par l'est. Dans l'après-midi, le général von Scholtitz signe la réédition des troupes allemandes. Devant Leclerc, à la préfecture de police, la même où, la veille, le message était tombé du ciel. Le soir, à l'hôtel de ville, De Gaulle prononce les mots qui comptent. Paris, Paris outragé, Paris brisé, Paris martyrisé, mais Paris libéré, libéré par lui-même, libéré par son peuple avec le concours. Les armées de la France avec l'appui et le concours de la France toute entière, c'est-à-dire de la France qui se porte, c'est-à-dire de la seule France, de la vraie France, de la France éternelle. Pas un mot sur les Américains. Le message est adressé aux Parisiens, mais aussi à Washington. La France est libérée, elle se gouvernera seule. Quelques jours plus tard, les billets imprimés par les alliés disparaissent. Mais la bataille des images n'est pas finie. Le 29 août, quatre jours après la libération, une division américaine entière, la 28e, défile sur les Champs-Elysées, sous l'arc de triomphe. Officiellement, elle traverse Paris pour rejoindre le front. Mais les photographes de l'armée américaine sont là. Et la légende des photos parle d'un défilé de la victoire. Ces images feront le tour des Etats-Unis. Chacun gardera sa version de la libération de Paris. Pour les hommes de la Noébé, La guerre continue jusqu'en Allemagne, avec un espoir, qu'après Hitler, les alliés les aident à chasser Franco. Cela n'arrivera jamais. Franco restera au pouvoir jusqu'à sa mort en 1975. La plupart des hommes de la Noébé ne reverront jamais leur pays libre. Longtemps oubliés, ils sont aujourd'hui honorés. La ville de Paris leur rend hommage chaque 24 août, et un jardin porte leur nom, à deux pattes de l'hôtel de ville, où ils sont arrivés ce soir-là. Alors, la prochaine fois que vous passerez devant l'hôtel de ville, Pensez à eux. Aux résistants qui avaient repris la préfecture. A Calais et Mantoux. A leur message tombé du ciel. Tenez bon, nous arrivons. A Leclerc qui a désobéi pour établir la souveraineté de la France. A Dronne et à ses Épagnols qui ont libéré la capitale d'un pays qui ne les avait pas toujours bien accueillis. Si vous voulez découvrir d'autres héros oubliés, abonnez-vous."
+}
