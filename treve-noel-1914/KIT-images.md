@@ -370,6 +370,64 @@ No text, no letters, no insignia, no eagle emblem, no political symbols, no wate
 ```
 
 
+### M2 : Miniature, la fraternisation en gros plan → `M2-miniature-fraternisation.png`
+
+Même scène que D23, mais serrée sur deux soldats seulement. Le haut de l'image, entre les deux têtes, et le bas restent simples : j'y pose « NOËL 1914 » et le bandeau rouge dans Remotion.
+
+**Joindre :** P1
+
+```
+Crée une image : Using the attached image as the exact reference for the French soldier (same face, same moustache, same drawing style). Tight waist-up close-up, eye level, of only two soldiers facing each other in the no man's land, Artois, December 1915. On the left, a French infantry corporal in his mid-thirties, weathered tanned face, thick dark drooping moustache, horizon-blue greatcoat and plain steel Adrian helmet with no badge, holds out a round loaf of bread. On the right, a young German soldier with a clean-shaven open face, field-grey coat and round field cap with no badge, holds out a small pouch of tobacco. Their hands meet in the exact center of the image, both men smile warmly and look each other in the eyes. The two faces fill the upper half of the frame, with a gap of grey rainy sky between their heads. Behind them, out of focus: a few broken barbed-wire posts, shell craters filled with water, no other people. Light rain, soft grey daylight, strong readable silhouettes. The bottom fifth of the image is plain dark muddy coats and mud, without important detail.
+STYLE: Franco-Belgian "ligne claire" comic illustration, clean uniform black ink outlines, flat colors, one single hard-edged cel-shadow tone per color, muted and slightly desaturated winter palette (mud brown, slate grey, French horizon blue, British khaki, German field grey, faded madder red, warm parchment), serious and dignified mood, semi-realistic proportions, no gradients, no texture noise.
+No text, no letters, no insignia, no eagle emblem, no political symbols, no weapons in hand, no watermark. 16:9.
+```
+
+**Corrections possibles en une phrase :**
+- Trop de soldats : « Même image, mais avec seulement les deux soldats, personne d'autre au fond. »
+- Pas assez serré : « Même image, cadrée plus près, les deux visages plus grands. »
+- Un aigle ou un insigne apparaît : « Même image, sans aucun insigne sur le calot ni sur le casque. »
+
+
+### M3 : Miniature, la fraternisation la nuit de Noël → `M3-miniature-nuit-de-noel.png`
+
+Même cadrage que M2, mais de nuit, avec les sapins illuminés derrière. Le haut de l'image, entre les deux têtes, et le bas restent simples : j'y pose « NOËL 1914 » et le bandeau rouge dans Remotion.
+
+**Joindre :** P1 et M2 (l'image M2 que tu as générée), dans cet ordre.
+
+```
+Crée une image : Use the first attached image as the exact reference for the French soldier's face (same face, same moustache), and the second attached image as the exact reference for the composition, the framing and both characters. Same tight waist-up close-up, eye level, of only two soldiers facing each other in the no man's land, but now on Christmas Eve, at night. On the left, the French infantry corporal in his mid-thirties, weathered tanned face, thick dark drooping moustache, horizon-blue greatcoat and plain steel Adrian helmet with no badge, holds out a round loaf of bread. On the right, the young German soldier with a clean-shaven open face, field-grey coat and round field cap with no badge, holds out a small pouch of tobacco. Their hands meet in the exact center of the image, both men smile warmly and look each other in the eyes. Behind them, along the dark trench parapets, a row of small Christmas fir trees decorated with lit candles glows warm gold, slightly out of focus, between broken barbed-wire posts. Deep blue night sky, a few falling snowflakes, a thin layer of frost on the mud. Their faces and hands are clearly lit by the warm golden candlelight, contrasting with the cold blue night. The two faces fill the upper half of the frame, with a gap of dark blue night sky between their heads. No other people. The bottom fifth of the image is plain dark coats and frozen mud, without important detail.
+STYLE: Franco-Belgian "ligne claire" comic illustration, clean uniform black ink outlines, flat colors, one single hard-edged cel-shadow tone per color, muted and slightly desaturated winter palette (mud brown, slate grey, French horizon blue, British khaki, German field grey, faded madder red, warm parchment), serious and dignified mood, semi-realistic proportions, no gradients, no texture noise.
+No text, no letters, no insignia, no eagle emblem, no political symbols, no weapons in hand, no watermark. 16:9.
+```
+
+**Corrections possibles en une phrase :**
+- Trop sombre : « Même image, mais les visages plus éclairés par la lumière dorée des bougies. »
+- Les sapins sont trop petits ou absents : « Même image, avec des sapins illuminés plus visibles derrière eux, de chaque côté. »
+- Trop de soldats : « Même image, mais avec seulement les deux soldats, personne d'autre au fond. »
+- Un aigle ou un insigne apparaît : « Même image, sans aucun insigne sur le calot ni sur le casque. »
+
+
+### M4 : Miniature, le poilu qui avait prédit son monument → `M4-miniature-vision.png`
+
+Pour le titre « Le poilu qui avait prédit son propre monument ». La nuit de Noël dans la tranchée : Barthas écrit son vœu à la lueur des bougies et lève les yeux vers une vision, le monument de 2015 qui apparaît dans le ciel. Le bas de l'image reste simple : j'y pose le texte dans Remotion.
+
+**Joindre :** P1, puis D30 (l'image du monument), dans cet ordre.
+
+```
+Crée une image : Use the first attached image as the exact reference for the French soldier's face (same face, same moustache), and the second attached image only as the reference for the coloured silhouettes of the memorial. Christmas Eve 1915, at night, in a French trench in Artois. On the left half of the image, a tight chest-up close-up of a French infantry corporal in his mid-thirties, weathered tanned face, thick dark drooping moustache, gentle tired dark eyes, horizon-blue greatcoat, plain steel Adrian helmet with no badge. He holds a small open school notebook and a pencil against his chest, and he looks up and to the right with a quiet, hopeful, almost smiling expression, his face lit by warm golden candlelight. Behind him, along the dark trench parapet, small Christmas fir trees decorated with lit candles glow warm gold. On the right half of the image, high in the deep blue night sky above the barbed wire, like a soft glowing dream, appears the future memorial: on a small grassy hilltop with a few young bare trees, three life-size flat cut-out silhouettes of soldiers, each in one single bright solid colour (green, magenta pink, blue), surrounded by a faint golden halo of light. A few falling snowflakes. Strong contrast between the warm candlelight on the soldier and the cold blue night. The bottom fifth of the image is plain dark coat and trench mud, without important detail.
+STYLE: Franco-Belgian "ligne claire" comic illustration, clean uniform black ink outlines, flat colors, one single hard-edged cel-shadow tone per color, muted and slightly desaturated winter palette (mud brown, slate grey, French horizon blue, British khaki, German field grey, faded madder red, warm parchment), serious and dignified mood, semi-realistic proportions, no gradients, no texture noise.
+No text, no letters, no writing visible in the notebook, no insignia, no eagle emblem, no political symbols, no flags, no watermark. 16:9.
+```
+
+**Corrections possibles en une phrase :**
+- La vision est trop petite : « Même image, avec le monument et ses trois silhouettes colorées plus grands dans le ciel à droite. »
+- La vision ressemble à une vraie scène et non à un rêve : « Même image, mais le monument apparaît comme une vision lumineuse et transparente dans le ciel. »
+- Le visage est trop sombre : « Même image, mais le visage plus éclairé par la lumière dorée des bougies. »
+- Du texte apparaît dans le cahier : « Même image, sans aucune écriture lisible dans le cahier. »
+
+**Textes ajoutés dans Remotion :** « 1915 » près de Barthas, « 2015 » près du monument, et le bandeau rouge « LA TRÊVE DE NOËL ».
+
+
 ## Fonds de carte : 4 images
 
 **Pourquoi des fonds sans texte :** Gemini déforme les noms de lieux. Les fonds de carte arrivent donc **vides**, et j'ajoute dans Remotion tout ce qui doit être exact : les villes, la ligne de front, les flèches, les dates. Si la géographie d'une image est trop fausse (côtes, frontières), je dessine la carte moi-même, comme pour Bir Hakeim.

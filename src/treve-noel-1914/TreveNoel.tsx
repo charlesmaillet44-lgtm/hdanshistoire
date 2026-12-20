@@ -28,6 +28,8 @@ const DEBUT = 0.6;
 const GENERIQUE = 4.5;
 const FIN_ECRAN = 18;
 const FONDU = 0.35;
+/** Fondu d'apparition de la toute première image. */
+const FONDU_OUVERTURE = 1.2;
 
 const { repere, fin, extrait } = creerReperes(mots);
 
@@ -62,6 +64,17 @@ const Disparition: React.FC<{ duree: number; children: React.ReactNode }> = ({ d
 };
 
 /** Image qui tremble (tirs d'artillerie, fusil brisé). */
+// Clip secoué : la secousse suit les tirs du clip, quelle que soit la vitesse de lecture.
+const ClipSecoue: React.FC<{ duree: number; src: string; dureeClip: number; tirs: number[]; force?: number }> = ({ duree, src, dureeClip, tirs, force = 10 }) => {
+  const vitesse = Math.min(1, Math.max(0.6, dureeClip / duree));
+  const secousse = useSecousse(tirs.map((x) => x / vitesse), force);
+  return (
+    <AbsoluteFill style={{ translate: secousse }}>
+      <PlanClip src={src} duree={duree} dureeClip={dureeClip} zoom={1.05} />
+    </AbsoluteFill>
+  );
+};
+
 const ImageSecouee: React.FC<{ duree: number; src: string; chocs: number[]; force?: number; de?: { zoom: number; x?: number; y?: number }; a?: { zoom: number; x?: number; y?: number } }> = ({
   duree,
   src,
@@ -201,7 +214,7 @@ plan("Un enfer", repere("fait vivre un enfer") - 1.2, (d) => <PlanImage src={img
       duree={d}
       de={{ zoom: 1.02 }}
       a={{ zoom: 1.15, x: 0.48 }}
-      elements={[{ type: "texte", texte: "NO MAN'S LAND", pos: [48, 52], a: tNML, taille: 64, couleur: couleurs.parchemin }]}
+      elements={[{ type: "texte", texte: "NO MAN'S LAND", pos: [48, 52], a: tNML, taille: 76, couleur: couleurs.parchemin, contour: couleurs.cendre }]}
     />
   ));
 }
@@ -378,8 +391,8 @@ plan("Le regret de Barthas", repere("Et Barthas a ce regret") - 0.1, (d) => <Sce
   const m = caler("Ah ! si l'on avait parlé la même langue !", extrait("Ah", "langue"), t);
   plan("Citation : la même langue", t, (d) => <SceneCitation duree={d} mots={m} auteur="LOUIS BARTHAS, CARNETS" fond={img("D23-pain-tabac")} />);
 }
-// En attendant le clip V6 : l'image D24 avec un lent zoom.
-plan("Le discours", repere("Un soldat allemand"), (d) => <PlanImage src={img("D24-discours")} duree={d} de={{ zoom: 1.05, x: 0.55 }} a={{ zoom: 1.3, x: 0.62, y: 0.3 }} />);
+// Clip V6 coupé à 4,7 s : ensuite l'orateur lève le bras main ouverte, un geste trop proche d'un salut interdit.
+plan("Le discours", repere("Un soldat allemand"), (d) => <PlanClip src={clip("V6-discours")} duree={d} dureeClip={4.7} />);
 {
   const t = repere("il prend son fusil") - 0.6;
   const choc = repere("le brise") - t + 0.2;
@@ -406,10 +419,11 @@ plan("L'état-major", repere("Mais pour l'état-major"), (d) => <PlanImage src={
 cartouche("TOUTE FRATERNISATION EST INTERDITE", repere("Toute fraternisation") - 0.1, 3.6);
 plan("Les unités déplacées", repere("Certaines unités"), (d) => <PlanImage src={img("D3-depart-aout-1914")} duree={d} de={{ zoom: 1.3, x: 0.7, y: 0.5 }} a={{ zoom: 1.2, x: 0.8 }} assombrir={0.35} filtre="saturate(0.5)" />);
 {
-  // En attendant le clip V7 : l'image D28 avec un lent zoom et des secousses.
+  // Clip V7 : salves à 0,21 s et 3,88 s. Lu à environ 0,82× pour que la seconde salve tombe juste avant « des tirs d'artillerie ».
   const t = repere("pour Noël 1915") - 0.3;
   const t2 = repere("des tirs d'artillerie");
-  plan("Les canons de Noël 1915", t, (d) => <ImageSecouee duree={d} src={img("D28-canons-noel-1915")} chocs={[t2 - t + 0.3, t2 - t + 1.6, t2 - t + 3]} force={10} de={{ zoom: 1.05 }} a={{ zoom: 1.22, x: 0.6, y: 0.45 }} />);
+  const salve = t2 - t - 0.15;
+  plan("Les canons de Noël 1915", t, (d) => <ClipSecoue duree={d} src={clip("V7-canons")} dureeClip={(3.88 * d) / salve} tirs={[0.21, 3.88]} />);
   cartouche("NOËL 1915", t + 0.5);
 }
 plan("Plus jamais", repere("Il y aura encore"), (d) => <PlanImage src={img("D9-no-mans-land")} duree={d} de={{ zoom: 1.05 }} a={{ zoom: 1.15 }} assombrir={0.2} />);
@@ -451,6 +465,8 @@ plan("Fin", repere("Pour découvrir"), (d) => <EcranFin duree={d} />, 0.8);
 
 // ---------------------------------------------------------------------------
 const video = (t: number) => DEBUT + t + (t >= COUPURE ? GENERIQUE : 0);
+/** Temps de la vidéo pour un temps de la voix (utilisé par les Shorts). */
+export const tempsVideo = video;
 export const DUREE_TOTALE = video(FIN_VOIX) + FIN_ECRAN;
 
 // ---------------------------------------------------------------------------
@@ -459,6 +475,7 @@ export const DUREE_TOTALE = video(FIN_VOIX) + FIN_ECRAN;
 // Silence sur la phrase de Barthas.
 // ---------------------------------------------------------------------------
 const M = `${D}/musique`;
+const db = (x: number) => Math.pow(10, x / 20);
 const niveaux = (lufs: number, sousVoix = -31) => ({ sousVoix: gain(lufs, sousVoix), seule: gain(lufs, -18) });
 const pistes: Piste[] = (() => {
   const r = creerReperes(mots);
@@ -470,8 +487,9 @@ const pistes: Piste[] = (() => {
   const etatMajor = video(r.repere("Mais pour l'état-major")) - 0.5;
   const centAns = video(r.repere("Le 17 décembre 2015")) - 1;
   return [
-    { nom: "Douce nuit (accroche)", src: `${M}/juliush-silent-night-piano.mp3`, debut: 0, fin: guerre + 2, depuis: 13.7, fonduEntree: 0.3, fonduSortie: 3, ...niveaux(-17, -28) },
-    { nom: "Final Boss (la guerre)", src: `${M}/myuu-final-boss.mp3`, debut: guerre, fin: tranchees + 2, fonduEntree: 2, fonduSortie: 3, ...niveaux(-11.6) },
+    { nom: "Douce nuit (accroche)", src: `${M}/juliush-silent-night-piano.mp3`, debut: 0, fin: guerre + 2, depuis: 13.7, fonduEntree: 0.3, fonduSortie: 3, ...niveaux(-17, -28), correction: () => db(2) },
+    // Les 30 premières secondes de Final Boss sont 3 à 4 dB plus faibles que la suite : +3 dB, ramené à 0 vers 1:07.
+    { nom: "Final Boss (la guerre)", src: `${M}/myuu-final-boss.mp3`, debut: guerre, fin: tranchees + 2, fonduEntree: 2, fonduSortie: 3, ...niveaux(-11.6), correction: (t) => interpolate(t, [28.5, 31.5], [db(3), 1], borne) },
     { nom: "The New Order (les tranchées)", src: `${M}/aaron-kenny-the-new-order.mp3`, debut: tranchees, fin: nuit + 2, fonduEntree: 2.5, fonduSortie: 3, ...niveaux(-11.1) },
     { nom: "Douce nuit (la nuit de Noël)", src: `${M}/juliush-silent-night-piano.mp3`, debut: nuit, fin: barthas + 2, depuis: 38, fonduEntree: 3, fonduSortie: 3, ...niveaux(-17, -28) },
     { nom: "The New Order (Barthas)", src: `${M}/aaron-kenny-the-new-order.mp3`, debut: barthas, fin: phrase + 2, depuis: 16, fonduEntree: 3, fonduSortie: 3, ...niveaux(-11.1) },
@@ -482,7 +500,11 @@ const pistes: Piste[] = (() => {
 export const PISTES_TREVE = pistes;
 const parole = creerParole(mots.map((m) => ({ debut: video(m.debut), fin: video(m.fin) })));
 
-export const TreveNoel: React.FC = () => {
+/**
+ * muet : sans voix ni musique (les Shorts reprennent l'image et posent leur propre son).
+ * sansIncrustations : sans cartouches, compteurs ni noms (trop larges pour un Short vertical).
+ */
+export const TreveNoel: React.FC<{ muet?: boolean; sansIncrustations?: boolean }> = ({ muet = false, sansIncrustations = false }) => {
   const { fps } = useVideoConfig();
   const f = (s: number) => Math.round(s * fps);
   const plansVideo = plans.map((p, i) => {
@@ -499,7 +521,7 @@ export const TreveNoel: React.FC = () => {
         const duree = finReelle - p.debutV;
         return (
           <Sequence key={i} name={p.nom} from={f(p.debutV)} durationInFrames={Math.max(1, f(duree))}>
-            <Fondu actif={i > 0} duree={p.fondu ?? FONDU}>
+            <Fondu actif={!(muet && i === 0)} duree={i === 0 ? FONDU_OUVERTURE : (p.fondu ?? FONDU)}>
               {p.rendu(duree)}
             </Fondu>
           </Sequence>
@@ -510,7 +532,7 @@ export const TreveNoel: React.FC = () => {
           <Generique duree={GENERIQUE} />
         </Fondu>
       </Sequence>
-      {incrustations.map((x, i) => (
+      {(sansIncrustations ? [] : incrustations).map((x, i) => (
         <Sequence key={`i${i}`} name={x.nom} from={f(video(x.debut))} durationInFrames={f(x.duree)}>
           {x.rendu(x.duree)}
         </Sequence>
@@ -518,13 +540,17 @@ export const TreveNoel: React.FC = () => {
       <Poussiere nombre={12} vent={0.3} />
       <Vignettage />
       <Grain />
-      <Musique pistes={pistes} parole={parole} />
-      <Sequence name="Voix (accroche)" from={f(DEBUT)} durationInFrames={f(COUPURE)}>
-        <Audio src={staticFile(VOIX)} />
-      </Sequence>
-      <Sequence name="Voix (suite)" from={f(DEBUT + COUPURE + GENERIQUE)}>
-        <Audio src={staticFile(VOIX)} trimBefore={f(COUPURE)} />
-      </Sequence>
+      {muet ? null : (
+        <>
+          <Musique pistes={pistes} parole={parole} />
+          <Sequence name="Voix (accroche)" from={f(DEBUT)} durationInFrames={f(COUPURE)}>
+            <Audio src={staticFile(VOIX)} />
+          </Sequence>
+          <Sequence name="Voix (suite)" from={f(DEBUT + COUPURE + GENERIQUE)}>
+            <Audio src={staticFile(VOIX)} trimBefore={f(COUPURE)} />
+          </Sequence>
+        </>
+      )}
     </AbsoluteFill>
   );
 };

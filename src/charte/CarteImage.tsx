@@ -11,7 +11,7 @@ import { borne, couleurs, polices } from "./theme";
 export type Point = [number, number];
 export type ElementCarte =
   | { type: "lieu"; nom: string; pos: Point; a: number; cote?: "d" | "g" | "h" | "b"; important?: boolean }
-  | { type: "texte"; texte: string; pos: Point; a: number; taille?: number; couleur?: string }
+  | { type: "texte"; texte: string; pos: Point; a: number; taille?: number; couleur?: string; contour?: string }
   | {
       type: "ligne";
       points: Point[];
@@ -127,8 +127,13 @@ export const CarteImage: React.FC<{
                   fontSize={e.taille ?? 40}
                   letterSpacing={6}
                   fill={e.couleur ?? couleurs.cendre}
-                  opacity={o * 0.85}
-                  style={halo("rgba(232,220,192,0.8)")}
+                  opacity={e.contour ? o : o * 0.85}
+                  // Contour sombre (sous le remplissage) et ombre portée : lisible sur un fond clair.
+                  stroke={e.contour}
+                  strokeWidth={e.contour ? (e.taille ?? 40) * 0.12 : undefined}
+                  strokeLinejoin="round"
+                  paintOrder="stroke"
+                  style={e.contour ? { filter: `drop-shadow(0 4px 10px rgba(0,0,0,0.75))` } : halo("rgba(232,220,192,0.8)")}
                 >
                   {e.texte}
                 </text>
