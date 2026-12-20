@@ -1,0 +1,229 @@
+{
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 6.56,
+   "text": "Dans des cahiers d'écoliers, il raconte la boue, la peur, les officiers, les camarades, sans rien embellir.",
+   "words": [
+    {
+     "word": "Dans",
+     "start": 0.0,
+     "end": 0.78,
+     "score": 0.906
+    },
+    {
+     "word": "des",
+     "start": 0.78,
+     "end": 0.92,
+     "score": 0.987
+    },
+    {
+     "word": "cahiers",
+     "start": 0.92,
+     "end": 1.2,
+     "score": 0.997
+    },
+    {
+     "word": "d",
+     "start": 1.2,
+     "end": 1.3,
+     "score": 0.793
+    },
+    {
+     "word": "'écoliers,",
+     "start": 1.3,
+     "end": 1.62,
+     "score": 0.982
+    },
+    {
+     "word": "il",
+     "start": 1.86,
+     "end": 2.2,
+     "score": 0.794
+    },
+    {
+     "word": "raconte",
+     "start": 2.2,
+     "end": 2.58,
+     "score": 0.999
+    },
+    {
+     "word": "la",
+     "start": 2.58,
+     "end": 2.74,
+     "score": 0.997
+    },
+    {
+     "word": "boue,",
+     "start": 2.74,
+     "end": 3.04,
+     "score": 0.996
+    },
+    {
+     "word": "la",
+     "start": 3.22,
+     "end": 3.34,
+     "score": 0.999
+    },
+    {
+     "word": "peur,",
+     "start": 3.34,
+     "end": 3.66,
+     "score": 1.0
+    },
+    {
+     "word": "les",
+     "start": 4.04,
+     "end": 4.18,
+     "score": 0.999
+    },
+    {
+     "word": "officiers,",
+     "start": 4.18,
+     "end": 4.68,
+     "score": 0.998
+    },
+    {
+     "word": "les",
+     "start": 4.9,
+     "end": 4.98,
+     "score": 1.0
+    },
+    {
+     "word": "camarades,",
+     "start": 4.98,
+     "end": 5.5,
+     "score": 0.999
+    },
+    {
+     "word": "sans",
+     "start": 5.68,
+     "end": 5.9,
+     "score": 0.999
+    },
+    {
+     "word": "rien",
+     "start": 5.9,
+     "end": 6.08,
+     "score": 1.0
+    },
+    {
+     "word": "embellir.",
+     "start": 6.08,
+     "end": 6.56,
+     "score": 0.997
+    }
+   ]
+  }
+ ],
+ "word_segments": [
+  {
+   "word": "Dans",
+   "start": 0.0,
+   "end": 0.78,
+   "score": 0.906
+  },
+  {
+   "word": "des",
+   "start": 0.78,
+   "end": 0.92,
+   "score": 0.987
+  },
+  {
+   "word": "cahiers",
+   "start": 0.92,
+   "end": 1.2,
+   "score": 0.997
+  },
+  {
+   "word": "d",
+   "start": 1.2,
+   "end": 1.3,
+   "score": 0.793
+  },
+  {
+   "word": "'écoliers,",
+   "start": 1.3,
+   "end": 1.62,
+   "score": 0.982
+  },
+  {
+   "word": "il",
+   "start": 1.86,
+   "end": 2.2,
+   "score": 0.794
+  },
+  {
+   "word": "raconte",
+   "start": 2.2,
+   "end": 2.58,
+   "score": 0.999
+  },
+  {
+   "word": "la",
+   "start": 2.58,
+   "end": 2.74,
+   "score": 0.997
+  },
+  {
+   "word": "boue,",
+   "start": 2.74,
+   "end": 3.04,
+   "score": 0.996
+  },
+  {
+   "word": "la",
+   "start": 3.22,
+   "end": 3.34,
+   "score": 0.999
+  },
+  {
+   "word": "peur,",
+   "start": 3.34,
+   "end": 3.66,
+   "score": 1.0
+  },
+  {
+   "word": "les",
+   "start": 4.04,
+   "end": 4.18,
+   "score": 0.999
+  },
+  {
+   "word": "officiers,",
+   "start": 4.18,
+   "end": 4.68,
+   "score": 0.998
+  },
+  {
+   "word": "les",
+   "start": 4.9,
+   "end": 4.98,
+   "score": 1.0
+  },
+  {
+   "word": "camarades,",
+   "start": 4.98,
+   "end": 5.5,
+   "score": 0.999
+  },
+  {
+   "word": "sans",
+   "start": 5.68,
+   "end": 5.9,
+   "score": 0.999
+  },
+  {
+   "word": "rien",
+   "start": 5.9,
+   "end": 6.08,
+   "score": 1.0
+  },
+  {
+   "word": "embellir.",
+   "start": 6.08,
+   "end": 6.56,
+   "score": 0.997
+  }
+ ]
+}

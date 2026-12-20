@@ -1,0 +1,1056 @@
+{
+ "segments": [
+  {
+   "start": 0.5800000000000032,
+   "end": 5.04,
+   "text": "Le lendemain matin, des hommes se risquent hors des tranchées, les mains levées et sans armes.",
+   "words": [
+    {
+     "word": "Le",
+     "start": 0.58,
+     "end": 1.06,
+     "score": 0.995
+    },
+    {
+     "word": "lendemain",
+     "start": 1.06,
+     "end": 1.4,
+     "score": 0.999
+    },
+    {
+     "word": "matin,",
+     "start": 1.4,
+     "end": 1.62,
+     "score": 1.0
+    },
+    {
+     "word": "des",
+     "start": 2.16,
+     "end": 2.24,
+     "score": 0.999
+    },
+    {
+     "word": "hommes",
+     "start": 2.24,
+     "end": 2.4,
+     "score": 0.996
+    },
+    {
+     "word": "se",
+     "start": 2.4,
+     "end": 2.58,
+     "score": 1.0
+    },
+    {
+     "word": "risquent",
+     "start": 2.58,
+     "end": 2.84,
+     "score": 0.999
+    },
+    {
+     "word": "hors",
+     "start": 2.84,
+     "end": 3.08,
+     "score": 0.999
+    },
+    {
+     "word": "des",
+     "start": 3.08,
+     "end": 3.22,
+     "score": 0.999
+    },
+    {
+     "word": "tranchées,",
+     "start": 3.22,
+     "end": 3.62,
+     "score": 0.998
+    },
+    {
+     "word": "les",
+     "start": 3.82,
+     "end": 3.98,
+     "score": 0.998
+    },
+    {
+     "word": "mains",
+     "start": 3.98,
+     "end": 4.14,
+     "score": 1.0
+    },
+    {
+     "word": "levées",
+     "start": 4.14,
+     "end": 4.42,
+     "score": 0.999
+    },
+    {
+     "word": "et",
+     "start": 4.42,
+     "end": 4.54,
+     "score": 0.998
+    },
+    {
+     "word": "sans",
+     "start": 4.54,
+     "end": 4.68,
+     "score": 1.0
+    },
+    {
+     "word": "armes.",
+     "start": 4.68,
+     "end": 5.04,
+     "score": 0.832
+    }
+   ]
+  },
+  {
+   "start": 5.48,
+   "end": 6.38,
+   "text": "Personne ne tire.",
+   "words": [
+    {
+     "word": "Personne",
+     "start": 5.48,
+     "end": 5.96,
+     "score": 0.999
+    },
+    {
+     "word": "ne",
+     "start": 5.96,
+     "end": 6.14,
+     "score": 1.0
+    },
+    {
+     "word": "tire.",
+     "start": 6.14,
+     "end": 6.38,
+     "score": 0.998
+    }
+   ]
+  },
+  {
+   "start": 6.82,
+   "end": 11.1,
+   "text": "Alors d'autre sorte, on se retrouve au milieu du No Man's Land, et on se rencontre.",
+   "words": [
+    {
+     "word": "Alors",
+     "start": 6.82,
+     "end": 7.26,
+     "score": 0.999
+    },
+    {
+     "word": "d",
+     "start": 7.26,
+     "end": 7.38,
+     "score": 0.891
+    },
+    {
+     "word": "'autre",
+     "start": 7.38,
+     "end": 7.48,
+     "score": 0.95
+    },
+    {
+     "word": "sorte,",
+     "start": 7.48,
+     "end": 7.86,
+     "score": 0.948
+    },
+    {
+     "word": "on",
+     "start": 8.06,
+     "end": 8.48,
+     "score": 1.0
+    },
+    {
+     "word": "se",
+     "start": 8.48,
+     "end": 8.6,
+     "score": 1.0
+    },
+    {
+     "word": "retrouve",
+     "start": 8.6,
+     "end": 8.86,
+     "score": 1.0
+    },
+    {
+     "word": "au",
+     "start": 8.86,
+     "end": 9.0,
+     "score": 1.0
+    },
+    {
+     "word": "milieu",
+     "start": 9.0,
+     "end": 9.18,
+     "score": 1.0
+    },
+    {
+     "word": "du",
+     "start": 9.18,
+     "end": 9.32,
+     "score": 0.987
+    },
+    {
+     "word": "No",
+     "start": 9.32,
+     "end": 9.42,
+     "score": 0.66
+    },
+    {
+     "word": "Man's",
+     "start": 9.42,
+     "end": 9.66,
+     "score": 0.953
+    },
+    {
+     "word": "Land,",
+     "start": 9.66,
+     "end": 9.84,
+     "score": 0.997
+    },
+    {
+     "word": "et",
+     "start": 10.04,
+     "end": 10.34,
+     "score": 1.0
+    },
+    {
+     "word": "on",
+     "start": 10.34,
+     "end": 10.46,
+     "score": 1.0
+    },
+    {
+     "word": "se",
+     "start": 10.46,
+     "end": 10.62,
+     "score": 1.0
+    },
+    {
+     "word": "rencontre.",
+     "start": 10.62,
+     "end": 11.1,
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "start": 11.46,
+   "end": 15.6,
+   "text": "On échange des cigarettes, du chocolat, des boutons d'uniforme, des photos de famille.",
+   "words": [
+    {
+     "word": "On",
+     "start": 11.46,
+     "end": 11.84,
+     "score": 1.0
+    },
+    {
+     "word": "échange",
+     "start": 11.84,
+     "end": 12.12,
+     "score": 1.0
+    },
+    {
+     "word": "des",
+     "start": 12.12,
+     "end": 12.24,
+     "score": 1.0
+    },
+    {
+     "word": "cigarettes,",
+     "start": 12.24,
+     "end": 12.58,
+     "score": 0.998
+    },
+    {
+     "word": "du",
+     "start": 12.86,
+     "end": 12.98,
+     "score": 1.0
+    },
+    {
+     "word": "chocolat,",
+     "start": 12.98,
+     "end": 13.4,
+     "score": 1.0
+    },
+    {
+     "word": "des",
+     "start": 13.82,
+     "end": 13.96,
+     "score": 1.0
+    },
+    {
+     "word": "boutons",
+     "start": 13.96,
+     "end": 14.24,
+     "score": 1.0
+    },
+    {
+     "word": "d",
+     "start": 14.24,
+     "end": 14.32,
+     "score": 1.0
+    },
+    {
+     "word": "'uniforme,",
+     "start": 14.32,
+     "end": 14.84,
+     "score": 0.975
+    },
+    {
+     "word": "des",
+     "start": 14.9,
+     "end": 14.96,
+     "score": 1.0
+    },
+    {
+     "word": "photos",
+     "start": 14.96,
+     "end": 15.2,
+     "score": 1.0
+    },
+    {
+     "word": "de",
+     "start": 15.2,
+     "end": 15.32,
+     "score": 1.0
+    },
+    {
+     "word": "famille.",
+     "start": 15.32,
+     "end": 15.6,
+     "score": 0.997
+    }
+   ]
+  },
+  {
+   "start": 16.080000000000002,
+   "end": 19.6,
+   "text": "On enterre enfin les morts, côte à côte, et parfois en prient ensemble.",
+   "words": [
+    {
+     "word": "On",
+     "start": 16.08,
+     "end": 16.56,
+     "score": 1.0
+    },
+    {
+     "word": "enterre",
+     "start": 16.56,
+     "end": 16.86,
+     "score": 0.999
+    },
+    {
+     "word": "enfin",
+     "start": 16.86,
+     "end": 17.0,
+     "score": 1.0
+    },
+    {
+     "word": "les",
+     "start": 17.0,
+     "end": 17.16,
+     "score": 1.0
+    },
+    {
+     "word": "morts,",
+     "start": 17.16,
+     "end": 17.46,
+     "score": 0.999
+    },
+    {
+     "word": "côte",
+     "start": 17.68,
+     "end": 17.82,
+     "score": 1.0
+    },
+    {
+     "word": "à",
+     "start": 17.82,
+     "end": 17.9,
+     "score": 1.0
+    },
+    {
+     "word": "côte,",
+     "start": 17.9,
+     "end": 18.16,
+     "score": 1.0
+    },
+    {
+     "word": "et",
+     "start": 18.36,
+     "end": 18.7,
+     "score": 1.0
+    },
+    {
+     "word": "parfois",
+     "start": 18.7,
+     "end": 18.96,
+     "score": 1.0
+    },
+    {
+     "word": "en",
+     "start": 18.96,
+     "end": 19.12,
+     "score": 0.925
+    },
+    {
+     "word": "prient",
+     "start": 19.12,
+     "end": 19.28,
+     "score": 0.515
+    },
+    {
+     "word": "ensemble.",
+     "start": 19.28,
+     "end": 19.6,
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "start": 20.1,
+   "end": 26.78,
+   "text": "On raconte qu'un ténor de l'Opéra de Berlin, Walter Kirchhoff, alors officier, est venu chanter dans les tranchées allemandes.",
+   "words": [
+    {
+     "word": "On",
+     "start": 20.1,
+     "end": 20.58,
+     "score": 1.0
+    },
+    {
+     "word": "raconte",
+     "start": 20.58,
+     "end": 20.96,
+     "score": 1.0
+    },
+    {
+     "word": "qu",
+     "start": 20.96,
+     "end": 21.1,
+     "score": 1.0
+    },
+    {
+     "word": "'un",
+     "start": 21.1,
+     "end": 21.18,
+     "score": 1.0
+    },
+    {
+     "word": "ténor",
+     "start": 21.18,
+     "end": 21.44,
+     "score": 0.998
+    },
+    {
+     "word": "de",
+     "start": 21.44,
+     "end": 21.56,
+     "score": 1.0
+    },
+    {
+     "word": "l",
+     "start": 21.56,
+     "end": 21.64,
+     "score": 1.0
+    },
+    {
+     "word": "'Opéra",
+     "start": 21.64,
+     "end": 21.88,
+     "score": 0.904
+    },
+    {
+     "word": "de",
+     "start": 21.88,
+     "end": 21.98,
+     "score": 1.0
+    },
+    {
+     "word": "Berlin,",
+     "start": 21.98,
+     "end": 22.24,
+     "score": 1.0
+    },
+    {
+     "word": "Walter",
+     "start": 22.88,
+     "end": 23.16,
+     "score": 0.999
+    },
+    {
+     "word": "Kirchhoff,",
+     "start": 23.16,
+     "end": 23.8,
+     "score": 0.992
+    },
+    {
+     "word": "alors",
+     "start": 24.26,
+     "end": 24.48,
+     "score": 0.999
+    },
+    {
+     "word": "officier,",
+     "start": 24.48,
+     "end": 25.0,
+     "score": 0.999
+    },
+    {
+     "word": "est",
+     "start": 25.18,
+     "end": 25.28,
+     "score": 1.0
+    },
+    {
+     "word": "venu",
+     "start": 25.28,
+     "end": 25.5,
+     "score": 1.0
+    },
+    {
+     "word": "chanter",
+     "start": 25.5,
+     "end": 25.78,
+     "score": 0.999
+    },
+    {
+     "word": "dans",
+     "start": 25.78,
+     "end": 25.92,
+     "score": 1.0
+    },
+    {
+     "word": "les",
+     "start": 25.92,
+     "end": 26.02,
+     "score": 0.998
+    },
+    {
+     "word": "tranchées",
+     "start": 26.02,
+     "end": 26.4,
+     "score": 0.998
+    },
+    {
+     "word": "allemandes.",
+     "start": 26.4,
+     "end": 26.78,
+     "score": 0.993
+    }
+   ]
+  }
+ ],
+ "word_segments": [
+  {
+   "word": "Le",
+   "start": 0.58,
+   "end": 1.06,
+   "score": 0.995
+  },
+  {
+   "word": "lendemain",
+   "start": 1.06,
+   "end": 1.4,
+   "score": 0.999
+  },
+  {
+   "word": "matin,",
+   "start": 1.4,
+   "end": 1.62,
+   "score": 1.0
+  },
+  {
+   "word": "des",
+   "start": 2.16,
+   "end": 2.24,
+   "score": 0.999
+  },
+  {
+   "word": "hommes",
+   "start": 2.24,
+   "end": 2.4,
+   "score": 0.996
+  },
+  {
+   "word": "se",
+   "start": 2.4,
+   "end": 2.58,
+   "score": 1.0
+  },
+  {
+   "word": "risquent",
+   "start": 2.58,
+   "end": 2.84,
+   "score": 0.999
+  },
+  {
+   "word": "hors",
+   "start": 2.84,
+   "end": 3.08,
+   "score": 0.999
+  },
+  {
+   "word": "des",
+   "start": 3.08,
+   "end": 3.22,
+   "score": 0.999
+  },
+  {
+   "word": "tranchées,",
+   "start": 3.22,
+   "end": 3.62,
+   "score": 0.998
+  },
+  {
+   "word": "les",
+   "start": 3.82,
+   "end": 3.98,
+   "score": 0.998
+  },
+  {
+   "word": "mains",
+   "start": 3.98,
+   "end": 4.14,
+   "score": 1.0
+  },
+  {
+   "word": "levées",
+   "start": 4.14,
+   "end": 4.42,
+   "score": 0.999
+  },
+  {
+   "word": "et",
+   "start": 4.42,
+   "end": 4.54,
+   "score": 0.998
+  },
+  {
+   "word": "sans",
+   "start": 4.54,
+   "end": 4.68,
+   "score": 1.0
+  },
+  {
+   "word": "armes.",
+   "start": 4.68,
+   "end": 5.04,
+   "score": 0.832
+  },
+  {
+   "word": "Personne",
+   "start": 5.48,
+   "end": 5.96,
+   "score": 0.999
+  },
+  {
+   "word": "ne",
+   "start": 5.96,
+   "end": 6.14,
+   "score": 1.0
+  },
+  {
+   "word": "tire.",
+   "start": 6.14,
+   "end": 6.38,
+   "score": 0.998
+  },
+  {
+   "word": "Alors",
+   "start": 6.82,
+   "end": 7.26,
+   "score": 0.999
+  },
+  {
+   "word": "d",
+   "start": 7.26,
+   "end": 7.38,
+   "score": 0.891
+  },
+  {
+   "word": "'autre",
+   "start": 7.38,
+   "end": 7.48,
+   "score": 0.95
+  },
+  {
+   "word": "sorte,",
+   "start": 7.48,
+   "end": 7.86,
+   "score": 0.948
+  },
+  {
+   "word": "on",
+   "start": 8.06,
+   "end": 8.48,
+   "score": 1.0
+  },
+  {
+   "word": "se",
+   "start": 8.48,
+   "end": 8.6,
+   "score": 1.0
+  },
+  {
+   "word": "retrouve",
+   "start": 8.6,
+   "end": 8.86,
+   "score": 1.0
+  },
+  {
+   "word": "au",
+   "start": 8.86,
+   "end": 9.0,
+   "score": 1.0
+  },
+  {
+   "word": "milieu",
+   "start": 9.0,
+   "end": 9.18,
+   "score": 1.0
+  },
+  {
+   "word": "du",
+   "start": 9.18,
+   "end": 9.32,
+   "score": 0.987
+  },
+  {
+   "word": "No",
+   "start": 9.32,
+   "end": 9.42,
+   "score": 0.66
+  },
+  {
+   "word": "Man's",
+   "start": 9.42,
+   "end": 9.66,
+   "score": 0.953
+  },
+  {
+   "word": "Land,",
+   "start": 9.66,
+   "end": 9.84,
+   "score": 0.997
+  },
+  {
+   "word": "et",
+   "start": 10.04,
+   "end": 10.34,
+   "score": 1.0
+  },
+  {
+   "word": "on",
+   "start": 10.34,
+   "end": 10.46,
+   "score": 1.0
+  },
+  {
+   "word": "se",
+   "start": 10.46,
+   "end": 10.62,
+   "score": 1.0
+  },
+  {
+   "word": "rencontre.",
+   "start": 10.62,
+   "end": 11.1,
+   "score": 1.0
+  },
+  {
+   "word": "On",
+   "start": 11.46,
+   "end": 11.84,
+   "score": 1.0
+  },
+  {
+   "word": "échange",
+   "start": 11.84,
+   "end": 12.12,
+   "score": 1.0
+  },
+  {
+   "word": "des",
+   "start": 12.12,
+   "end": 12.24,
+   "score": 1.0
+  },
+  {
+   "word": "cigarettes,",
+   "start": 12.24,
+   "end": 12.58,
+   "score": 0.998
+  },
+  {
+   "word": "du",
+   "start": 12.86,
+   "end": 12.98,
+   "score": 1.0
+  },
+  {
+   "word": "chocolat,",
+   "start": 12.98,
+   "end": 13.4,
+   "score": 1.0
+  },
+  {
+   "word": "des",
+   "start": 13.82,
+   "end": 13.96,
+   "score": 1.0
+  },
+  {
+   "word": "boutons",
+   "start": 13.96,
+   "end": 14.24,
+   "score": 1.0
+  },
+  {
+   "word": "d",
+   "start": 14.24,
+   "end": 14.32,
+   "score": 1.0
+  },
+  {
+   "word": "'uniforme,",
+   "start": 14.32,
+   "end": 14.84,
+   "score": 0.975
+  },
+  {
+   "word": "des",
+   "start": 14.9,
+   "end": 14.96,
+   "score": 1.0
+  },
+  {
+   "word": "photos",
+   "start": 14.96,
+   "end": 15.2,
+   "score": 1.0
+  },
+  {
+   "word": "de",
+   "start": 15.2,
+   "end": 15.32,
+   "score": 1.0
+  },
+  {
+   "word": "famille.",
+   "start": 15.32,
+   "end": 15.6,
+   "score": 0.997
+  },
+  {
+   "word": "On",
+   "start": 16.08,
+   "end": 16.56,
+   "score": 1.0
+  },
+  {
+   "word": "enterre",
+   "start": 16.56,
+   "end": 16.86,
+   "score": 0.999
+  },
+  {
+   "word": "enfin",
+   "start": 16.86,
+   "end": 17.0,
+   "score": 1.0
+  },
+  {
+   "word": "les",
+   "start": 17.0,
+   "end": 17.16,
+   "score": 1.0
+  },
+  {
+   "word": "morts,",
+   "start": 17.16,
+   "end": 17.46,
+   "score": 0.999
+  },
+  {
+   "word": "côte",
+   "start": 17.68,
+   "end": 17.82,
+   "score": 1.0
+  },
+  {
+   "word": "à",
+   "start": 17.82,
+   "end": 17.9,
+   "score": 1.0
+  },
+  {
+   "word": "côte,",
+   "start": 17.9,
+   "end": 18.16,
+   "score": 1.0
+  },
+  {
+   "word": "et",
+   "start": 18.36,
+   "end": 18.7,
+   "score": 1.0
+  },
+  {
+   "word": "parfois",
+   "start": 18.7,
+   "end": 18.96,
+   "score": 1.0
+  },
+  {
+   "word": "en",
+   "start": 18.96,
+   "end": 19.12,
+   "score": 0.925
+  },
+  {
+   "word": "prient",
+   "start": 19.12,
+   "end": 19.28,
+   "score": 0.515
+  },
+  {
+   "word": "ensemble.",
+   "start": 19.28,
+   "end": 19.6,
+   "score": 1.0
+  },
+  {
+   "word": "On",
+   "start": 20.1,
+   "end": 20.58,
+   "score": 1.0
+  },
+  {
+   "word": "raconte",
+   "start": 20.58,
+   "end": 20.96,
+   "score": 1.0
+  },
+  {
+   "word": "qu",
+   "start": 20.96,
+   "end": 21.1,
+   "score": 1.0
+  },
+  {
+   "word": "'un",
+   "start": 21.1,
+   "end": 21.18,
+   "score": 1.0
+  },
+  {
+   "word": "ténor",
+   "start": 21.18,
+   "end": 21.44,
+   "score": 0.998
+  },
+  {
+   "word": "de",
+   "start": 21.44,
+   "end": 21.56,
+   "score": 1.0
+  },
+  {
+   "word": "l",
+   "start": 21.56,
+   "end": 21.64,
+   "score": 1.0
+  },
+  {
+   "word": "'Opéra",
+   "start": 21.64,
+   "end": 21.88,
+   "score": 0.904
+  },
+  {
+   "word": "de",
+   "start": 21.88,
+   "end": 21.98,
+   "score": 1.0
+  },
+  {
+   "word": "Berlin,",
+   "start": 21.98,
+   "end": 22.24,
+   "score": 1.0
+  },
+  {
+   "word": "Walter",
+   "start": 22.88,
+   "end": 23.16,
+   "score": 0.999
+  },
+  {
+   "word": "Kirchhoff,",
+   "start": 23.16,
+   "end": 23.8,
+   "score": 0.992
+  },
+  {
+   "word": "alors",
+   "start": 24.26,
+   "end": 24.48,
+   "score": 0.999
+  },
+  {
+   "word": "officier,",
+   "start": 24.48,
+   "end": 25.0,
+   "score": 0.999
+  },
+  {
+   "word": "est",
+   "start": 25.18,
+   "end": 25.28,
+   "score": 1.0
+  },
+  {
+   "word": "venu",
+   "start": 25.28,
+   "end": 25.5,
+   "score": 1.0
+  },
+  {
+   "word": "chanter",
+   "start": 25.5,
+   "end": 25.78,
+   "score": 0.999
+  },
+  {
+   "word": "dans",
+   "start": 25.78,
+   "end": 25.92,
+   "score": 1.0
+  },
+  {
+   "word": "les",
+   "start": 25.92,
+   "end": 26.02,
+   "score": 0.998
+  },
+  {
+   "word": "tranchées",
+   "start": 26.02,
+   "end": 26.4,
+   "score": 0.998
+  },
+  {
+   "word": "allemandes.",
+   "start": 26.4,
+   "end": 26.78,
+   "score": 0.993
+  }
+ ]
+}

@@ -1,0 +1,313 @@
+{
+ "segments": [
+  {
+   "start": 0.47999999999999876,
+   "end": 3.38,
+   "text": "Vers midi et demi, il donne l'ordre que personne n'attendait."
+  },
+  {
+   "start": 3.72,
+   "end": 5.06,
+   "text": "Toute la ligne attaque."
+  },
+  {
+   "start": 5.72,
+   "end": 6.96,
+   "text": "Morand descend du Sonnenberg."
+  },
+  {
+   "start": 7.46,
+   "end": 10.1,
+   "text": "Friand tourne par le nord, Gudin sort d'Asen-Ausen."
+  },
+  {
+   "start": 10.84,
+   "end": 15.1,
+   "text": "Devant cet assaut, les Prussiens sont persuadés d'avoir en face de Napoléon et toute son armée."
+  }
+ ],
+ "word_segments": [
+  {
+   "word": "Vers",
+   "start": 0.48,
+   "end": 0.92,
+   "score": 0.981
+  },
+  {
+   "word": "midi",
+   "start": 0.92,
+   "end": 1.2,
+   "score": 0.938
+  },
+  {
+   "word": "et",
+   "start": 1.2,
+   "end": 1.22,
+   "score": 0.987
+  },
+  {
+   "word": "demi,",
+   "start": 1.22,
+   "end": 1.38,
+   "score": 0.946
+  },
+  {
+   "word": "il",
+   "start": 1.86,
+   "end": 1.94,
+   "score": 0.813
+  },
+  {
+   "word": "donne",
+   "start": 1.94,
+   "end": 2.14,
+   "score": 0.999
+  },
+  {
+   "word": "l",
+   "start": 2.14,
+   "end": 2.28,
+   "score": 1.0
+  },
+  {
+   "word": "'ordre",
+   "start": 2.28,
+   "end": 2.44,
+   "score": 1.0
+  },
+  {
+   "word": "que",
+   "start": 2.44,
+   "end": 2.62,
+   "score": 0.997
+  },
+  {
+   "word": "personne",
+   "start": 2.62,
+   "end": 2.94,
+   "score": 0.998
+  },
+  {
+   "word": "n",
+   "start": 2.94,
+   "end": 3.06,
+   "score": 1.0
+  },
+  {
+   "word": "'attendait.",
+   "start": 3.06,
+   "end": 3.38,
+   "score": 1.0
+  },
+  {
+   "word": "Toute",
+   "start": 3.72,
+   "end": 4.16,
+   "score": 0.992
+  },
+  {
+   "word": "la",
+   "start": 4.16,
+   "end": 4.34,
+   "score": 0.999
+  },
+  {
+   "word": "ligne",
+   "start": 4.34,
+   "end": 4.58,
+   "score": 0.994
+  },
+  {
+   "word": "attaque.",
+   "start": 4.58,
+   "end": 5.06,
+   "score": 0.998
+  },
+  {
+   "word": "Morand",
+   "start": 5.72,
+   "end": 6.14,
+   "score": 0.753
+  },
+  {
+   "word": "descend",
+   "start": 6.14,
+   "end": 6.3,
+   "score": 0.997
+  },
+  {
+   "word": "du",
+   "start": 6.3,
+   "end": 6.48,
+   "score": 0.997
+  },
+  {
+   "word": "Sonnenberg.",
+   "start": 6.48,
+   "end": 6.96,
+   "score": 0.994
+  },
+  {
+   "word": "Friand",
+   "start": 7.46,
+   "end": 7.9,
+   "score": 0.89
+  },
+  {
+   "word": "tourne",
+   "start": 7.9,
+   "end": 8.12,
+   "score": 0.999
+  },
+  {
+   "word": "par",
+   "start": 8.12,
+   "end": 8.24,
+   "score": 1.0
+  },
+  {
+   "word": "le",
+   "start": 8.24,
+   "end": 8.38,
+   "score": 1.0
+  },
+  {
+   "word": "nord,",
+   "start": 8.38,
+   "end": 8.62,
+   "score": 0.994
+  },
+  {
+   "word": "Gudin",
+   "start": 8.9,
+   "end": 9.22,
+   "score": 0.901
+  },
+  {
+   "word": "sort",
+   "start": 9.22,
+   "end": 9.48,
+   "score": 0.996
+  },
+  {
+   "word": "d",
+   "start": 9.48,
+   "end": 9.58,
+   "score": 0.983
+  },
+  {
+   "word": "'Asen",
+   "start": 9.58,
+   "end": 9.8,
+   "score": 0.637
+  },
+  {
+   "word": "-Ausen.",
+   "start": 9.8,
+   "end": 10.1,
+   "score": 0.488
+  },
+  {
+   "word": "Devant",
+   "start": 10.84,
+   "end": 11.16,
+   "score": 0.998
+  },
+  {
+   "word": "cet",
+   "start": 11.16,
+   "end": 11.34,
+   "score": 0.996
+  },
+  {
+   "word": "assaut,",
+   "start": 11.34,
+   "end": 11.6,
+   "score": 0.991
+  },
+  {
+   "word": "les",
+   "start": 11.98,
+   "end": 12.1,
+   "score": 0.999
+  },
+  {
+   "word": "Prussiens",
+   "start": 12.1,
+   "end": 12.46,
+   "score": 0.975
+  },
+  {
+   "word": "sont",
+   "start": 12.46,
+   "end": 12.64,
+   "score": 1.0
+  },
+  {
+   "word": "persuadés",
+   "start": 12.64,
+   "end": 13.1,
+   "score": 1.0
+  },
+  {
+   "word": "d",
+   "start": 13.1,
+   "end": 13.18,
+   "score": 1.0
+  },
+  {
+   "word": "'avoir",
+   "start": 13.18,
+   "end": 13.34,
+   "score": 1.0
+  },
+  {
+   "word": "en",
+   "start": 13.34,
+   "end": 13.46,
+   "score": 1.0
+  },
+  {
+   "word": "face",
+   "start": 13.46,
+   "end": 13.64,
+   "score": 0.999
+  },
+  {
+   "word": "de",
+   "start": 13.64,
+   "end": 13.78,
+   "score": 0.994
+  },
+  {
+   "word": "Napoléon",
+   "start": 13.78,
+   "end": 14.34,
+   "score": 0.998
+  },
+  {
+   "word": "et",
+   "start": 14.34,
+   "end": 14.52,
+   "score": 0.999
+  },
+  {
+   "word": "toute",
+   "start": 14.52,
+   "end": 14.66,
+   "score": 0.999
+  },
+  {
+   "word": "son",
+   "start": 14.66,
+   "end": 14.82,
+   "score": 1.0
+  },
+  {
+   "word": "armée.",
+   "start": 14.82,
+   "end": 15.1,
+   "score": 1.0
+  }
+ ]
+}

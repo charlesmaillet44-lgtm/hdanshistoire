@@ -1,0 +1,1456 @@
+{
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 5.48,
+   "text": "En décembre 1915, Barthas est à Neuville-Saint-Vaste, près d'Ara, où il pleut depuis des jours.",
+   "words": [
+    {
+     "word": "En",
+     "start": 0.0,
+     "end": 0.72,
+     "score": 0.689
+    },
+    {
+     "word": "décembre",
+     "start": 0.72,
+     "end": 1.1,
+     "score": 1.0
+    },
+    {
+     "word": "1915,",
+     "start": 1.1,
+     "end": 1.82,
+     "score": 0.998
+    },
+    {
+     "word": "Barthas",
+     "start": 2.16,
+     "end": 2.46,
+     "score": 0.903
+    },
+    {
+     "word": "est",
+     "start": 2.46,
+     "end": 2.6,
+     "score": 0.999
+    },
+    {
+     "word": "à",
+     "start": 2.6,
+     "end": 2.7,
+     "score": 1.0
+    },
+    {
+     "word": "Neuville",
+     "start": 2.7,
+     "end": 2.96,
+     "score": 0.96
+    },
+    {
+     "word": "-Saint",
+     "start": 2.96,
+     "end": 3.18,
+     "score": 0.904
+    },
+    {
+     "word": "-Vaste,",
+     "start": 3.18,
+     "end": 3.44,
+     "score": 0.867
+    },
+    {
+     "word": "près",
+     "start": 3.54,
+     "end": 3.7,
+     "score": 0.999
+    },
+    {
+     "word": "d",
+     "start": 3.7,
+     "end": 3.78,
+     "score": 0.996
+    },
+    {
+     "word": "'Ara,",
+     "start": 3.78,
+     "end": 3.92,
+     "score": 0.798
+    },
+    {
+     "word": "où",
+     "start": 4.18,
+     "end": 4.48,
+     "score": 0.999
+    },
+    {
+     "word": "il",
+     "start": 4.48,
+     "end": 4.62,
+     "score": 1.0
+    },
+    {
+     "word": "pleut",
+     "start": 4.62,
+     "end": 4.82,
+     "score": 0.999
+    },
+    {
+     "word": "depuis",
+     "start": 4.82,
+     "end": 5.0,
+     "score": 1.0
+    },
+    {
+     "word": "des",
+     "start": 5.0,
+     "end": 5.18,
+     "score": 0.997
+    },
+    {
+     "word": "jours.",
+     "start": 5.18,
+     "end": 5.48,
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "start": 5.84,
+   "end": 7.48,
+   "text": "Les tranchées s'effondrent et se remplissent d'eau.",
+   "words": [
+    {
+     "word": "Les",
+     "start": 5.84,
+     "end": 6.1,
+     "score": 0.999
+    },
+    {
+     "word": "tranchées",
+     "start": 6.1,
+     "end": 6.42,
+     "score": 0.993
+    },
+    {
+     "word": "s",
+     "start": 6.42,
+     "end": 6.56,
+     "score": 1.0
+    },
+    {
+     "word": "'effondrent",
+     "start": 6.56,
+     "end": 6.84,
+     "score": 1.0
+    },
+    {
+     "word": "et",
+     "start": 6.84,
+     "end": 6.92,
+     "score": 1.0
+    },
+    {
+     "word": "se",
+     "start": 6.92,
+     "end": 7.04,
+     "score": 1.0
+    },
+    {
+     "word": "remplissent",
+     "start": 7.04,
+     "end": 7.32,
+     "score": 0.999
+    },
+    {
+     "word": "d",
+     "start": 7.32,
+     "end": 7.4,
+     "score": 1.0
+    },
+    {
+     "word": "'eau.",
+     "start": 7.4,
+     "end": 7.48,
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "start": 7.92,
+   "end": 11.36,
+   "text": "Pour ne pas se noyer, les hommes doivent monter sur les parapets à découvert.",
+   "words": [
+    {
+     "word": "Pour",
+     "start": 7.92,
+     "end": 8.24,
+     "score": 0.999
+    },
+    {
+     "word": "ne",
+     "start": 8.24,
+     "end": 8.34,
+     "score": 1.0
+    },
+    {
+     "word": "pas",
+     "start": 8.34,
+     "end": 8.46,
+     "score": 1.0
+    },
+    {
+     "word": "se",
+     "start": 8.46,
+     "end": 8.56,
+     "score": 1.0
+    },
+    {
+     "word": "noyer,",
+     "start": 8.56,
+     "end": 8.84,
+     "score": 1.0
+    },
+    {
+     "word": "les",
+     "start": 9.22,
+     "end": 9.38,
+     "score": 1.0
+    },
+    {
+     "word": "hommes",
+     "start": 9.38,
+     "end": 9.56,
+     "score": 1.0
+    },
+    {
+     "word": "doivent",
+     "start": 9.56,
+     "end": 9.76,
+     "score": 1.0
+    },
+    {
+     "word": "monter",
+     "start": 9.76,
+     "end": 10.06,
+     "score": 1.0
+    },
+    {
+     "word": "sur",
+     "start": 10.06,
+     "end": 10.24,
+     "score": 1.0
+    },
+    {
+     "word": "les",
+     "start": 10.24,
+     "end": 10.36,
+     "score": 1.0
+    },
+    {
+     "word": "parapets",
+     "start": 10.36,
+     "end": 10.82,
+     "score": 0.99
+    },
+    {
+     "word": "à",
+     "start": 10.82,
+     "end": 10.94,
+     "score": 0.902
+    },
+    {
+     "word": "découvert.",
+     "start": 10.94,
+     "end": 11.36,
+     "score": 0.983
+    }
+   ]
+  },
+  {
+   "start": 11.88,
+   "end": 14.6,
+   "text": "En face, les Allemands font exactement la même chose.",
+   "words": [
+    {
+     "word": "En",
+     "start": 11.88,
+     "end": 12.3,
+     "score": 1.0
+    },
+    {
+     "word": "face,",
+     "start": 12.3,
+     "end": 12.56,
+     "score": 0.999
+    },
+    {
+     "word": "les",
+     "start": 12.78,
+     "end": 13.06,
+     "score": 1.0
+    },
+    {
+     "word": "Allemands",
+     "start": 13.06,
+     "end": 13.3,
+     "score": 0.971
+    },
+    {
+     "word": "font",
+     "start": 13.3,
+     "end": 13.5,
+     "score": 0.999
+    },
+    {
+     "word": "exactement",
+     "start": 13.5,
+     "end": 14.04,
+     "score": 1.0
+    },
+    {
+     "word": "la",
+     "start": 14.04,
+     "end": 14.2,
+     "score": 1.0
+    },
+    {
+     "word": "même",
+     "start": 14.2,
+     "end": 14.32,
+     "score": 1.0
+    },
+    {
+     "word": "chose.",
+     "start": 14.32,
+     "end": 14.6,
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "start": 15.34,
+   "end": 19.7,
+   "text": "Alors, entre le 10 et 13 décembre, il se passe ce que Barthas raconte dans son cahier.",
+   "words": [
+    {
+     "word": "Alors,",
+     "start": 15.34,
+     "end": 15.68,
+     "score": 0.999
+    },
+    {
+     "word": "entre",
+     "start": 15.94,
+     "end": 16.12,
+     "score": 1.0
+    },
+    {
+     "word": "le",
+     "start": 16.12,
+     "end": 16.3,
+     "score": 1.0
+    },
+    {
+     "word": "10",
+     "start": 16.3,
+     "end": 16.44,
+     "score": 0.999
+    },
+    {
+     "word": "et",
+     "start": 16.44,
+     "end": 16.58,
+     "score": 1.0
+    },
+    {
+     "word": "13",
+     "start": 16.58,
+     "end": 16.84,
+     "score": 0.809
+    },
+    {
+     "word": "décembre,",
+     "start": 16.84,
+     "end": 17.32,
+     "score": 0.999
+    },
+    {
+     "word": "il",
+     "start": 17.7,
+     "end": 17.88,
+     "score": 1.0
+    },
+    {
+     "word": "se",
+     "start": 17.88,
+     "end": 18.0,
+     "score": 0.999
+    },
+    {
+     "word": "passe",
+     "start": 18.0,
+     "end": 18.16,
+     "score": 0.999
+    },
+    {
+     "word": "ce",
+     "start": 18.16,
+     "end": 18.32,
+     "score": 0.999
+    },
+    {
+     "word": "que",
+     "start": 18.32,
+     "end": 18.42,
+     "score": 1.0
+    },
+    {
+     "word": "Barthas",
+     "start": 18.42,
+     "end": 18.76,
+     "score": 1.0
+    },
+    {
+     "word": "raconte",
+     "start": 18.76,
+     "end": 19.1,
+     "score": 0.999
+    },
+    {
+     "word": "dans",
+     "start": 19.1,
+     "end": 19.2,
+     "score": 1.0
+    },
+    {
+     "word": "son",
+     "start": 19.2,
+     "end": 19.36,
+     "score": 1.0
+    },
+    {
+     "word": "cahier.",
+     "start": 19.36,
+     "end": 19.7,
+     "score": 0.999
+    }
+   ]
+  },
+  {
+   "start": 20.540000000000003,
+   "end": 24.26,
+   "text": "Français et Allemands se regardèrent, virent qu'ils étaient des hommes tout pareils.",
+   "words": [
+    {
+     "word": "Français",
+     "start": 20.54,
+     "end": 20.98,
+     "score": 0.671
+    },
+    {
+     "word": "et",
+     "start": 20.98,
+     "end": 21.18,
+     "score": 1.0
+    },
+    {
+     "word": "Allemands",
+     "start": 21.18,
+     "end": 21.44,
+     "score": 0.996
+    },
+    {
+     "word": "se",
+     "start": 21.44,
+     "end": 21.6,
+     "score": 1.0
+    },
+    {
+     "word": "regardèrent,",
+     "start": 21.6,
+     "end": 22.16,
+     "score": 1.0
+    },
+    {
+     "word": "virent",
+     "start": 22.66,
+     "end": 22.82,
+     "score": 0.998
+    },
+    {
+     "word": "qu",
+     "start": 22.82,
+     "end": 22.92,
+     "score": 1.0
+    },
+    {
+     "word": "'ils",
+     "start": 22.92,
+     "end": 23.02,
+     "score": 1.0
+    },
+    {
+     "word": "étaient",
+     "start": 23.02,
+     "end": 23.2,
+     "score": 0.999
+    },
+    {
+     "word": "des",
+     "start": 23.2,
+     "end": 23.38,
+     "score": 1.0
+    },
+    {
+     "word": "hommes",
+     "start": 23.38,
+     "end": 23.6,
+     "score": 1.0
+    },
+    {
+     "word": "tout",
+     "start": 23.6,
+     "end": 23.8,
+     "score": 0.976
+    },
+    {
+     "word": "pareils.",
+     "start": 23.8,
+     "end": 24.26,
+     "score": 0.977
+    }
+   ]
+  },
+  {
+   "start": 25.28,
+   "end": 28.86,
+   "text": "Personne ne tire. On se sourit, on se parle et des mains se tendent.",
+   "words": [
+    {
+     "word": "Personne",
+     "start": 25.28,
+     "end": 25.72,
+     "score": 0.947
+    },
+    {
+     "word": "ne",
+     "start": 25.72,
+     "end": 25.86,
+     "score": 1.0
+    },
+    {
+     "word": "tire.",
+     "start": 25.86,
+     "end": 26.04,
+     "score": 0.998
+    },
+    {
+     "word": "On",
+     "start": 26.3,
+     "end": 26.66,
+     "score": 0.999
+    },
+    {
+     "word": "se",
+     "start": 26.66,
+     "end": 26.82,
+     "score": 1.0
+    },
+    {
+     "word": "sourit,",
+     "start": 26.82,
+     "end": 27.12,
+     "score": 0.993
+    },
+    {
+     "word": "on",
+     "start": 27.2,
+     "end": 27.26,
+     "score": 1.0
+    },
+    {
+     "word": "se",
+     "start": 27.26,
+     "end": 27.44,
+     "score": 1.0
+    },
+    {
+     "word": "parle",
+     "start": 27.44,
+     "end": 27.7,
+     "score": 1.0
+    },
+    {
+     "word": "et",
+     "start": 27.7,
+     "end": 28.08,
+     "score": 0.641
+    },
+    {
+     "word": "des",
+     "start": 28.08,
+     "end": 28.22,
+     "score": 0.993
+    },
+    {
+     "word": "mains",
+     "start": 28.22,
+     "end": 28.32,
+     "score": 1.0
+    },
+    {
+     "word": "se",
+     "start": 28.32,
+     "end": 28.52,
+     "score": 1.0
+    },
+    {
+     "word": "tendent.",
+     "start": 28.52,
+     "end": 28.86,
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "start": 28.86,
+   "end": 30.94,
+   "text": "On échange du pain contre du tabac.",
+   "words": [
+    {
+     "word": "On",
+     "start": 28.86,
+     "end": 29.56,
+     "score": 0.77
+    },
+    {
+     "word": "échange",
+     "start": 29.56,
+     "end": 29.9,
+     "score": 0.999
+    },
+    {
+     "word": "du",
+     "start": 29.9,
+     "end": 30.0,
+     "score": 1.0
+    },
+    {
+     "word": "pain",
+     "start": 30.0,
+     "end": 30.18,
+     "score": 0.999
+    },
+    {
+     "word": "contre",
+     "start": 30.18,
+     "end": 30.44,
+     "score": 0.999
+    },
+    {
+     "word": "du",
+     "start": 30.44,
+     "end": 30.6,
+     "score": 1.0
+    },
+    {
+     "word": "tabac.",
+     "start": 30.6,
+     "end": 30.94,
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "start": 31.14,
+   "end": 32.36,
+   "text": "Et Barthas a ce regret.",
+   "words": [
+    {
+     "word": "Et",
+     "start": 31.14,
+     "end": 31.54,
+     "score": 0.943
+    },
+    {
+     "word": "Barthas",
+     "start": 31.54,
+     "end": 31.9,
+     "score": 0.855
+    },
+    {
+     "word": "a",
+     "start": 31.9,
+     "end": 31.98,
+     "score": 0.947
+    },
+    {
+     "word": "ce",
+     "start": 31.98,
+     "end": 32.08,
+     "score": 0.991
+    },
+    {
+     "word": "regret.",
+     "start": 32.08,
+     "end": 32.36,
+     "score": 0.999
+    }
+   ]
+  },
+  {
+   "start": 32.72,
+   "end": 35.1,
+   "text": "Ah, si l'on avait parlé la même langue.",
+   "words": [
+    {
+     "word": "Ah,",
+     "start": 32.72,
+     "end": 33.18,
+     "score": 0.96
+    },
+    {
+     "word": "si",
+     "start": 33.46,
+     "end": 33.56,
+     "score": 0.935
+    },
+    {
+     "word": "l",
+     "start": 33.56,
+     "end": 33.66,
+     "score": 0.996
+    },
+    {
+     "word": "'on",
+     "start": 33.66,
+     "end": 33.72,
+     "score": 1.0
+    },
+    {
+     "word": "avait",
+     "start": 33.72,
+     "end": 33.9,
+     "score": 0.993
+    },
+    {
+     "word": "parlé",
+     "start": 33.9,
+     "end": 34.28,
+     "score": 1.0
+    },
+    {
+     "word": "la",
+     "start": 34.28,
+     "end": 34.68,
+     "score": 0.999
+    },
+    {
+     "word": "même",
+     "start": 34.68,
+     "end": 34.84,
+     "score": 1.0
+    },
+    {
+     "word": "langue.",
+     "start": 34.84,
+     "end": 35.1,
+     "score": 1.0
+    }
+   ]
+  }
+ ],
+ "word_segments": [
+  {
+   "word": "En",
+   "start": 0.0,
+   "end": 0.72,
+   "score": 0.689
+  },
+  {
+   "word": "décembre",
+   "start": 0.72,
+   "end": 1.1,
+   "score": 1.0
+  },
+  {
+   "word": "1915,",
+   "start": 1.1,
+   "end": 1.82,
+   "score": 0.998
+  },
+  {
+   "word": "Barthas",
+   "start": 2.16,
+   "end": 2.46,
+   "score": 0.903
+  },
+  {
+   "word": "est",
+   "start": 2.46,
+   "end": 2.6,
+   "score": 0.999
+  },
+  {
+   "word": "à",
+   "start": 2.6,
+   "end": 2.7,
+   "score": 1.0
+  },
+  {
+   "word": "Neuville",
+   "start": 2.7,
+   "end": 2.96,
+   "score": 0.96
+  },
+  {
+   "word": "-Saint",
+   "start": 2.96,
+   "end": 3.18,
+   "score": 0.904
+  },
+  {
+   "word": "-Vaste,",
+   "start": 3.18,
+   "end": 3.44,
+   "score": 0.867
+  },
+  {
+   "word": "près",
+   "start": 3.54,
+   "end": 3.7,
+   "score": 0.999
+  },
+  {
+   "word": "d",
+   "start": 3.7,
+   "end": 3.78,
+   "score": 0.996
+  },
+  {
+   "word": "'Ara,",
+   "start": 3.78,
+   "end": 3.92,
+   "score": 0.798
+  },
+  {
+   "word": "où",
+   "start": 4.18,
+   "end": 4.48,
+   "score": 0.999
+  },
+  {
+   "word": "il",
+   "start": 4.48,
+   "end": 4.62,
+   "score": 1.0
+  },
+  {
+   "word": "pleut",
+   "start": 4.62,
+   "end": 4.82,
+   "score": 0.999
+  },
+  {
+   "word": "depuis",
+   "start": 4.82,
+   "end": 5.0,
+   "score": 1.0
+  },
+  {
+   "word": "des",
+   "start": 5.0,
+   "end": 5.18,
+   "score": 0.997
+  },
+  {
+   "word": "jours.",
+   "start": 5.18,
+   "end": 5.48,
+   "score": 1.0
+  },
+  {
+   "word": "Les",
+   "start": 5.84,
+   "end": 6.1,
+   "score": 0.999
+  },
+  {
+   "word": "tranchées",
+   "start": 6.1,
+   "end": 6.42,
+   "score": 0.993
+  },
+  {
+   "word": "s",
+   "start": 6.42,
+   "end": 6.56,
+   "score": 1.0
+  },
+  {
+   "word": "'effondrent",
+   "start": 6.56,
+   "end": 6.84,
+   "score": 1.0
+  },
+  {
+   "word": "et",
+   "start": 6.84,
+   "end": 6.92,
+   "score": 1.0
+  },
+  {
+   "word": "se",
+   "start": 6.92,
+   "end": 7.04,
+   "score": 1.0
+  },
+  {
+   "word": "remplissent",
+   "start": 7.04,
+   "end": 7.32,
+   "score": 0.999
+  },
+  {
+   "word": "d",
+   "start": 7.32,
+   "end": 7.4,
+   "score": 1.0
+  },
+  {
+   "word": "'eau.",
+   "start": 7.4,
+   "end": 7.48,
+   "score": 1.0
+  },
+  {
+   "word": "Pour",
+   "start": 7.92,
+   "end": 8.24,
+   "score": 0.999
+  },
+  {
+   "word": "ne",
+   "start": 8.24,
+   "end": 8.34,
+   "score": 1.0
+  },
+  {
+   "word": "pas",
+   "start": 8.34,
+   "end": 8.46,
+   "score": 1.0
+  },
+  {
+   "word": "se",
+   "start": 8.46,
+   "end": 8.56,
+   "score": 1.0
+  },
+  {
+   "word": "noyer,",
+   "start": 8.56,
+   "end": 8.84,
+   "score": 1.0
+  },
+  {
+   "word": "les",
+   "start": 9.22,
+   "end": 9.38,
+   "score": 1.0
+  },
+  {
+   "word": "hommes",
+   "start": 9.38,
+   "end": 9.56,
+   "score": 1.0
+  },
+  {
+   "word": "doivent",
+   "start": 9.56,
+   "end": 9.76,
+   "score": 1.0
+  },
+  {
+   "word": "monter",
+   "start": 9.76,
+   "end": 10.06,
+   "score": 1.0
+  },
+  {
+   "word": "sur",
+   "start": 10.06,
+   "end": 10.24,
+   "score": 1.0
+  },
+  {
+   "word": "les",
+   "start": 10.24,
+   "end": 10.36,
+   "score": 1.0
+  },
+  {
+   "word": "parapets",
+   "start": 10.36,
+   "end": 10.82,
+   "score": 0.99
+  },
+  {
+   "word": "à",
+   "start": 10.82,
+   "end": 10.94,
+   "score": 0.902
+  },
+  {
+   "word": "découvert.",
+   "start": 10.94,
+   "end": 11.36,
+   "score": 0.983
+  },
+  {
+   "word": "En",
+   "start": 11.88,
+   "end": 12.3,
+   "score": 1.0
+  },
+  {
+   "word": "face,",
+   "start": 12.3,
+   "end": 12.56,
+   "score": 0.999
+  },
+  {
+   "word": "les",
+   "start": 12.78,
+   "end": 13.06,
+   "score": 1.0
+  },
+  {
+   "word": "Allemands",
+   "start": 13.06,
+   "end": 13.3,
+   "score": 0.971
+  },
+  {
+   "word": "font",
+   "start": 13.3,
+   "end": 13.5,
+   "score": 0.999
+  },
+  {
+   "word": "exactement",
+   "start": 13.5,
+   "end": 14.04,
+   "score": 1.0
+  },
+  {
+   "word": "la",
+   "start": 14.04,
+   "end": 14.2,
+   "score": 1.0
+  },
+  {
+   "word": "même",
+   "start": 14.2,
+   "end": 14.32,
+   "score": 1.0
+  },
+  {
+   "word": "chose.",
+   "start": 14.32,
+   "end": 14.6,
+   "score": 1.0
+  },
+  {
+   "word": "Alors,",
+   "start": 15.34,
+   "end": 15.68,
+   "score": 0.999
+  },
+  {
+   "word": "entre",
+   "start": 15.94,
+   "end": 16.12,
+   "score": 1.0
+  },
+  {
+   "word": "le",
+   "start": 16.12,
+   "end": 16.3,
+   "score": 1.0
+  },
+  {
+   "word": "10",
+   "start": 16.3,
+   "end": 16.44,
+   "score": 0.999
+  },
+  {
+   "word": "et",
+   "start": 16.44,
+   "end": 16.58,
+   "score": 1.0
+  },
+  {
+   "word": "13",
+   "start": 16.58,
+   "end": 16.84,
+   "score": 0.809
+  },
+  {
+   "word": "décembre,",
+   "start": 16.84,
+   "end": 17.32,
+   "score": 0.999
+  },
+  {
+   "word": "il",
+   "start": 17.7,
+   "end": 17.88,
+   "score": 1.0
+  },
+  {
+   "word": "se",
+   "start": 17.88,
+   "end": 18.0,
+   "score": 0.999
+  },
+  {
+   "word": "passe",
+   "start": 18.0,
+   "end": 18.16,
+   "score": 0.999
+  },
+  {
+   "word": "ce",
+   "start": 18.16,
+   "end": 18.32,
+   "score": 0.999
+  },
+  {
+   "word": "que",
+   "start": 18.32,
+   "end": 18.42,
+   "score": 1.0
+  },
+  {
+   "word": "Barthas",
+   "start": 18.42,
+   "end": 18.76,
+   "score": 1.0
+  },
+  {
+   "word": "raconte",
+   "start": 18.76,
+   "end": 19.1,
+   "score": 0.999
+  },
+  {
+   "word": "dans",
+   "start": 19.1,
+   "end": 19.2,
+   "score": 1.0
+  },
+  {
+   "word": "son",
+   "start": 19.2,
+   "end": 19.36,
+   "score": 1.0
+  },
+  {
+   "word": "cahier.",
+   "start": 19.36,
+   "end": 19.7,
+   "score": 0.999
+  },
+  {
+   "word": "Français",
+   "start": 20.54,
+   "end": 20.98,
+   "score": 0.671
+  },
+  {
+   "word": "et",
+   "start": 20.98,
+   "end": 21.18,
+   "score": 1.0
+  },
+  {
+   "word": "Allemands",
+   "start": 21.18,
+   "end": 21.44,
+   "score": 0.996
+  },
+  {
+   "word": "se",
+   "start": 21.44,
+   "end": 21.6,
+   "score": 1.0
+  },
+  {
+   "word": "regardèrent,",
+   "start": 21.6,
+   "end": 22.16,
+   "score": 1.0
+  },
+  {
+   "word": "virent",
+   "start": 22.66,
+   "end": 22.82,
+   "score": 0.998
+  },
+  {
+   "word": "qu",
+   "start": 22.82,
+   "end": 22.92,
+   "score": 1.0
+  },
+  {
+   "word": "'ils",
+   "start": 22.92,
+   "end": 23.02,
+   "score": 1.0
+  },
+  {
+   "word": "étaient",
+   "start": 23.02,
+   "end": 23.2,
+   "score": 0.999
+  },
+  {
+   "word": "des",
+   "start": 23.2,
+   "end": 23.38,
+   "score": 1.0
+  },
+  {
+   "word": "hommes",
+   "start": 23.38,
+   "end": 23.6,
+   "score": 1.0
+  },
+  {
+   "word": "tout",
+   "start": 23.6,
+   "end": 23.8,
+   "score": 0.976
+  },
+  {
+   "word": "pareils.",
+   "start": 23.8,
+   "end": 24.26,
+   "score": 0.977
+  },
+  {
+   "word": "Personne",
+   "start": 25.28,
+   "end": 25.72,
+   "score": 0.947
+  },
+  {
+   "word": "ne",
+   "start": 25.72,
+   "end": 25.86,
+   "score": 1.0
+  },
+  {
+   "word": "tire.",
+   "start": 25.86,
+   "end": 26.04,
+   "score": 0.998
+  },
+  {
+   "word": "On",
+   "start": 26.3,
+   "end": 26.66,
+   "score": 0.999
+  },
+  {
+   "word": "se",
+   "start": 26.66,
+   "end": 26.82,
+   "score": 1.0
+  },
+  {
+   "word": "sourit,",
+   "start": 26.82,
+   "end": 27.12,
+   "score": 0.993
+  },
+  {
+   "word": "on",
+   "start": 27.2,
+   "end": 27.26,
+   "score": 1.0
+  },
+  {
+   "word": "se",
+   "start": 27.26,
+   "end": 27.44,
+   "score": 1.0
+  },
+  {
+   "word": "parle",
+   "start": 27.44,
+   "end": 27.7,
+   "score": 1.0
+  },
+  {
+   "word": "et",
+   "start": 27.7,
+   "end": 28.08,
+   "score": 0.641
+  },
+  {
+   "word": "des",
+   "start": 28.08,
+   "end": 28.22,
+   "score": 0.993
+  },
+  {
+   "word": "mains",
+   "start": 28.22,
+   "end": 28.32,
+   "score": 1.0
+  },
+  {
+   "word": "se",
+   "start": 28.32,
+   "end": 28.52,
+   "score": 1.0
+  },
+  {
+   "word": "tendent.",
+   "start": 28.52,
+   "end": 28.86,
+   "score": 1.0
+  },
+  {
+   "word": "On",
+   "start": 28.86,
+   "end": 29.56,
+   "score": 0.77
+  },
+  {
+   "word": "échange",
+   "start": 29.56,
+   "end": 29.9,
+   "score": 0.999
+  },
+  {
+   "word": "du",
+   "start": 29.9,
+   "end": 30.0,
+   "score": 1.0
+  },
+  {
+   "word": "pain",
+   "start": 30.0,
+   "end": 30.18,
+   "score": 0.999
+  },
+  {
+   "word": "contre",
+   "start": 30.18,
+   "end": 30.44,
+   "score": 0.999
+  },
+  {
+   "word": "du",
+   "start": 30.44,
+   "end": 30.6,
+   "score": 1.0
+  },
+  {
+   "word": "tabac.",
+   "start": 30.6,
+   "end": 30.94,
+   "score": 1.0
+  },
+  {
+   "word": "Et",
+   "start": 31.14,
+   "end": 31.54,
+   "score": 0.943
+  },
+  {
+   "word": "Barthas",
+   "start": 31.54,
+   "end": 31.9,
+   "score": 0.855
+  },
+  {
+   "word": "a",
+   "start": 31.9,
+   "end": 31.98,
+   "score": 0.947
+  },
+  {
+   "word": "ce",
+   "start": 31.98,
+   "end": 32.08,
+   "score": 0.991
+  },
+  {
+   "word": "regret.",
+   "start": 32.08,
+   "end": 32.36,
+   "score": 0.999
+  },
+  {
+   "word": "Ah,",
+   "start": 32.72,
+   "end": 33.18,
+   "score": 0.96
+  },
+  {
+   "word": "si",
+   "start": 33.46,
+   "end": 33.56,
+   "score": 0.935
+  },
+  {
+   "word": "l",
+   "start": 33.56,
+   "end": 33.66,
+   "score": 0.996
+  },
+  {
+   "word": "'on",
+   "start": 33.66,
+   "end": 33.72,
+   "score": 1.0
+  },
+  {
+   "word": "avait",
+   "start": 33.72,
+   "end": 33.9,
+   "score": 0.993
+  },
+  {
+   "word": "parlé",
+   "start": 33.9,
+   "end": 34.28,
+   "score": 1.0
+  },
+  {
+   "word": "la",
+   "start": 34.28,
+   "end": 34.68,
+   "score": 0.999
+  },
+  {
+   "word": "même",
+   "start": 34.68,
+   "end": 34.84,
+   "score": 1.0
+  },
+  {
+   "word": "langue.",
+   "start": 34.84,
+   "end": 35.1,
+   "score": 1.0
+  }
+ ]
+}

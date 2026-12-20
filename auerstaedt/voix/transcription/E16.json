@@ -1,0 +1,564 @@
+{
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 3.38,
+   "text": "Ce soir-là, Napoléon croit encore que la grande victoire est la sienne."
+  },
+  {
+   "start": 3.66,
+   "end": 6.92,
+   "text": "Il lui faut une nuit pour comprendre ce qui s'est passé à Auerstadt."
+  },
+  {
+   "start": 7.4,
+   "end": 11.96,
+   "text": "Le lendemain, son bulletin, lu devant toute la grande armée, rend hommage au maréchal."
+  },
+  {
+   "start": 12.46,
+   "end": 16.06,
+   "text": "Sur notre droite, le corps du maréchal Davout faisait des prodiges."
+  },
+  {
+   "start": 16.44,
+   "end": 21.5,
+   "text": "Non seulement il contint, mais mena battant, pendant plus de trois lieux, le gros des troupes ennemies."
+  },
+  {
+   "start": 21.78,
+   "end": 28.12,
+   "text": "Ce maréchal a déployé une bravoure distinguée et la fermeté de caractère, première qualité d'un homme de guerre."
+  }
+ ],
+ "word_segments": [
+  {
+   "word": "Ce",
+   "start": 0.0,
+   "end": 0.92,
+   "score": 0.998
+  },
+  {
+   "word": "soir",
+   "start": 0.92,
+   "end": 1.1,
+   "score": 1.0
+  },
+  {
+   "word": "-là,",
+   "start": 1.1,
+   "end": 1.22,
+   "score": 0.999
+  },
+  {
+   "word": "Napoléon",
+   "start": 1.32,
+   "end": 1.68,
+   "score": 0.999
+  },
+  {
+   "word": "croit",
+   "start": 1.68,
+   "end": 1.88,
+   "score": 0.997
+  },
+  {
+   "word": "encore",
+   "start": 1.88,
+   "end": 2.06,
+   "score": 0.985
+  },
+  {
+   "word": "que",
+   "start": 2.06,
+   "end": 2.22,
+   "score": 1.0
+  },
+  {
+   "word": "la",
+   "start": 2.22,
+   "end": 2.34,
+   "score": 1.0
+  },
+  {
+   "word": "grande",
+   "start": 2.34,
+   "end": 2.56,
+   "score": 1.0
+  },
+  {
+   "word": "victoire",
+   "start": 2.56,
+   "end": 2.92,
+   "score": 1.0
+  },
+  {
+   "word": "est",
+   "start": 2.92,
+   "end": 3.02,
+   "score": 1.0
+  },
+  {
+   "word": "la",
+   "start": 3.02,
+   "end": 3.12,
+   "score": 1.0
+  },
+  {
+   "word": "sienne.",
+   "start": 3.12,
+   "end": 3.38,
+   "score": 0.999
+  },
+  {
+   "word": "Il",
+   "start": 3.66,
+   "end": 4.1,
+   "score": 0.999
+  },
+  {
+   "word": "lui",
+   "start": 4.1,
+   "end": 4.2,
+   "score": 1.0
+  },
+  {
+   "word": "faut",
+   "start": 4.2,
+   "end": 4.32,
+   "score": 0.999
+  },
+  {
+   "word": "une",
+   "start": 4.32,
+   "end": 4.46,
+   "score": 1.0
+  },
+  {
+   "word": "nuit",
+   "start": 4.46,
+   "end": 4.64,
+   "score": 1.0
+  },
+  {
+   "word": "pour",
+   "start": 4.64,
+   "end": 4.84,
+   "score": 1.0
+  },
+  {
+   "word": "comprendre",
+   "start": 4.84,
+   "end": 5.24,
+   "score": 1.0
+  },
+  {
+   "word": "ce",
+   "start": 5.24,
+   "end": 5.58,
+   "score": 1.0
+  },
+  {
+   "word": "qui",
+   "start": 5.58,
+   "end": 5.7,
+   "score": 0.998
+  },
+  {
+   "word": "s",
+   "start": 5.7,
+   "end": 5.82,
+   "score": 1.0
+  },
+  {
+   "word": "'est",
+   "start": 5.82,
+   "end": 5.86,
+   "score": 1.0
+  },
+  {
+   "word": "passé",
+   "start": 5.86,
+   "end": 6.12,
+   "score": 1.0
+  },
+  {
+   "word": "à",
+   "start": 6.12,
+   "end": 6.4,
+   "score": 1.0
+  },
+  {
+   "word": "Auerstadt.",
+   "start": 6.4,
+   "end": 6.92,
+   "score": 0.808
+  },
+  {
+   "word": "Le",
+   "start": 7.4,
+   "end": 7.92,
+   "score": 1.0
+  },
+  {
+   "word": "lendemain,",
+   "start": 7.92,
+   "end": 8.26,
+   "score": 1.0
+  },
+  {
+   "word": "son",
+   "start": 8.64,
+   "end": 8.8,
+   "score": 1.0
+  },
+  {
+   "word": "bulletin,",
+   "start": 8.8,
+   "end": 9.18,
+   "score": 1.0
+  },
+  {
+   "word": "lu",
+   "start": 9.26,
+   "end": 9.42,
+   "score": 0.983
+  },
+  {
+   "word": "devant",
+   "start": 9.42,
+   "end": 9.64,
+   "score": 1.0
+  },
+  {
+   "word": "toute",
+   "start": 9.64,
+   "end": 9.82,
+   "score": 1.0
+  },
+  {
+   "word": "la",
+   "start": 9.82,
+   "end": 9.94,
+   "score": 1.0
+  },
+  {
+   "word": "grande",
+   "start": 9.94,
+   "end": 10.12,
+   "score": 0.963
+  },
+  {
+   "word": "armée,",
+   "start": 10.12,
+   "end": 10.42,
+   "score": 1.0
+  },
+  {
+   "word": "rend",
+   "start": 10.9,
+   "end": 11.06,
+   "score": 1.0
+  },
+  {
+   "word": "hommage",
+   "start": 11.06,
+   "end": 11.42,
+   "score": 1.0
+  },
+  {
+   "word": "au",
+   "start": 11.42,
+   "end": 11.52,
+   "score": 0.994
+  },
+  {
+   "word": "maréchal.",
+   "start": 11.52,
+   "end": 11.96,
+   "score": 0.99
+  },
+  {
+   "word": "Sur",
+   "start": 12.46,
+   "end": 12.98,
+   "score": 0.998
+  },
+  {
+   "word": "notre",
+   "start": 12.98,
+   "end": 13.2,
+   "score": 0.998
+  },
+  {
+   "word": "droite,",
+   "start": 13.2,
+   "end": 13.56,
+   "score": 1.0
+  },
+  {
+   "word": "le",
+   "start": 13.88,
+   "end": 14.04,
+   "score": 1.0
+  },
+  {
+   "word": "corps",
+   "start": 14.04,
+   "end": 14.3,
+   "score": 1.0
+  },
+  {
+   "word": "du",
+   "start": 14.3,
+   "end": 14.44,
+   "score": 1.0
+  },
+  {
+   "word": "maréchal",
+   "start": 14.44,
+   "end": 14.84,
+   "score": 0.999
+  },
+  {
+   "word": "Davout",
+   "start": 14.84,
+   "end": 15.1,
+   "score": 0.896
+  },
+  {
+   "word": "faisait",
+   "start": 15.1,
+   "end": 15.38,
+   "score": 0.999
+  },
+  {
+   "word": "des",
+   "start": 15.38,
+   "end": 15.56,
+   "score": 1.0
+  },
+  {
+   "word": "prodiges.",
+   "start": 15.56,
+   "end": 16.06,
+   "score": 0.998
+  },
+  {
+   "word": "Non",
+   "start": 16.44,
+   "end": 16.86,
+   "score": 1.0
+  },
+  {
+   "word": "seulement",
+   "start": 16.86,
+   "end": 17.2,
+   "score": 1.0
+  },
+  {
+   "word": "il",
+   "start": 17.2,
+   "end": 17.54,
+   "score": 0.95
+  },
+  {
+   "word": "contint,",
+   "start": 17.54,
+   "end": 18.0,
+   "score": 0.681
+  },
+  {
+   "word": "mais",
+   "start": 18.2,
+   "end": 18.22,
+   "score": 0.999
+  },
+  {
+   "word": "mena",
+   "start": 18.22,
+   "end": 18.48,
+   "score": 0.994
+  },
+  {
+   "word": "battant,",
+   "start": 18.48,
+   "end": 18.9,
+   "score": 0.985
+  },
+  {
+   "word": "pendant",
+   "start": 19.06,
+   "end": 19.42,
+   "score": 1.0
+  },
+  {
+   "word": "plus",
+   "start": 19.42,
+   "end": 19.66,
+   "score": 1.0
+  },
+  {
+   "word": "de",
+   "start": 19.66,
+   "end": 19.8,
+   "score": 1.0
+  },
+  {
+   "word": "trois",
+   "start": 19.8,
+   "end": 20.04,
+   "score": 0.995
+  },
+  {
+   "word": "lieux,",
+   "start": 20.04,
+   "end": 20.32,
+   "score": 0.948
+  },
+  {
+   "word": "le",
+   "start": 20.4,
+   "end": 20.52,
+   "score": 1.0
+  },
+  {
+   "word": "gros",
+   "start": 20.52,
+   "end": 20.72,
+   "score": 0.998
+  },
+  {
+   "word": "des",
+   "start": 20.72,
+   "end": 20.86,
+   "score": 1.0
+  },
+  {
+   "word": "troupes",
+   "start": 20.86,
+   "end": 21.18,
+   "score": 1.0
+  },
+  {
+   "word": "ennemies.",
+   "start": 21.18,
+   "end": 21.5,
+   "score": 0.994
+  },
+  {
+   "word": "Ce",
+   "start": 21.78,
+   "end": 22.2,
+   "score": 0.999
+  },
+  {
+   "word": "maréchal",
+   "start": 22.2,
+   "end": 22.66,
+   "score": 1.0
+  },
+  {
+   "word": "a",
+   "start": 22.66,
+   "end": 23.16,
+   "score": 0.999
+  },
+  {
+   "word": "déployé",
+   "start": 23.16,
+   "end": 23.54,
+   "score": 1.0
+  },
+  {
+   "word": "une",
+   "start": 23.54,
+   "end": 23.68,
+   "score": 1.0
+  },
+  {
+   "word": "bravoure",
+   "start": 23.68,
+   "end": 24.1,
+   "score": 0.999
+  },
+  {
+   "word": "distinguée",
+   "start": 24.1,
+   "end": 24.72,
+   "score": 0.999
+  },
+  {
+   "word": "et",
+   "start": 24.72,
+   "end": 24.94,
+   "score": 0.995
+  },
+  {
+   "word": "la",
+   "start": 24.94,
+   "end": 25.08,
+   "score": 0.981
+  },
+  {
+   "word": "fermeté",
+   "start": 25.08,
+   "end": 25.54,
+   "score": 0.995
+  },
+  {
+   "word": "de",
+   "start": 25.54,
+   "end": 25.68,
+   "score": 1.0
+  },
+  {
+   "word": "caractère,",
+   "start": 25.68,
+   "end": 26.26,
+   "score": 0.999
+  },
+  {
+   "word": "première",
+   "start": 26.6,
+   "end": 26.96,
+   "score": 0.999
+  },
+  {
+   "word": "qualité",
+   "start": 26.96,
+   "end": 27.32,
+   "score": 1.0
+  },
+  {
+   "word": "d",
+   "start": 27.32,
+   "end": 27.5,
+   "score": 1.0
+  },
+  {
+   "word": "'un",
+   "start": 27.5,
+   "end": 27.58,
+   "score": 1.0
+  },
+  {
+   "word": "homme",
+   "start": 27.58,
+   "end": 27.72,
+   "score": 1.0
+  },
+  {
+   "word": "de",
+   "start": 27.72,
+   "end": 27.82,
+   "score": 1.0
+  },
+  {
+   "word": "guerre.",
+   "start": 27.82,
+   "end": 28.12,
+   "score": 1.0
+  }
+ ]
+}

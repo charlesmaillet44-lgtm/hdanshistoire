@@ -1,0 +1,489 @@
+{
+ "segments": [
+  {
+   "start": 0.7200000000000006,
+   "end": 3.3,
+   "text": "Louis-Nicolas Davout est issu d'une famille de petites noblesses."
+  },
+  {
+   "start": 3.6,
+   "end": 5.08,
+   "text": "Il ne ressemble pas à un héros."
+  },
+  {
+   "start": 5.42,
+   "end": 7.64,
+   "text": "Il est chauve, très myope, froid,"
+  },
+  {
+   "start": 7.84,
+   "end": 9.8,
+   "text": "et ses soldats le craignent plus qu'il ne l'aime."
+  },
+  {
+   "start": 10.32,
+   "end": 12.1,
+   "text": "Mais personne n'est plus rigoureux que lui."
+  },
+  {
+   "start": 12.48,
+   "end": 13.82,
+   "text": "Ses hommes sont les mieux entraînés,"
+  },
+  {
+   "start": 14.16,
+   "end": 16.36,
+   "text": "les mieux nourris, les plus disciplinés de toute l'armée."
+  },
+  {
+   "start": 17.040000000000003,
+   "end": 18.56,
+   "text": "En 1804, à 34 ans,"
+  },
+  {
+   "start": 18.94,
+   "end": 20.8,
+   "text": "il devient le plus jeune des maréchaux d'Empire."
+  }
+ ],
+ "word_segments": [
+  {
+   "word": "Louis",
+   "start": 0.72,
+   "end": 1.12,
+   "score": 0.993
+  },
+  {
+   "word": "-Nicolas",
+   "start": 1.12,
+   "end": 1.48,
+   "score": 0.925
+  },
+  {
+   "word": "Davout",
+   "start": 1.48,
+   "end": 1.76,
+   "score": 0.872
+  },
+  {
+   "word": "est",
+   "start": 1.76,
+   "end": 1.9,
+   "score": 1.0
+  },
+  {
+   "word": "issu",
+   "start": 1.9,
+   "end": 2.1,
+   "score": 0.998
+  },
+  {
+   "word": "d",
+   "start": 2.1,
+   "end": 2.18,
+   "score": 0.999
+  },
+  {
+   "word": "'une",
+   "start": 2.18,
+   "end": 2.26,
+   "score": 1.0
+  },
+  {
+   "word": "famille",
+   "start": 2.26,
+   "end": 2.5,
+   "score": 1.0
+  },
+  {
+   "word": "de",
+   "start": 2.5,
+   "end": 2.62,
+   "score": 1.0
+  },
+  {
+   "word": "petites",
+   "start": 2.62,
+   "end": 2.86,
+   "score": 0.647
+  },
+  {
+   "word": "noblesses.",
+   "start": 2.86,
+   "end": 3.3,
+   "score": 0.776
+  },
+  {
+   "word": "Il",
+   "start": 3.6,
+   "end": 4.0,
+   "score": 0.997
+  },
+  {
+   "word": "ne",
+   "start": 4.0,
+   "end": 4.1,
+   "score": 0.999
+  },
+  {
+   "word": "ressemble",
+   "start": 4.1,
+   "end": 4.42,
+   "score": 1.0
+  },
+  {
+   "word": "pas",
+   "start": 4.42,
+   "end": 4.62,
+   "score": 1.0
+  },
+  {
+   "word": "à",
+   "start": 4.62,
+   "end": 4.74,
+   "score": 0.998
+  },
+  {
+   "word": "un",
+   "start": 4.74,
+   "end": 4.82,
+   "score": 1.0
+  },
+  {
+   "word": "héros.",
+   "start": 4.82,
+   "end": 5.08,
+   "score": 1.0
+  },
+  {
+   "word": "Il",
+   "start": 5.42,
+   "end": 5.78,
+   "score": 1.0
+  },
+  {
+   "word": "est",
+   "start": 5.78,
+   "end": 5.92,
+   "score": 0.991
+  },
+  {
+   "word": "chauve,",
+   "start": 5.92,
+   "end": 6.26,
+   "score": 0.998
+  },
+  {
+   "word": "très",
+   "start": 6.44,
+   "end": 6.62,
+   "score": 0.933
+  },
+  {
+   "word": "myope,",
+   "start": 6.62,
+   "end": 6.98,
+   "score": 0.986
+  },
+  {
+   "word": "froid,",
+   "start": 7.4,
+   "end": 7.64,
+   "score": 0.998
+  },
+  {
+   "word": "et",
+   "start": 7.84,
+   "end": 8.22,
+   "score": 1.0
+  },
+  {
+   "word": "ses",
+   "start": 8.22,
+   "end": 8.34,
+   "score": 0.999
+  },
+  {
+   "word": "soldats",
+   "start": 8.34,
+   "end": 8.66,
+   "score": 1.0
+  },
+  {
+   "word": "le",
+   "start": 8.66,
+   "end": 8.78,
+   "score": 1.0
+  },
+  {
+   "word": "craignent",
+   "start": 8.78,
+   "end": 9.12,
+   "score": 0.999
+  },
+  {
+   "word": "plus",
+   "start": 9.12,
+   "end": 9.28,
+   "score": 0.999
+  },
+  {
+   "word": "qu",
+   "start": 9.28,
+   "end": 9.4,
+   "score": 1.0
+  },
+  {
+   "word": "'il",
+   "start": 9.4,
+   "end": 9.48,
+   "score": 0.805
+  },
+  {
+   "word": "ne",
+   "start": 9.48,
+   "end": 9.6,
+   "score": 1.0
+  },
+  {
+   "word": "l",
+   "start": 9.6,
+   "end": 9.68,
+   "score": 1.0
+  },
+  {
+   "word": "'aime.",
+   "start": 9.68,
+   "end": 9.8,
+   "score": 0.998
+  },
+  {
+   "word": "Mais",
+   "start": 10.32,
+   "end": 10.72,
+   "score": 1.0
+  },
+  {
+   "word": "personne",
+   "start": 10.72,
+   "end": 11.12,
+   "score": 1.0
+  },
+  {
+   "word": "n",
+   "start": 11.12,
+   "end": 11.24,
+   "score": 1.0
+  },
+  {
+   "word": "'est",
+   "start": 11.24,
+   "end": 11.3,
+   "score": 1.0
+  },
+  {
+   "word": "plus",
+   "start": 11.3,
+   "end": 11.46,
+   "score": 1.0
+  },
+  {
+   "word": "rigoureux",
+   "start": 11.46,
+   "end": 11.84,
+   "score": 1.0
+  },
+  {
+   "word": "que",
+   "start": 11.84,
+   "end": 11.94,
+   "score": 1.0
+  },
+  {
+   "word": "lui.",
+   "start": 11.94,
+   "end": 12.1,
+   "score": 1.0
+  },
+  {
+   "word": "Ses",
+   "start": 12.48,
+   "end": 12.86,
+   "score": 0.973
+  },
+  {
+   "word": "hommes",
+   "start": 12.86,
+   "end": 13.02,
+   "score": 0.999
+  },
+  {
+   "word": "sont",
+   "start": 13.02,
+   "end": 13.16,
+   "score": 1.0
+  },
+  {
+   "word": "les",
+   "start": 13.16,
+   "end": 13.26,
+   "score": 1.0
+  },
+  {
+   "word": "mieux",
+   "start": 13.26,
+   "end": 13.4,
+   "score": 0.999
+  },
+  {
+   "word": "entraînés,",
+   "start": 13.4,
+   "end": 13.82,
+   "score": 0.999
+  },
+  {
+   "word": "les",
+   "start": 14.16,
+   "end": 14.28,
+   "score": 1.0
+  },
+  {
+   "word": "mieux",
+   "start": 14.28,
+   "end": 14.42,
+   "score": 1.0
+  },
+  {
+   "word": "nourris,",
+   "start": 14.42,
+   "end": 14.7,
+   "score": 0.996
+  },
+  {
+   "word": "les",
+   "start": 14.94,
+   "end": 15.12,
+   "score": 1.0
+  },
+  {
+   "word": "plus",
+   "start": 15.12,
+   "end": 15.28,
+   "score": 1.0
+  },
+  {
+   "word": "disciplinés",
+   "start": 15.28,
+   "end": 15.8,
+   "score": 0.999
+  },
+  {
+   "word": "de",
+   "start": 15.8,
+   "end": 15.92,
+   "score": 1.0
+  },
+  {
+   "word": "toute",
+   "start": 15.92,
+   "end": 16.06,
+   "score": 1.0
+  },
+  {
+   "word": "l",
+   "start": 16.06,
+   "end": 16.16,
+   "score": 1.0
+  },
+  {
+   "word": "'armée.",
+   "start": 16.16,
+   "end": 16.36,
+   "score": 1.0
+  },
+  {
+   "word": "En",
+   "start": 17.04,
+   "end": 17.44,
+   "score": 1.0
+  },
+  {
+   "word": "1804,",
+   "start": 17.44,
+   "end": 17.84,
+   "score": 0.998
+  },
+  {
+   "word": "à",
+   "start": 17.98,
+   "end": 18.04,
+   "score": 0.999
+  },
+  {
+   "word": "34",
+   "start": 18.04,
+   "end": 18.3,
+   "score": 1.0
+  },
+  {
+   "word": "ans,",
+   "start": 18.3,
+   "end": 18.56,
+   "score": 1.0
+  },
+  {
+   "word": "il",
+   "start": 18.94,
+   "end": 19.12,
+   "score": 1.0
+  },
+  {
+   "word": "devient",
+   "start": 19.12,
+   "end": 19.38,
+   "score": 1.0
+  },
+  {
+   "word": "le",
+   "start": 19.38,
+   "end": 19.52,
+   "score": 1.0
+  },
+  {
+   "word": "plus",
+   "start": 19.52,
+   "end": 19.68,
+   "score": 1.0
+  },
+  {
+   "word": "jeune",
+   "start": 19.68,
+   "end": 19.9,
+   "score": 1.0
+  },
+  {
+   "word": "des",
+   "start": 19.9,
+   "end": 20.04,
+   "score": 1.0
+  },
+  {
+   "word": "maréchaux",
+   "start": 20.04,
+   "end": 20.38,
+   "score": 0.995
+  },
+  {
+   "word": "d",
+   "start": 20.38,
+   "end": 20.46,
+   "score": 1.0
+  },
+  {
+   "word": "'Empire.",
+   "start": 20.46,
+   "end": 20.8,
+   "score": 0.978
+  }
+ ]
+}

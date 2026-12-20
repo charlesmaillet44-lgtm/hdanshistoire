@@ -1,0 +1,281 @@
+{
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 12.4,
+   "text": "Puis il fait un geste rare. C'est le corps de Davout, avec en tête les bataillons de Gudin, qui rentrera en premier dans Berlin, à la tête de toute l'armée. Et Bernadotte ? Napoléon le garde, mais ne lui fait plus jamais confiance."
+  }
+ ],
+ "word_segments": [
+  {
+   "word": "Puis",
+   "start": 0.0,
+   "end": 0.7,
+   "score": 0.965
+  },
+  {
+   "word": "il",
+   "start": 0.7,
+   "end": 0.84,
+   "score": 0.991
+  },
+  {
+   "word": "fait",
+   "start": 0.84,
+   "end": 0.94,
+   "score": 1.0
+  },
+  {
+   "word": "un",
+   "start": 0.94,
+   "end": 1.04,
+   "score": 1.0
+  },
+  {
+   "word": "geste",
+   "start": 1.04,
+   "end": 1.38,
+   "score": 1.0
+  },
+  {
+   "word": "rare.",
+   "start": 1.38,
+   "end": 1.58,
+   "score": 1.0
+  },
+  {
+   "word": "C",
+   "start": 1.9,
+   "end": 2.3,
+   "score": 0.999
+  },
+  {
+   "word": "'est",
+   "start": 2.3,
+   "end": 2.36,
+   "score": 1.0
+  },
+  {
+   "word": "le",
+   "start": 2.36,
+   "end": 2.44,
+   "score": 1.0
+  },
+  {
+   "word": "corps",
+   "start": 2.44,
+   "end": 2.6,
+   "score": 0.998
+  },
+  {
+   "word": "de",
+   "start": 2.6,
+   "end": 2.72,
+   "score": 1.0
+  },
+  {
+   "word": "Davout,",
+   "start": 2.72,
+   "end": 3.02,
+   "score": 0.965
+  },
+  {
+   "word": "avec",
+   "start": 3.14,
+   "end": 3.48,
+   "score": 1.0
+  },
+  {
+   "word": "en",
+   "start": 3.48,
+   "end": 3.66,
+   "score": 1.0
+  },
+  {
+   "word": "tête",
+   "start": 3.66,
+   "end": 3.8,
+   "score": 1.0
+  },
+  {
+   "word": "les",
+   "start": 3.8,
+   "end": 3.96,
+   "score": 0.999
+  },
+  {
+   "word": "bataillons",
+   "start": 3.96,
+   "end": 4.34,
+   "score": 0.999
+  },
+  {
+   "word": "de",
+   "start": 4.34,
+   "end": 4.46,
+   "score": 0.999
+  },
+  {
+   "word": "Gudin,",
+   "start": 4.46,
+   "end": 4.74,
+   "score": 0.948
+  },
+  {
+   "word": "qui",
+   "start": 4.94,
+   "end": 5.26,
+   "score": 1.0
+  },
+  {
+   "word": "rentrera",
+   "start": 5.26,
+   "end": 5.78,
+   "score": 1.0
+  },
+  {
+   "word": "en",
+   "start": 5.78,
+   "end": 6.04,
+   "score": 0.965
+  },
+  {
+   "word": "premier",
+   "start": 6.04,
+   "end": 6.38,
+   "score": 0.997
+  },
+  {
+   "word": "dans",
+   "start": 6.38,
+   "end": 6.52,
+   "score": 0.999
+  },
+  {
+   "word": "Berlin,",
+   "start": 6.52,
+   "end": 6.82,
+   "score": 0.997
+  },
+  {
+   "word": "à",
+   "start": 7.0,
+   "end": 7.24,
+   "score": 1.0
+  },
+  {
+   "word": "la",
+   "start": 7.24,
+   "end": 7.38,
+   "score": 1.0
+  },
+  {
+   "word": "tête",
+   "start": 7.38,
+   "end": 7.52,
+   "score": 1.0
+  },
+  {
+   "word": "de",
+   "start": 7.52,
+   "end": 7.64,
+   "score": 1.0
+  },
+  {
+   "word": "toute",
+   "start": 7.64,
+   "end": 7.8,
+   "score": 1.0
+  },
+  {
+   "word": "l",
+   "start": 7.8,
+   "end": 7.9,
+   "score": 1.0
+  },
+  {
+   "word": "'armée.",
+   "start": 7.9,
+   "end": 8.14,
+   "score": 1.0
+  },
+  {
+   "word": "Et",
+   "start": 8.66,
+   "end": 9.06,
+   "score": 0.997
+  },
+  {
+   "word": "Bernadotte",
+   "start": 9.06,
+   "end": 9.54,
+   "score": 0.986
+  },
+  {
+   "word": "?",
+   "start": 9.54,
+   "end": 9.92,
+   "score": 0.565
+  },
+  {
+   "word": "Napoléon",
+   "start": 9.92,
+   "end": 10.48,
+   "score": 0.998
+  },
+  {
+   "word": "le",
+   "start": 10.48,
+   "end": 10.62,
+   "score": 0.998
+  },
+  {
+   "word": "garde,",
+   "start": 10.62,
+   "end": 10.86,
+   "score": 1.0
+  },
+  {
+   "word": "mais",
+   "start": 10.9,
+   "end": 11.12,
+   "score": 1.0
+  },
+  {
+   "word": "ne",
+   "start": 11.12,
+   "end": 11.34,
+   "score": 0.998
+  },
+  {
+   "word": "lui",
+   "start": 11.34,
+   "end": 11.48,
+   "score": 1.0
+  },
+  {
+   "word": "fait",
+   "start": 11.48,
+   "end": 11.66,
+   "score": 0.999
+  },
+  {
+   "word": "plus",
+   "start": 11.66,
+   "end": 11.86,
+   "score": 1.0
+  },
+  {
+   "word": "jamais",
+   "start": 11.86,
+   "end": 12.06,
+   "score": 0.999
+  },
+  {
+   "word": "confiance.",
+   "start": 12.06,
+   "end": 12.4,
+   "score": 1.0
+  }
+ ]
+}

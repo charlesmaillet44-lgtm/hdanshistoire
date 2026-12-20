@@ -1,0 +1,205 @@
+{
+ "segments": [
+  {
+   "start": 0.9399999999999995,
+   "end": 6.04,
+   "text": "Le 25 décembre, des hommes se risquent hors des tranchées, les mains levées et sans armes.",
+   "words": [
+    {
+     "word": "Le",
+     "start": 0.94,
+     "end": 1.42,
+     "score": 0.96
+    },
+    {
+     "word": "25",
+     "start": 1.42,
+     "end": 1.7,
+     "score": 0.999
+    },
+    {
+     "word": "décembre,",
+     "start": 1.7,
+     "end": 2.18,
+     "score": 0.999
+    },
+    {
+     "word": "des",
+     "start": 2.36,
+     "end": 2.82,
+     "score": 0.998
+    },
+    {
+     "word": "hommes",
+     "start": 2.82,
+     "end": 3.0,
+     "score": 0.999
+    },
+    {
+     "word": "se",
+     "start": 3.0,
+     "end": 3.18,
+     "score": 0.999
+    },
+    {
+     "word": "risquent",
+     "start": 3.18,
+     "end": 3.46,
+     "score": 1.0
+    },
+    {
+     "word": "hors",
+     "start": 3.46,
+     "end": 3.7,
+     "score": 1.0
+    },
+    {
+     "word": "des",
+     "start": 3.7,
+     "end": 3.84,
+     "score": 0.992
+    },
+    {
+     "word": "tranchées,",
+     "start": 3.84,
+     "end": 4.24,
+     "score": 0.997
+    },
+    {
+     "word": "les",
+     "start": 4.72,
+     "end": 4.84,
+     "score": 0.997
+    },
+    {
+     "word": "mains",
+     "start": 4.84,
+     "end": 4.96,
+     "score": 0.991
+    },
+    {
+     "word": "levées",
+     "start": 4.96,
+     "end": 5.28,
+     "score": 0.997
+    },
+    {
+     "word": "et",
+     "start": 5.28,
+     "end": 5.46,
+     "score": 0.999
+    },
+    {
+     "word": "sans",
+     "start": 5.46,
+     "end": 5.62,
+     "score": 1.0
+    },
+    {
+     "word": "armes.",
+     "start": 5.62,
+     "end": 6.04,
+     "score": 0.989
+    }
+   ]
+  }
+ ],
+ "word_segments": [
+  {
+   "word": "Le",
+   "start": 0.94,
+   "end": 1.42,
+   "score": 0.96
+  },
+  {
+   "word": "25",
+   "start": 1.42,
+   "end": 1.7,
+   "score": 0.999
+  },
+  {
+   "word": "décembre,",
+   "start": 1.7,
+   "end": 2.18,
+   "score": 0.999
+  },
+  {
+   "word": "des",
+   "start": 2.36,
+   "end": 2.82,
+   "score": 0.998
+  },
+  {
+   "word": "hommes",
+   "start": 2.82,
+   "end": 3.0,
+   "score": 0.999
+  },
+  {
+   "word": "se",
+   "start": 3.0,
+   "end": 3.18,
+   "score": 0.999
+  },
+  {
+   "word": "risquent",
+   "start": 3.18,
+   "end": 3.46,
+   "score": 1.0
+  },
+  {
+   "word": "hors",
+   "start": 3.46,
+   "end": 3.7,
+   "score": 1.0
+  },
+  {
+   "word": "des",
+   "start": 3.7,
+   "end": 3.84,
+   "score": 0.992
+  },
+  {
+   "word": "tranchées,",
+   "start": 3.84,
+   "end": 4.24,
+   "score": 0.997
+  },
+  {
+   "word": "les",
+   "start": 4.72,
+   "end": 4.84,
+   "score": 0.997
+  },
+  {
+   "word": "mains",
+   "start": 4.84,
+   "end": 4.96,
+   "score": 0.991
+  },
+  {
+   "word": "levées",
+   "start": 4.96,
+   "end": 5.28,
+   "score": 0.997
+  },
+  {
+   "word": "et",
+   "start": 5.28,
+   "end": 5.46,
+   "score": 0.999
+  },
+  {
+   "word": "sans",
+   "start": 5.46,
+   "end": 5.62,
+   "score": 1.0
+  },
+  {
+   "word": "armes.",
+   "start": 5.62,
+   "end": 6.04,
+   "score": 0.989
+  }
+ ]
+}
