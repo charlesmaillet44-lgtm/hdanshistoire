@@ -1,0 +1,217 @@
+{
+ "segments": [
+  {
+   "start": 0.7000000000000004,
+   "end": 5.46,
+   "text": "Le soir du 24 décembre 1914, sur le front de l'Ouest, le miracle de Noël opère.",
+   "words": [
+    {
+     "word": "Le",
+     "start": 0.7,
+     "end": 1.14,
+     "score": 0.896
+    },
+    {
+     "word": "soir",
+     "start": 1.14,
+     "end": 1.3,
+     "score": 0.865
+    },
+    {
+     "word": "du",
+     "start": 1.3,
+     "end": 1.4,
+     "score": 0.998
+    },
+    {
+     "word": "24",
+     "start": 1.4,
+     "end": 1.68,
+     "score": 0.999
+    },
+    {
+     "word": "décembre",
+     "start": 1.68,
+     "end": 2.08,
+     "score": 0.997
+    },
+    {
+     "word": "1914,",
+     "start": 2.08,
+     "end": 2.46,
+     "score": 0.997
+    },
+    {
+     "word": "sur",
+     "start": 3.2,
+     "end": 3.28,
+     "score": 0.973
+    },
+    {
+     "word": "le",
+     "start": 3.28,
+     "end": 3.4,
+     "score": 0.997
+    },
+    {
+     "word": "front",
+     "start": 3.4,
+     "end": 3.52,
+     "score": 0.957
+    },
+    {
+     "word": "de",
+     "start": 3.52,
+     "end": 3.62,
+     "score": 0.999
+    },
+    {
+     "word": "l",
+     "start": 3.62,
+     "end": 3.68,
+     "score": 1.0
+    },
+    {
+     "word": "'Ouest,",
+     "start": 3.68,
+     "end": 3.9,
+     "score": 0.903
+    },
+    {
+     "word": "le",
+     "start": 4.14,
+     "end": 4.4,
+     "score": 0.947
+    },
+    {
+     "word": "miracle",
+     "start": 4.4,
+     "end": 4.7,
+     "score": 0.946
+    },
+    {
+     "word": "de",
+     "start": 4.7,
+     "end": 4.9,
+     "score": 0.998
+    },
+    {
+     "word": "Noël",
+     "start": 4.9,
+     "end": 5.12,
+     "score": 0.965
+    },
+    {
+     "word": "opère.",
+     "start": 5.12,
+     "end": 5.46,
+     "score": 0.947
+    }
+   ]
+  }
+ ],
+ "word_segments": [
+  {
+   "word": "Le",
+   "start": 0.7,
+   "end": 1.14,
+   "score": 0.896
+  },
+  {
+   "word": "soir",
+   "start": 1.14,
+   "end": 1.3,
+   "score": 0.865
+  },
+  {
+   "word": "du",
+   "start": 1.3,
+   "end": 1.4,
+   "score": 0.998
+  },
+  {
+   "word": "24",
+   "start": 1.4,
+   "end": 1.68,
+   "score": 0.999
+  },
+  {
+   "word": "décembre",
+   "start": 1.68,
+   "end": 2.08,
+   "score": 0.997
+  },
+  {
+   "word": "1914,",
+   "start": 2.08,
+   "end": 2.46,
+   "score": 0.997
+  },
+  {
+   "word": "sur",
+   "start": 3.2,
+   "end": 3.28,
+   "score": 0.973
+  },
+  {
+   "word": "le",
+   "start": 3.28,
+   "end": 3.4,
+   "score": 0.997
+  },
+  {
+   "word": "front",
+   "start": 3.4,
+   "end": 3.52,
+   "score": 0.957
+  },
+  {
+   "word": "de",
+   "start": 3.52,
+   "end": 3.62,
+   "score": 0.999
+  },
+  {
+   "word": "l",
+   "start": 3.62,
+   "end": 3.68,
+   "score": 1.0
+  },
+  {
+   "word": "'Ouest,",
+   "start": 3.68,
+   "end": 3.9,
+   "score": 0.903
+  },
+  {
+   "word": "le",
+   "start": 4.14,
+   "end": 4.4,
+   "score": 0.947
+  },
+  {
+   "word": "miracle",
+   "start": 4.4,
+   "end": 4.7,
+   "score": 0.946
+  },
+  {
+   "word": "de",
+   "start": 4.7,
+   "end": 4.9,
+   "score": 0.998
+  },
+  {
+   "word": "Noël",
+   "start": 4.9,
+   "end": 5.12,
+   "score": 0.965
+  },
+  {
+   "word": "opère.",
+   "start": 5.12,
+   "end": 5.46,
+   "score": 0.947
+  }
+ ]
+}

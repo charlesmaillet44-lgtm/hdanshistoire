@@ -1,7 +1,10 @@
 import { Composition, Still } from "remotion";
 import { BirHakeim, DUREE_TOTALE } from "./bir-hakeim/BirHakeim";
 import { BirHakeimTest } from "./bir-hakeim/BirHakeimTest";
+import { TreveNoel, DUREE_TOTALE as DUREE_TREVE } from "./treve-noel-1914/TreveNoel";
 import { Miniature } from "./bir-hakeim/Miniature";
+import { MiniatureTreve, MiniatureVision } from "./treve-noel-1914/Miniature";
+import { dureeShort as dureeShortTreve, SHORTS, ShortTreve } from "./treve-noel-1914/Shorts";
 import { Auerstaedt, DUREE_TOTALE as DUREE_AUERSTAEDT } from "./auerstaedt/Auerstaedt";
 import { AuerstaedtTest, DUREE_TEST } from "./auerstaedt/AuerstaedtTest";
 import { Short1, SHORT1_DUREE, Short2, SHORT2_DUREE, Short3, SHORT3_DUREE, Short4, SHORT4_DUREE, Short5, SHORT5_DUREE } from "./auerstaedt/shorts/Shorts";
@@ -18,6 +21,14 @@ export const RemotionRoot: React.FC = () => {
         id="BirHakeim"
         component={BirHakeim}
         durationInFrames={Math.ceil(DUREE_TOTALE * 24)}
+        fps={24}
+        width={1920}
+        height={1080}
+      />
+      <Composition
+        id="TreveNoel"
+        component={TreveNoel}
+        durationInFrames={Math.ceil(DUREE_TREVE * 24)}
         fps={24}
         width={1920}
         height={1080}
@@ -43,6 +54,20 @@ export const RemotionRoot: React.FC = () => {
       <Still id="MiniatureAuerstaedtM3b" component={MiniatureM3b} width={1280} height={720} />
       <Still id="Profil" component={Profil} width={800} height={800} />
       <Still id="Miniature" component={Miniature} width={1280} height={720} defaultProps={{ grand: "16 JOURS", petit: "À 1 CONTRE 10" }} />
+      <Still id="MiniatureTreve" component={MiniatureTreve} width={1280} height={720} defaultProps={{ grand: "NOËL 1914", bandeau: "INTERDIT" }} />
+      <Still id="MiniatureVision" component={MiniatureVision} width={1280} height={720} defaultProps={{ bandeau: "LA TRÊVE DE NOËL" }} />
+      {SHORTS.map((s) => (
+        <Composition
+          key={s.id}
+          id={s.id}
+          component={ShortTreve}
+          durationInFrames={Math.ceil(dureeShortTreve(s.id) * 24)}
+          fps={24}
+          width={1080}
+          height={1920}
+          defaultProps={{ id: s.id }}
+        />
+      ))}
       <Composition id="Cocherel-Short-Laid" component={ShortLaid} durationInFrames={Math.ceil(dureeShort(SHORT_LAID) * 24)} fps={24} width={1080} height={1920} />
       <Composition id="Cocherel-Short-Colline" component={ShortColline} durationInFrames={Math.ceil(dureeShort(SHORT_COLLINE) * 24)} fps={24} width={1080} height={1920} />
       <Composition id="Cocherel-Short-Cles" component={ShortCles} durationInFrames={Math.ceil(dureeShort(SHORT_CLES) * 24)} fps={24} width={1080} height={1920} />

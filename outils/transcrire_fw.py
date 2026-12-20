@@ -1,3 +1,8 @@
+"""Transcrit des fichiers audio (tout format lu par ffmpeg) en français avec faster-whisper, sans PyTorch.
+
+Usage : python transcrire_fw.py dossier_sortie fichier1 [fichier2 ...]
+Écrit pour chaque fichier un JSON au format de whisperX : { "segments": [...], "word_segments": [...] }.
+"""
 import sys, json, os, subprocess
 import numpy as np
 def charger(f):
@@ -9,9 +14,9 @@ for f in sys.argv[2:]:
     segs, info = m.transcribe(charger(f), language="fr", word_timestamps=True, vad_filter=False, beam_size=5)
     out = {"segments": [], "word_segments": []}
     for s in segs:
-        out["segments"].append({"start": s.start, "end": s.end, "text": s.text.strip()})
-        for w in s.words:
-            out["word_segments"].append({"word": w.word.strip(), "start": round(w.start,3), "end": round(w.end,3), "score": round(w.probability,3)})
+        mots = [{"word": w.word.strip(), "start": round(w.start,3), "end": round(w.end,3), "score": round(w.probability,3)} for w in s.words]
+        out["segments"].append({"start": s.start, "end": s.end, "text": s.text.strip(), "words": mots})
+        out["word_segments"] += mots
     base = os.path.splitext(os.path.basename(f))[0]
     json.dump(out, open(os.path.join(sys.argv[1], base + ".json"), "w"), ensure_ascii=False, indent=1)
     print(base, " ".join(s["text"] for s in out["segments"]), flush=True)

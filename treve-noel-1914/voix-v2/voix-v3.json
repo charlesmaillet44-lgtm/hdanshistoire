@@ -1,0 +1,7962 @@
+{
+ "decalages": {
+  "R01": -1.008,
+  "R02": 4.592,
+  "R03": 29.932,
+  "R04": 44.882,
+  "R05": 69.438,
+  "R06": 94.483,
+  "R07": 103.634,
+  "R08": 130.586,
+  "R09": 204.239,
+  "R10": 213.782,
+  "R11": 219.876,
+  "R12": 226.847,
+  "R13": 257.599,
+  "R14": 282.206,
+  "R15": 308.293,
+  "R16": 326.474,
+  "R17": 353.18,
+  "R18": 369.222
+ },
+ "word_segments": [
+  {
+   "word": "Le",
+   "start": 0.0,
+   "end": 0.132,
+   "score": 0.896
+  },
+  {
+   "word": "soir",
+   "start": 0.132,
+   "end": 0.292,
+   "score": 0.865
+  },
+  {
+   "word": "du",
+   "start": 0.292,
+   "end": 0.392,
+   "score": 0.998
+  },
+  {
+   "word": "24",
+   "start": 0.392,
+   "end": 0.672,
+   "score": 0.999
+  },
+  {
+   "word": "décembre",
+   "start": 0.672,
+   "end": 1.072,
+   "score": 0.997
+  },
+  {
+   "word": "1914,",
+   "start": 1.072,
+   "end": 1.452,
+   "score": 0.997
+  },
+  {
+   "word": "sur",
+   "start": 2.192,
+   "end": 2.272,
+   "score": 0.973
+  },
+  {
+   "word": "le",
+   "start": 2.272,
+   "end": 2.392,
+   "score": 0.997
+  },
+  {
+   "word": "front",
+   "start": 2.392,
+   "end": 2.512,
+   "score": 0.957
+  },
+  {
+   "word": "de",
+   "start": 2.512,
+   "end": 2.612,
+   "score": 0.999
+  },
+  {
+   "word": "l",
+   "start": 2.612,
+   "end": 2.672,
+   "score": 1.0
+  },
+  {
+   "word": "'Ouest,",
+   "start": 2.672,
+   "end": 2.892,
+   "score": 0.903
+  },
+  {
+   "word": "le",
+   "start": 3.132,
+   "end": 3.392,
+   "score": 0.947
+  },
+  {
+   "word": "miracle",
+   "start": 3.392,
+   "end": 3.692,
+   "score": 0.946
+  },
+  {
+   "word": "de",
+   "start": 3.692,
+   "end": 3.892,
+   "score": 0.998
+  },
+  {
+   "word": "Noël",
+   "start": 3.892,
+   "end": 4.112,
+   "score": 0.965
+  },
+  {
+   "word": "opère.",
+   "start": 4.112,
+   "end": 4.452,
+   "score": 0.947
+  },
+  {
+   "word": "Dans",
+   "start": 5.2,
+   "end": 5.372,
+   "score": 0.965
+  },
+  {
+   "word": "les",
+   "start": 5.372,
+   "end": 5.492,
+   "score": 0.995
+  },
+  {
+   "word": "tranchées",
+   "start": 5.492,
+   "end": 5.812,
+   "score": 0.998
+  },
+  {
+   "word": "allemandes,",
+   "start": 5.812,
+   "end": 6.192,
+   "score": 0.999
+  },
+  {
+   "word": "des",
+   "start": 6.312,
+   "end": 6.672,
+   "score": 0.999
+  },
+  {
+   "word": "petits",
+   "start": 6.672,
+   "end": 6.892,
+   "score": 1.0
+  },
+  {
+   "word": "sapins",
+   "start": 6.892,
+   "end": 7.232,
+   "score": 0.999
+  },
+  {
+   "word": "s",
+   "start": 7.232,
+   "end": 7.412,
+   "score": 1.0
+  },
+  {
+   "word": "'allument",
+   "start": 7.412,
+   "end": 7.652,
+   "score": 0.997
+  },
+  {
+   "word": "un",
+   "start": 7.652,
+   "end": 7.972,
+   "score": 0.69
+  },
+  {
+   "word": "à",
+   "start": 7.972,
+   "end": 8.112,
+   "score": 0.999
+  },
+  {
+   "word": "un",
+   "start": 8.112,
+   "end": 8.332,
+   "score": 1.0
+  },
+  {
+   "word": "et",
+   "start": 8.332,
+   "end": 8.692,
+   "score": 0.714
+  },
+  {
+   "word": "un",
+   "start": 8.692,
+   "end": 8.832,
+   "score": 0.996
+  },
+  {
+   "word": "chant",
+   "start": 8.832,
+   "end": 8.952,
+   "score": 0.715
+  },
+  {
+   "word": "s",
+   "start": 8.952,
+   "end": 9.092,
+   "score": 1.0
+  },
+  {
+   "word": "'élève.",
+   "start": 9.092,
+   "end": 9.352,
+   "score": 0.995
+  },
+  {
+   "word": "Still",
+   "start": 9.872,
+   "end": 10.152,
+   "score": 0.539
+  },
+  {
+   "word": "en",
+   "start": 10.152,
+   "end": 10.332,
+   "score": 0.26
+  },
+  {
+   "word": "Ascht,",
+   "start": 10.332,
+   "end": 10.592,
+   "score": 0.63
+  },
+  {
+   "word": "douce",
+   "start": 10.932,
+   "end": 11.252,
+   "score": 0.88
+  },
+  {
+   "word": "nuit.",
+   "start": 11.252,
+   "end": 11.492,
+   "score": 0.999
+  },
+  {
+   "word": "En",
+   "start": 12.172,
+   "end": 12.492,
+   "score": 0.999
+  },
+  {
+   "word": "face,",
+   "start": 12.492,
+   "end": 12.752,
+   "score": 0.999
+  },
+  {
+   "word": "les",
+   "start": 12.912,
+   "end": 12.992,
+   "score": 1.0
+  },
+  {
+   "word": "soldats",
+   "start": 12.992,
+   "end": 13.272,
+   "score": 1.0
+  },
+  {
+   "word": "écoutent,",
+   "start": 13.272,
+   "end": 13.592,
+   "score": 1.0
+  },
+  {
+   "word": "puis",
+   "start": 13.672,
+   "end": 13.832,
+   "score": 0.999
+  },
+  {
+   "word": "répondent.",
+   "start": 13.832,
+   "end": 14.312,
+   "score": 1.0
+  },
+  {
+   "word": "Et",
+   "start": 14.512,
+   "end": 14.912,
+   "score": 0.998
+  },
+  {
+   "word": "le",
+   "start": 14.912,
+   "end": 15.012,
+   "score": 1.0
+  },
+  {
+   "word": "lendemain,",
+   "start": 15.012,
+   "end": 15.412,
+   "score": 1.0
+  },
+  {
+   "word": "des",
+   "start": 15.632,
+   "end": 15.772,
+   "score": 1.0
+  },
+  {
+   "word": "hommes",
+   "start": 15.772,
+   "end": 15.952,
+   "score": 1.0
+  },
+  {
+   "word": "qui",
+   "start": 15.952,
+   "end": 16.052,
+   "score": 1.0
+  },
+  {
+   "word": "s",
+   "start": 16.052,
+   "end": 16.192,
+   "score": 0.999
+  },
+  {
+   "word": "'entretuaient",
+   "start": 16.192,
+   "end": 16.572,
+   "score": 0.986
+  },
+  {
+   "word": "depuis",
+   "start": 16.572,
+   "end": 16.752,
+   "score": 1.0
+  },
+  {
+   "word": "cinq",
+   "start": 16.752,
+   "end": 16.992,
+   "score": 0.943
+  },
+  {
+   "word": "mois",
+   "start": 16.992,
+   "end": 17.172,
+   "score": 1.0
+  },
+  {
+   "word": "sortent",
+   "start": 17.172,
+   "end": 17.552,
+   "score": 0.999
+  },
+  {
+   "word": "de",
+   "start": 17.552,
+   "end": 17.652,
+   "score": 1.0
+  },
+  {
+   "word": "leurs",
+   "start": 17.652,
+   "end": 17.792,
+   "score": 0.677
+  },
+  {
+   "word": "trous,",
+   "start": 17.792,
+   "end": 17.992,
+   "score": 0.998
+  },
+  {
+   "word": "sans",
+   "start": 18.472,
+   "end": 18.672,
+   "score": 1.0
+  },
+  {
+   "word": "armes,",
+   "start": 18.672,
+   "end": 19.052,
+   "score": 0.985
+  },
+  {
+   "word": "et",
+   "start": 19.152,
+   "end": 19.512,
+   "score": 1.0
+  },
+  {
+   "word": "se",
+   "start": 19.512,
+   "end": 19.712,
+   "score": 1.0
+  },
+  {
+   "word": "serrent",
+   "start": 19.712,
+   "end": 19.972,
+   "score": 0.993
+  },
+  {
+   "word": "la",
+   "start": 19.972,
+   "end": 20.092,
+   "score": 1.0
+  },
+  {
+   "word": "main",
+   "start": 20.092,
+   "end": 20.232,
+   "score": 1.0
+  },
+  {
+   "word": "en",
+   "start": 20.232,
+   "end": 20.332,
+   "score": 0.609
+  },
+  {
+   "word": "milieu",
+   "start": 20.332,
+   "end": 20.512,
+   "score": 1.0
+  },
+  {
+   "word": "des",
+   "start": 20.512,
+   "end": 20.652,
+   "score": 0.998
+  },
+  {
+   "word": "cadavres.",
+   "start": 20.652,
+   "end": 21.092,
+   "score": 1.0
+  },
+  {
+   "word": "C",
+   "start": 21.392,
+   "end": 21.792,
+   "score": 1.0
+  },
+  {
+   "word": "'est",
+   "start": 21.792,
+   "end": 21.832,
+   "score": 1.0
+  },
+  {
+   "word": "l",
+   "start": 21.832,
+   "end": 21.912,
+   "score": 1.0
+  },
+  {
+   "word": "'histoire",
+   "start": 21.912,
+   "end": 22.112,
+   "score": 1.0
+  },
+  {
+   "word": "de",
+   "start": 22.112,
+   "end": 22.232,
+   "score": 1.0
+  },
+  {
+   "word": "la",
+   "start": 22.232,
+   "end": 22.332,
+   "score": 1.0
+  },
+  {
+   "word": "trêve",
+   "start": 22.332,
+   "end": 22.552,
+   "score": 0.992
+  },
+  {
+   "word": "de",
+   "start": 22.552,
+   "end": 22.652,
+   "score": 1.0
+  },
+  {
+   "word": "Noël.",
+   "start": 22.652,
+   "end": 22.932,
+   "score": 0.999
+  },
+  {
+   "word": "C",
+   "start": 23.292,
+   "end": 23.692,
+   "score": 0.998
+  },
+  {
+   "word": "'est",
+   "start": 23.692,
+   "end": 23.772,
+   "score": 1.0
+  },
+  {
+   "word": "aussi",
+   "start": 23.772,
+   "end": 23.872,
+   "score": 0.998
+  },
+  {
+   "word": "l",
+   "start": 23.872,
+   "end": 23.952,
+   "score": 1.0
+  },
+  {
+   "word": "'histoire",
+   "start": 23.952,
+   "end": 24.172,
+   "score": 1.0
+  },
+  {
+   "word": "d",
+   "start": 24.172,
+   "end": 24.292,
+   "score": 1.0
+  },
+  {
+   "word": "'un",
+   "start": 24.292,
+   "end": 24.352,
+   "score": 1.0
+  },
+  {
+   "word": "tonnelier",
+   "start": 24.352,
+   "end": 24.712,
+   "score": 0.964
+  },
+  {
+   "word": "français",
+   "start": 24.712,
+   "end": 25.052,
+   "score": 0.999
+  },
+  {
+   "word": "qui,",
+   "start": 25.052,
+   "end": 25.392,
+   "score": 0.982
+  },
+  {
+   "word": "un",
+   "start": 25.412,
+   "end": 25.532,
+   "score": 1.0
+  },
+  {
+   "word": "an",
+   "start": 25.532,
+   "end": 25.652,
+   "score": 0.999
+  },
+  {
+   "word": "plus",
+   "start": 25.652,
+   "end": 25.812,
+   "score": 1.0
+  },
+  {
+   "word": "tard,",
+   "start": 25.812,
+   "end": 25.972,
+   "score": 1.0
+  },
+  {
+   "word": "a",
+   "start": 26.032,
+   "end": 26.152,
+   "score": 0.997
+  },
+  {
+   "word": "fait",
+   "start": 26.152,
+   "end": 26.272,
+   "score": 0.999
+  },
+  {
+   "word": "un",
+   "start": 26.272,
+   "end": 26.392,
+   "score": 1.0
+  },
+  {
+   "word": "vœu.",
+   "start": 26.392,
+   "end": 26.612,
+   "score": 0.985
+  },
+  {
+   "word": "Il",
+   "start": 26.832,
+   "end": 27.192,
+   "score": 0.999
+  },
+  {
+   "word": "a",
+   "start": 27.192,
+   "end": 27.272,
+   "score": 0.999
+  },
+  {
+   "word": "fallu",
+   "start": 27.272,
+   "end": 27.492,
+   "score": 0.999
+  },
+  {
+   "word": "cent",
+   "start": 27.492,
+   "end": 27.672,
+   "score": 0.813
+  },
+  {
+   "word": "ans",
+   "start": 27.672,
+   "end": 27.852,
+   "score": 0.997
+  },
+  {
+   "word": "pour",
+   "start": 27.852,
+   "end": 28.032,
+   "score": 1.0
+  },
+  {
+   "word": "qu",
+   "start": 28.032,
+   "end": 28.152,
+   "score": 1.0
+  },
+  {
+   "word": "'il",
+   "start": 28.152,
+   "end": 28.192,
+   "score": 0.98
+  },
+  {
+   "word": "soit",
+   "start": 28.192,
+   "end": 28.352,
+   "score": 0.999
+  },
+  {
+   "word": "exaucé.",
+   "start": 28.352,
+   "end": 28.772,
+   "score": 0.995
+  },
+  {
+   "word": "En",
+   "start": 29.932,
+   "end": 30.652,
+   "score": 0.939
+  },
+  {
+   "word": "août",
+   "start": 30.652,
+   "end": 30.832,
+   "score": 0.997
+  },
+  {
+   "word": "1914,",
+   "start": 30.832,
+   "end": 31.212,
+   "score": 0.998
+  },
+  {
+   "word": "la",
+   "start": 31.852,
+   "end": 31.932,
+   "score": 1.0
+  },
+  {
+   "word": "guerre",
+   "start": 31.932,
+   "end": 32.112,
+   "score": 0.999
+  },
+  {
+   "word": "éclate.",
+   "start": 32.112,
+   "end": 32.512,
+   "score": 1.0
+  },
+  {
+   "word": "Les",
+   "start": 32.692,
+   "end": 33.172,
+   "score": 1.0
+  },
+  {
+   "word": "âmes",
+   "start": 33.172,
+   "end": 33.412,
+   "score": 0.708
+  },
+  {
+   "word": "partent",
+   "start": 33.412,
+   "end": 33.732,
+   "score": 1.0
+  },
+  {
+   "word": "en",
+   "start": 33.732,
+   "end": 33.912,
+   "score": 0.945
+  },
+  {
+   "word": "pensant",
+   "start": 33.912,
+   "end": 34.172,
+   "score": 1.0
+  },
+  {
+   "word": "être",
+   "start": 34.172,
+   "end": 34.312,
+   "score": 0.999
+  },
+  {
+   "word": "rentrées",
+   "start": 34.312,
+   "end": 34.692,
+   "score": 0.957
+  },
+  {
+   "word": "pour",
+   "start": 34.692,
+   "end": 34.832,
+   "score": 1.0
+  },
+  {
+   "word": "Noël,",
+   "start": 34.832,
+   "end": 35.132,
+   "score": 0.999
+  },
+  {
+   "word": "mais",
+   "start": 35.252,
+   "end": 35.812,
+   "score": 1.0
+  },
+  {
+   "word": "le",
+   "start": 35.812,
+   "end": 35.932,
+   "score": 1.0
+  },
+  {
+   "word": "22",
+   "start": 35.932,
+   "end": 36.152,
+   "score": 0.999
+  },
+  {
+   "word": "août,",
+   "start": 36.152,
+   "end": 36.472,
+   "score": 0.999
+  },
+  {
+   "word": "la",
+   "start": 36.752,
+   "end": 36.812,
+   "score": 1.0
+  },
+  {
+   "word": "France",
+   "start": 36.812,
+   "end": 37.052,
+   "score": 1.0
+  },
+  {
+   "word": "perd",
+   "start": 37.052,
+   "end": 37.292,
+   "score": 0.999
+  },
+  {
+   "word": "27",
+   "start": 37.292,
+   "end": 37.612,
+   "score": 0.999
+  },
+  {
+   "word": "000",
+   "start": 37.612,
+   "end": 37.832,
+   "score": 0.954
+  },
+  {
+   "word": "soldats",
+   "start": 37.832,
+   "end": 38.192,
+   "score": 1.0
+  },
+  {
+   "word": "en",
+   "start": 38.192,
+   "end": 38.292,
+   "score": 1.0
+  },
+  {
+   "word": "une",
+   "start": 38.292,
+   "end": 38.432,
+   "score": 1.0
+  },
+  {
+   "word": "seule",
+   "start": 38.432,
+   "end": 38.592,
+   "score": 0.999
+  },
+  {
+   "word": "journée.",
+   "start": 38.592,
+   "end": 38.872,
+   "score": 1.0
+  },
+  {
+   "word": "C",
+   "start": 39.312,
+   "end": 39.792,
+   "score": 1.0
+  },
+  {
+   "word": "'est",
+   "start": 39.792,
+   "end": 39.852,
+   "score": 1.0
+  },
+  {
+   "word": "le",
+   "start": 39.852,
+   "end": 39.932,
+   "score": 1.0
+  },
+  {
+   "word": "jour",
+   "start": 39.932,
+   "end": 40.052,
+   "score": 1.0
+  },
+  {
+   "word": "le",
+   "start": 40.052,
+   "end": 40.172,
+   "score": 1.0
+  },
+  {
+   "word": "plus",
+   "start": 40.172,
+   "end": 40.332,
+   "score": 1.0
+  },
+  {
+   "word": "sanglant",
+   "start": 40.332,
+   "end": 40.672,
+   "score": 0.813
+  },
+  {
+   "word": "de",
+   "start": 40.672,
+   "end": 40.792,
+   "score": 1.0
+  },
+  {
+   "word": "son",
+   "start": 40.792,
+   "end": 40.932,
+   "score": 1.0
+  },
+  {
+   "word": "histoire.",
+   "start": 40.932,
+   "end": 41.292,
+   "score": 1.0
+  },
+  {
+   "word": "En",
+   "start": 41.672,
+   "end": 42.112,
+   "score": 1.0
+  },
+  {
+   "word": "septembre,",
+   "start": 42.112,
+   "end": 42.572,
+   "score": 1.0
+  },
+  {
+   "word": "la",
+   "start": 42.912,
+   "end": 42.992,
+   "score": 1.0
+  },
+  {
+   "word": "bataille",
+   "start": 42.992,
+   "end": 43.232,
+   "score": 0.999
+  },
+  {
+   "word": "de",
+   "start": 43.232,
+   "end": 43.332,
+   "score": 1.0
+  },
+  {
+   "word": "la",
+   "start": 43.332,
+   "end": 43.452,
+   "score": 0.985
+  },
+  {
+   "word": "Marne",
+   "start": 43.452,
+   "end": 43.732,
+   "score": 0.952
+  },
+  {
+   "word": "arrête",
+   "start": 43.732,
+   "end": 44.132,
+   "score": 0.999
+  },
+  {
+   "word": "les",
+   "start": 44.132,
+   "end": 44.292,
+   "score": 1.0
+  },
+  {
+   "word": "Allemands",
+   "start": 44.292,
+   "end": 44.572,
+   "score": 0.96
+  },
+  {
+   "word": "aux",
+   "start": 44.572,
+   "end": 44.732,
+   "score": 0.99
+  },
+  {
+   "word": "portes",
+   "start": 44.732,
+   "end": 44.972,
+   "score": 0.999
+  },
+  {
+   "word": "de",
+   "start": 44.972,
+   "end": 45.072,
+   "score": 1.0
+  },
+  {
+   "word": "Paris.",
+   "start": 45.072,
+   "end": 45.292,
+   "score": 1.0
+  },
+  {
+   "word": "Puis,",
+   "start": 45.932,
+   "end": 46.162,
+   "score": 0.935
+  },
+  {
+   "word": "les",
+   "start": 46.402,
+   "end": 46.642,
+   "score": 0.999
+  },
+  {
+   "word": "deux",
+   "start": 46.642,
+   "end": 46.762,
+   "score": 0.993
+  },
+  {
+   "word": "armées",
+   "start": 46.762,
+   "end": 47.082,
+   "score": 0.998
+  },
+  {
+   "word": "essayent",
+   "start": 47.082,
+   "end": 47.442,
+   "score": 0.945
+  },
+  {
+   "word": "de",
+   "start": 47.442,
+   "end": 47.522,
+   "score": 0.999
+  },
+  {
+   "word": "se",
+   "start": 47.522,
+   "end": 47.642,
+   "score": 0.998
+  },
+  {
+   "word": "contourner,",
+   "start": 47.642,
+   "end": 48.082,
+   "score": 1.0
+  },
+  {
+   "word": "toujours",
+   "start": 48.222,
+   "end": 48.482,
+   "score": 1.0
+  },
+  {
+   "word": "plus",
+   "start": 48.482,
+   "end": 48.682,
+   "score": 1.0
+  },
+  {
+   "word": "au",
+   "start": 48.682,
+   "end": 48.862,
+   "score": 0.999
+  },
+  {
+   "word": "nord,",
+   "start": 48.862,
+   "end": 49.062,
+   "score": 0.95
+  },
+  {
+   "word": "jusqu",
+   "start": 49.302,
+   "end": 49.422,
+   "score": 0.998
+  },
+  {
+   "word": "'à",
+   "start": 49.422,
+   "end": 49.582,
+   "score": 1.0
+  },
+  {
+   "word": "la",
+   "start": 49.582,
+   "end": 49.682,
+   "score": 0.998
+  },
+  {
+   "word": "mer.",
+   "start": 49.682,
+   "end": 49.902,
+   "score": 0.998
+  },
+  {
+   "word": "A",
+   "start": 50.442,
+   "end": 50.782,
+   "score": 0.667
+  },
+  {
+   "word": "l",
+   "start": 50.782,
+   "end": 50.882,
+   "score": 1.0
+  },
+  {
+   "word": "'automne,",
+   "start": 50.882,
+   "end": 51.202,
+   "score": 1.0
+  },
+  {
+   "word": "plus",
+   "start": 51.402,
+   "end": 51.702,
+   "score": 0.999
+  },
+  {
+   "word": "personne",
+   "start": 51.702,
+   "end": 52.062,
+   "score": 1.0
+  },
+  {
+   "word": "ne",
+   "start": 52.062,
+   "end": 52.242,
+   "score": 1.0
+  },
+  {
+   "word": "peut",
+   "start": 52.242,
+   "end": 52.382,
+   "score": 0.999
+  },
+  {
+   "word": "avancer.",
+   "start": 52.382,
+   "end": 52.782,
+   "score": 1.0
+  },
+  {
+   "word": "La",
+   "start": 53.182,
+   "end": 53.582,
+   "score": 0.999
+  },
+  {
+   "word": "guerre",
+   "start": 53.582,
+   "end": 53.722,
+   "score": 0.99
+  },
+  {
+   "word": "de",
+   "start": 53.722,
+   "end": 53.842,
+   "score": 0.998
+  },
+  {
+   "word": "mouvement",
+   "start": 53.842,
+   "end": 54.122,
+   "score": 0.937
+  },
+  {
+   "word": "fait",
+   "start": 54.122,
+   "end": 54.362,
+   "score": 0.999
+  },
+  {
+   "word": "place",
+   "start": 54.362,
+   "end": 54.622,
+   "score": 0.999
+  },
+  {
+   "word": "à",
+   "start": 54.622,
+   "end": 54.722,
+   "score": 1.0
+  },
+  {
+   "word": "la",
+   "start": 54.722,
+   "end": 54.862,
+   "score": 1.0
+  },
+  {
+   "word": "guerre",
+   "start": 54.862,
+   "end": 55.082,
+   "score": 0.989
+  },
+  {
+   "word": "des",
+   "start": 55.082,
+   "end": 55.242,
+   "score": 0.999
+  },
+  {
+   "word": "tranchées.",
+   "start": 55.242,
+   "end": 55.642,
+   "score": 0.995
+  },
+  {
+   "word": "Fin",
+   "start": 56.322,
+   "end": 56.622,
+   "score": 0.998
+  },
+  {
+   "word": "novembre,",
+   "start": 56.622,
+   "end": 56.982,
+   "score": 0.999
+  },
+  {
+   "word": "une",
+   "start": 57.222,
+   "end": 57.442,
+   "score": 0.999
+  },
+  {
+   "word": "ligne",
+   "start": 57.442,
+   "end": 57.662,
+   "score": 1.0
+  },
+  {
+   "word": "continue",
+   "start": 57.662,
+   "end": 58.022,
+   "score": 0.996
+  },
+  {
+   "word": "de",
+   "start": 58.022,
+   "end": 58.162,
+   "score": 1.0
+  },
+  {
+   "word": "trancher",
+   "start": 58.162,
+   "end": 58.482,
+   "score": 0.887
+  },
+  {
+   "word": "coupe",
+   "start": 58.482,
+   "end": 58.742,
+   "score": 0.987
+  },
+  {
+   "word": "l",
+   "start": 58.742,
+   "end": 58.882,
+   "score": 0.999
+  },
+  {
+   "word": "'Europe",
+   "start": 58.882,
+   "end": 59.002,
+   "score": 0.999
+  },
+  {
+   "word": "en",
+   "start": 59.002,
+   "end": 59.182,
+   "score": 1.0
+  },
+  {
+   "word": "deux,",
+   "start": 59.182,
+   "end": 59.302,
+   "score": 0.999
+  },
+  {
+   "word": "de",
+   "start": 59.462,
+   "end": 59.702,
+   "score": 1.0
+  },
+  {
+   "word": "la",
+   "start": 59.702,
+   "end": 59.802,
+   "score": 1.0
+  },
+  {
+   "word": "mer",
+   "start": 59.802,
+   "end": 59.962,
+   "score": 0.999
+  },
+  {
+   "word": "du",
+   "start": 59.962,
+   "end": 60.082,
+   "score": 1.0
+  },
+  {
+   "word": "nord",
+   "start": 60.082,
+   "end": 60.322,
+   "score": 0.825
+  },
+  {
+   "word": "jusqu",
+   "start": 60.322,
+   "end": 60.602,
+   "score": 0.997
+  },
+  {
+   "word": "'à",
+   "start": 60.602,
+   "end": 60.802,
+   "score": 1.0
+  },
+  {
+   "word": "la",
+   "start": 60.802,
+   "end": 60.862,
+   "score": 1.0
+  },
+  {
+   "word": "Suisse.",
+   "start": 60.862,
+   "end": 61.202,
+   "score": 0.997
+  },
+  {
+   "word": "En",
+   "start": 61.662,
+   "end": 61.982,
+   "score": 0.999
+  },
+  {
+   "word": "cinq",
+   "start": 61.982,
+   "end": 62.182,
+   "score": 0.813
+  },
+  {
+   "word": "mois,",
+   "start": 62.182,
+   "end": 62.382,
+   "score": 1.0
+  },
+  {
+   "word": "la",
+   "start": 62.802,
+   "end": 62.882,
+   "score": 1.0
+  },
+  {
+   "word": "France",
+   "start": 62.882,
+   "end": 63.122,
+   "score": 1.0
+  },
+  {
+   "word": "a",
+   "start": 63.122,
+   "end": 63.262,
+   "score": 1.0
+  },
+  {
+   "word": "déjà",
+   "start": 63.262,
+   "end": 63.422,
+   "score": 1.0
+  },
+  {
+   "word": "perdu",
+   "start": 63.422,
+   "end": 63.702,
+   "score": 0.997
+  },
+  {
+   "word": "environ",
+   "start": 63.702,
+   "end": 64.022,
+   "score": 1.0
+  },
+  {
+   "word": "300",
+   "start": 64.022,
+   "end": 64.442,
+   "score": 0.997
+  },
+  {
+   "word": "000",
+   "start": 64.442,
+   "end": 64.622,
+   "score": 0.953
+  },
+  {
+   "word": "hommes.",
+   "start": 64.622,
+   "end": 64.842,
+   "score": 0.999
+  },
+  {
+   "word": "Et",
+   "start": 65.082,
+   "end": 65.462,
+   "score": 0.992
+  },
+  {
+   "word": "la",
+   "start": 65.462,
+   "end": 65.562,
+   "score": 1.0
+  },
+  {
+   "word": "guerre,",
+   "start": 65.562,
+   "end": 65.862,
+   "score": 1.0
+  },
+  {
+   "word": "qui",
+   "start": 66.042,
+   "end": 66.462,
+   "score": 1.0
+  },
+  {
+   "word": "devait",
+   "start": 66.462,
+   "end": 66.762,
+   "score": 1.0
+  },
+  {
+   "word": "être",
+   "start": 66.762,
+   "end": 67.002,
+   "score": 1.0
+  },
+  {
+   "word": "courte,",
+   "start": 67.002,
+   "end": 67.442,
+   "score": 1.0
+  },
+  {
+   "word": "ne",
+   "start": 67.542,
+   "end": 67.622,
+   "score": 1.0
+  },
+  {
+   "word": "fait",
+   "start": 67.622,
+   "end": 67.802,
+   "score": 1.0
+  },
+  {
+   "word": "que",
+   "start": 67.802,
+   "end": 67.982,
+   "score": 1.0
+  },
+  {
+   "word": "commencer.",
+   "start": 67.982,
+   "end": 68.462,
+   "score": 1.0
+  },
+  {
+   "word": "Décembre",
+   "start": 70.238,
+   "end": 70.678,
+   "score": 0.975
+  },
+  {
+   "word": "1914,",
+   "start": 70.678,
+   "end": 71.118,
+   "score": 0.998
+  },
+  {
+   "word": "il",
+   "start": 71.758,
+   "end": 72.158,
+   "score": 0.997
+  },
+  {
+   "word": "pleut",
+   "start": 72.158,
+   "end": 72.398,
+   "score": 0.998
+  },
+  {
+   "word": "presque",
+   "start": 72.398,
+   "end": 72.738,
+   "score": 1.0
+  },
+  {
+   "word": "sans",
+   "start": 72.738,
+   "end": 72.978,
+   "score": 1.0
+  },
+  {
+   "word": "arrêt.",
+   "start": 72.978,
+   "end": 73.298,
+   "score": 0.999
+  },
+  {
+   "word": "Les",
+   "start": 73.578,
+   "end": 74.018,
+   "score": 1.0
+  },
+  {
+   "word": "tranchées",
+   "start": 74.018,
+   "end": 74.318,
+   "score": 0.997
+  },
+  {
+   "word": "se",
+   "start": 74.318,
+   "end": 74.458,
+   "score": 1.0
+  },
+  {
+   "word": "remplissent",
+   "start": 74.458,
+   "end": 74.758,
+   "score": 0.999
+  },
+  {
+   "word": "d",
+   "start": 74.758,
+   "end": 74.838,
+   "score": 1.0
+  },
+  {
+   "word": "'eau.",
+   "start": 74.838,
+   "end": 74.918,
+   "score": 1.0
+  },
+  {
+   "word": "Les",
+   "start": 75.178,
+   "end": 75.478,
+   "score": 1.0
+  },
+  {
+   "word": "hommes",
+   "start": 75.478,
+   "end": 75.658,
+   "score": 1.0
+  },
+  {
+   "word": "vivent",
+   "start": 75.658,
+   "end": 75.898,
+   "score": 0.999
+  },
+  {
+   "word": "dans",
+   "start": 75.898,
+   "end": 75.998,
+   "score": 1.0
+  },
+  {
+   "word": "la",
+   "start": 75.998,
+   "end": 76.118,
+   "score": 1.0
+  },
+  {
+   "word": "boue",
+   "start": 76.118,
+   "end": 76.298,
+   "score": 0.998
+  },
+  {
+   "word": "jusqu",
+   "start": 76.298,
+   "end": 76.438,
+   "score": 0.999
+  },
+  {
+   "word": "'aux",
+   "start": 76.438,
+   "end": 76.598,
+   "score": 0.745
+  },
+  {
+   "word": "genoux,",
+   "start": 76.598,
+   "end": 76.858,
+   "score": 0.999
+  },
+  {
+   "word": "parfois",
+   "start": 76.998,
+   "end": 77.198,
+   "score": 1.0
+  },
+  {
+   "word": "jusqu",
+   "start": 77.198,
+   "end": 77.398,
+   "score": 1.0
+  },
+  {
+   "word": "'à",
+   "start": 77.398,
+   "end": 77.518,
+   "score": 1.0
+  },
+  {
+   "word": "la",
+   "start": 77.518,
+   "end": 77.638,
+   "score": 1.0
+  },
+  {
+   "word": "taille.",
+   "start": 77.638,
+   "end": 77.878,
+   "score": 1.0
+  },
+  {
+   "word": "Les",
+   "start": 78.198,
+   "end": 78.578,
+   "score": 1.0
+  },
+  {
+   "word": "piégés",
+   "start": 78.578,
+   "end": 78.918,
+   "score": 0.936
+  },
+  {
+   "word": "les",
+   "start": 78.918,
+   "end": 79.058,
+   "score": 0.994
+  },
+  {
+   "word": "pourrissent",
+   "start": 79.058,
+   "end": 79.478,
+   "score": 0.832
+  },
+  {
+   "word": "dans",
+   "start": 79.478,
+   "end": 79.598,
+   "score": 0.999
+  },
+  {
+   "word": "des",
+   "start": 79.598,
+   "end": 79.718,
+   "score": 1.0
+  },
+  {
+   "word": "chaussures",
+   "start": 79.718,
+   "end": 80.018,
+   "score": 1.0
+  },
+  {
+   "word": "qui",
+   "start": 80.018,
+   "end": 80.138,
+   "score": 0.999
+  },
+  {
+   "word": "ne",
+   "start": 80.138,
+   "end": 80.218,
+   "score": 1.0
+  },
+  {
+   "word": "sèchent",
+   "start": 80.218,
+   "end": 80.398,
+   "score": 0.91
+  },
+  {
+   "word": "jamais.",
+   "start": 80.398,
+   "end": 80.638,
+   "score": 1.0
+  },
+  {
+   "word": "Il",
+   "start": 81.038,
+   "end": 81.398,
+   "score": 0.995
+  },
+  {
+   "word": "y",
+   "start": 81.398,
+   "end": 81.478,
+   "score": 1.0
+  },
+  {
+   "word": "a",
+   "start": 81.478,
+   "end": 81.538,
+   "score": 1.0
+  },
+  {
+   "word": "les",
+   "start": 81.538,
+   "end": 81.638,
+   "score": 1.0
+  },
+  {
+   "word": "rats,",
+   "start": 81.638,
+   "end": 81.858,
+   "score": 0.999
+  },
+  {
+   "word": "gros",
+   "start": 82.058,
+   "end": 82.478,
+   "score": 0.999
+  },
+  {
+   "word": "comme",
+   "start": 82.478,
+   "end": 82.678,
+   "score": 1.0
+  },
+  {
+   "word": "des",
+   "start": 82.678,
+   "end": 82.798,
+   "score": 0.999
+  },
+  {
+   "word": "chats",
+   "start": 82.798,
+   "end": 82.978,
+   "score": 0.999
+  },
+  {
+   "word": "qui",
+   "start": 82.978,
+   "end": 83.158,
+   "score": 0.645
+  },
+  {
+   "word": "se",
+   "start": 83.158,
+   "end": 83.298,
+   "score": 1.0
+  },
+  {
+   "word": "nourrissent",
+   "start": 83.298,
+   "end": 83.578,
+   "score": 1.0
+  },
+  {
+   "word": "des",
+   "start": 83.578,
+   "end": 83.698,
+   "score": 1.0
+  },
+  {
+   "word": "morts,",
+   "start": 83.698,
+   "end": 83.958,
+   "score": 0.997
+  },
+  {
+   "word": "et",
+   "start": 84.078,
+   "end": 84.498,
+   "score": 1.0
+  },
+  {
+   "word": "les",
+   "start": 84.498,
+   "end": 84.618,
+   "score": 0.999
+  },
+  {
+   "word": "poux,",
+   "start": 84.618,
+   "end": 84.898,
+   "score": 0.962
+  },
+  {
+   "word": "que",
+   "start": 84.958,
+   "end": 85.118,
+   "score": 1.0
+  },
+  {
+   "word": "les",
+   "start": 85.118,
+   "end": 85.238,
+   "score": 1.0
+  },
+  {
+   "word": "français",
+   "start": 85.238,
+   "end": 85.478,
+   "score": 0.637
+  },
+  {
+   "word": "appellent",
+   "start": 85.478,
+   "end": 85.838,
+   "score": 0.999
+  },
+  {
+   "word": "les",
+   "start": 85.838,
+   "end": 85.958,
+   "score": 0.999
+  },
+  {
+   "word": "totaux.",
+   "start": 85.958,
+   "end": 86.338,
+   "score": 0.702
+  },
+  {
+   "word": "Il",
+   "start": 86.618,
+   "end": 86.998,
+   "score": 0.999
+  },
+  {
+   "word": "y",
+   "start": 86.998,
+   "end": 87.038,
+   "score": 1.0
+  },
+  {
+   "word": "a",
+   "start": 87.038,
+   "end": 87.078,
+   "score": 0.999
+  },
+  {
+   "word": "le",
+   "start": 87.078,
+   "end": 87.178,
+   "score": 1.0
+  },
+  {
+   "word": "froid,",
+   "start": 87.178,
+   "end": 87.498,
+   "score": 0.999
+  },
+  {
+   "word": "la",
+   "start": 87.758,
+   "end": 87.938,
+   "score": 1.0
+  },
+  {
+   "word": "faim,",
+   "start": 87.938,
+   "end": 88.198,
+   "score": 0.983
+  },
+  {
+   "word": "la",
+   "start": 88.518,
+   "end": 88.698,
+   "score": 1.0
+  },
+  {
+   "word": "soupe",
+   "start": 88.698,
+   "end": 88.958,
+   "score": 0.999
+  },
+  {
+   "word": "qui",
+   "start": 88.958,
+   "end": 89.078,
+   "score": 1.0
+  },
+  {
+   "word": "arrive",
+   "start": 89.078,
+   "end": 89.238,
+   "score": 0.992
+  },
+  {
+   "word": "froide",
+   "start": 89.238,
+   "end": 89.498,
+   "score": 0.999
+  },
+  {
+   "word": "des",
+   "start": 89.498,
+   "end": 89.618,
+   "score": 0.997
+  },
+  {
+   "word": "cuisines",
+   "start": 89.618,
+   "end": 89.918,
+   "score": 0.996
+  },
+  {
+   "word": "à",
+   "start": 89.918,
+   "end": 90.038,
+   "score": 1.0
+  },
+  {
+   "word": "l",
+   "start": 90.038,
+   "end": 90.078,
+   "score": 1.0
+  },
+  {
+   "word": "'arrière,",
+   "start": 90.078,
+   "end": 90.398,
+   "score": 1.0
+  },
+  {
+   "word": "et",
+   "start": 90.598,
+   "end": 90.798,
+   "score": 1.0
+  },
+  {
+   "word": "le",
+   "start": 90.798,
+   "end": 90.898,
+   "score": 1.0
+  },
+  {
+   "word": "vin,",
+   "start": 90.898,
+   "end": 91.058,
+   "score": 0.999
+  },
+  {
+   "word": "le",
+   "start": 91.318,
+   "end": 91.658,
+   "score": 1.0
+  },
+  {
+   "word": "pinard",
+   "start": 91.658,
+   "end": 92.078,
+   "score": 0.996
+  },
+  {
+   "word": "pour",
+   "start": 92.078,
+   "end": 92.298,
+   "score": 0.825
+  },
+  {
+   "word": "tenir.",
+   "start": 92.298,
+   "end": 92.538,
+   "score": 1.0
+  },
+  {
+   "word": "La",
+   "start": 93.078,
+   "end": 93.498,
+   "score": 1.0
+  },
+  {
+   "word": "grande",
+   "start": 93.498,
+   "end": 93.718,
+   "score": 0.901
+  },
+  {
+   "word": "guerre",
+   "start": 93.718,
+   "end": 93.978,
+   "score": 1.0
+  },
+  {
+   "word": "fait",
+   "start": 93.978,
+   "end": 94.158,
+   "score": 1.0
+  },
+  {
+   "word": "vivre",
+   "start": 94.158,
+   "end": 94.398,
+   "score": 1.0
+  },
+  {
+   "word": "un",
+   "start": 94.398,
+   "end": 94.538,
+   "score": 1.0
+  },
+  {
+   "word": "enfer",
+   "start": 94.538,
+   "end": 94.818,
+   "score": 0.998
+  },
+  {
+   "word": "aux",
+   "start": 94.818,
+   "end": 95.038,
+   "score": 1.0
+  },
+  {
+   "word": "hommes.",
+   "start": 95.038,
+   "end": 95.218,
+   "score": 1.0
+  },
+  {
+   "word": "Entre",
+   "start": 96.143,
+   "end": 96.403,
+   "score": 0.899
+  },
+  {
+   "word": "les",
+   "start": 96.403,
+   "end": 96.563,
+   "score": 0.994
+  },
+  {
+   "word": "lignes,",
+   "start": 96.563,
+   "end": 96.863,
+   "score": 0.998
+  },
+  {
+   "word": "il",
+   "start": 97.023,
+   "end": 97.103,
+   "score": 0.993
+  },
+  {
+   "word": "y",
+   "start": 97.103,
+   "end": 97.163,
+   "score": 0.994
+  },
+  {
+   "word": "a",
+   "start": 97.163,
+   "end": 97.223,
+   "score": 0.97
+  },
+  {
+   "word": "le",
+   "start": 97.223,
+   "end": 97.303,
+   "score": 0.987
+  },
+  {
+   "word": "no",
+   "start": 97.303,
+   "end": 97.403,
+   "score": 0.424
+  },
+  {
+   "word": "man's",
+   "start": 97.403,
+   "end": 97.643,
+   "score": 0.939
+  },
+  {
+   "word": "land,",
+   "start": 97.643,
+   "end": 97.863,
+   "score": 0.998
+  },
+  {
+   "word": "une",
+   "start": 98.123,
+   "end": 98.363,
+   "score": 0.993
+  },
+  {
+   "word": "bande",
+   "start": 98.363,
+   "end": 98.583,
+   "score": 0.989
+  },
+  {
+   "word": "de",
+   "start": 98.583,
+   "end": 98.743,
+   "score": 0.995
+  },
+  {
+   "word": "terre",
+   "start": 98.743,
+   "end": 98.883,
+   "score": 0.875
+  },
+  {
+   "word": "défoncée",
+   "start": 98.883,
+   "end": 99.443,
+   "score": 0.987
+  },
+  {
+   "word": "où",
+   "start": 99.443,
+   "end": 99.823,
+   "score": 0.74
+  },
+  {
+   "word": "se",
+   "start": 99.823,
+   "end": 99.923,
+   "score": 0.995
+  },
+  {
+   "word": "trouvent",
+   "start": 99.923,
+   "end": 100.183,
+   "score": 0.987
+  },
+  {
+   "word": "les",
+   "start": 100.183,
+   "end": 100.323,
+   "score": 0.996
+  },
+  {
+   "word": "corps",
+   "start": 100.323,
+   "end": 100.583,
+   "score": 0.993
+  },
+  {
+   "word": "des",
+   "start": 100.583,
+   "end": 100.703,
+   "score": 0.94
+  },
+  {
+   "word": "camarades",
+   "start": 100.703,
+   "end": 101.143,
+   "score": 0.997
+  },
+  {
+   "word": "tués",
+   "start": 101.143,
+   "end": 101.383,
+   "score": 0.986
+  },
+  {
+   "word": "lors",
+   "start": 101.383,
+   "end": 101.523,
+   "score": 0.995
+  },
+  {
+   "word": "des",
+   "start": 101.523,
+   "end": 101.663,
+   "score": 0.991
+  },
+  {
+   "word": "attaques",
+   "start": 101.663,
+   "end": 101.943,
+   "score": 0.995
+  },
+  {
+   "word": "précédentes.",
+   "start": 101.943,
+   "end": 102.463,
+   "score": 0.996
+  },
+  {
+   "word": "Personne",
+   "start": 103.123,
+   "end": 103.563,
+   "score": 0.99
+  },
+  {
+   "word": "ne",
+   "start": 103.563,
+   "end": 103.663,
+   "score": 0.997
+  },
+  {
+   "word": "peut",
+   "start": 103.663,
+   "end": 103.783,
+   "score": 0.98
+  },
+  {
+   "word": "aller",
+   "start": 103.783,
+   "end": 103.903,
+   "score": 0.987
+  },
+  {
+   "word": "les",
+   "start": 103.903,
+   "end": 104.043,
+   "score": 0.995
+  },
+  {
+   "word": "chercher.",
+   "start": 104.043,
+   "end": 104.263,
+   "score": 0.999
+  },
+  {
+   "word": "Pour",
+   "start": 105.083,
+   "end": 105.494,
+   "score": 0.955
+  },
+  {
+   "word": "Noël,",
+   "start": 105.494,
+   "end": 105.814,
+   "score": 0.999
+  },
+  {
+   "word": "chaque",
+   "start": 106.074,
+   "end": 106.454,
+   "score": 0.999
+  },
+  {
+   "word": "Britannique",
+   "start": 106.454,
+   "end": 106.914,
+   "score": 0.949
+  },
+  {
+   "word": "reçoit",
+   "start": 106.914,
+   "end": 107.134,
+   "score": 0.999
+  },
+  {
+   "word": "une",
+   "start": 107.134,
+   "end": 107.254,
+   "score": 1.0
+  },
+  {
+   "word": "petite",
+   "start": 107.254,
+   "end": 107.454,
+   "score": 1.0
+  },
+  {
+   "word": "boîte",
+   "start": 107.454,
+   "end": 107.794,
+   "score": 1.0
+  },
+  {
+   "word": "au",
+   "start": 107.794,
+   "end": 108.034,
+   "score": 0.977
+  },
+  {
+   "word": "nom",
+   "start": 108.034,
+   "end": 108.134,
+   "score": 1.0
+  },
+  {
+   "word": "de",
+   "start": 108.134,
+   "end": 108.254,
+   "score": 1.0
+  },
+  {
+   "word": "la",
+   "start": 108.254,
+   "end": 108.354,
+   "score": 1.0
+  },
+  {
+   "word": "princesse",
+   "start": 108.354,
+   "end": 108.794,
+   "score": 0.966
+  },
+  {
+   "word": "Marie,",
+   "start": 108.794,
+   "end": 109.074,
+   "score": 0.998
+  },
+  {
+   "word": "avec",
+   "start": 109.354,
+   "end": 109.854,
+   "score": 1.0
+  },
+  {
+   "word": "du",
+   "start": 109.854,
+   "end": 109.994,
+   "score": 1.0
+  },
+  {
+   "word": "tabac",
+   "start": 109.994,
+   "end": 110.254,
+   "score": 1.0
+  },
+  {
+   "word": "ou",
+   "start": 110.254,
+   "end": 110.334,
+   "score": 0.992
+  },
+  {
+   "word": "des",
+   "start": 110.334,
+   "end": 110.434,
+   "score": 1.0
+  },
+  {
+   "word": "friandises.",
+   "start": 110.434,
+   "end": 110.914,
+   "score": 0.999
+  },
+  {
+   "word": "Les",
+   "start": 111.174,
+   "end": 111.674,
+   "score": 1.0
+  },
+  {
+   "word": "Allemands",
+   "start": 111.674,
+   "end": 111.974,
+   "score": 0.981
+  },
+  {
+   "word": "reçoivent",
+   "start": 111.974,
+   "end": 112.454,
+   "score": 1.0
+  },
+  {
+   "word": "des",
+   "start": 112.454,
+   "end": 112.554,
+   "score": 1.0
+  },
+  {
+   "word": "milliers",
+   "start": 112.554,
+   "end": 112.774,
+   "score": 1.0
+  },
+  {
+   "word": "de",
+   "start": 112.774,
+   "end": 112.894,
+   "score": 1.0
+  },
+  {
+   "word": "petits",
+   "start": 112.894,
+   "end": 113.094,
+   "score": 1.0
+  },
+  {
+   "word": "sapins",
+   "start": 113.094,
+   "end": 113.434,
+   "score": 0.999
+  },
+  {
+   "word": "de",
+   "start": 113.434,
+   "end": 113.574,
+   "score": 1.0
+  },
+  {
+   "word": "chez",
+   "start": 113.574,
+   "end": 113.694,
+   "score": 1.0
+  },
+  {
+   "word": "eux.",
+   "start": 113.694,
+   "end": 113.854,
+   "score": 1.0
+  },
+  {
+   "word": "Les",
+   "start": 114.254,
+   "end": 114.554,
+   "score": 1.0
+  },
+  {
+   "word": "Français,",
+   "start": 114.554,
+   "end": 114.854,
+   "score": 0.992
+  },
+  {
+   "word": "eux,",
+   "start": 114.994,
+   "end": 115.134,
+   "score": 1.0
+  },
+  {
+   "word": "n",
+   "start": 115.294,
+   "end": 115.574,
+   "score": 1.0
+  },
+  {
+   "word": "'ont",
+   "start": 115.574,
+   "end": 115.594,
+   "score": 1.0
+  },
+  {
+   "word": "pas",
+   "start": 115.594,
+   "end": 115.754,
+   "score": 1.0
+  },
+  {
+   "word": "de",
+   "start": 115.754,
+   "end": 115.874,
+   "score": 1.0
+  },
+  {
+   "word": "cadeau",
+   "start": 115.874,
+   "end": 116.114,
+   "score": 0.871
+  },
+  {
+   "word": "officiel.",
+   "start": 116.114,
+   "end": 116.534,
+   "score": 0.999
+  },
+  {
+   "word": "Ce",
+   "start": 116.714,
+   "end": 116.854,
+   "score": 0.999
+  },
+  {
+   "word": "sont",
+   "start": 116.854,
+   "end": 116.974,
+   "score": 1.0
+  },
+  {
+   "word": "les",
+   "start": 116.974,
+   "end": 117.094,
+   "score": 0.999
+  },
+  {
+   "word": "familles",
+   "start": 117.094,
+   "end": 117.374,
+   "score": 1.0
+  },
+  {
+   "word": "qui",
+   "start": 117.374,
+   "end": 117.534,
+   "score": 1.0
+  },
+  {
+   "word": "envoient",
+   "start": 117.534,
+   "end": 117.794,
+   "score": 0.999
+  },
+  {
+   "word": "des",
+   "start": 117.794,
+   "end": 117.914,
+   "score": 1.0
+  },
+  {
+   "word": "colis,",
+   "start": 117.914,
+   "end": 118.174,
+   "score": 0.999
+  },
+  {
+   "word": "du",
+   "start": 118.514,
+   "end": 118.794,
+   "score": 1.0
+  },
+  {
+   "word": "saucisson,",
+   "start": 118.794,
+   "end": 119.314,
+   "score": 0.999
+  },
+  {
+   "word": "du",
+   "start": 119.534,
+   "end": 119.614,
+   "score": 1.0
+  },
+  {
+   "word": "tabac",
+   "start": 119.614,
+   "end": 119.954,
+   "score": 1.0
+  },
+  {
+   "word": "et",
+   "start": 119.954,
+   "end": 120.394,
+   "score": 0.805
+  },
+  {
+   "word": "des",
+   "start": 120.394,
+   "end": 120.514,
+   "score": 1.0
+  },
+  {
+   "word": "chaussettes",
+   "start": 120.514,
+   "end": 120.814,
+   "score": 1.0
+  },
+  {
+   "word": "tricotées",
+   "start": 120.814,
+   "end": 121.254,
+   "score": 0.998
+  },
+  {
+   "word": "par",
+   "start": 121.254,
+   "end": 121.394,
+   "score": 1.0
+  },
+  {
+   "word": "les",
+   "start": 121.394,
+   "end": 121.494,
+   "score": 1.0
+  },
+  {
+   "word": "femmes",
+   "start": 121.494,
+   "end": 121.694,
+   "score": 1.0
+  },
+  {
+   "word": "restées",
+   "start": 121.694,
+   "end": 121.974,
+   "score": 1.0
+  },
+  {
+   "word": "à",
+   "start": 121.974,
+   "end": 122.094,
+   "score": 1.0
+  },
+  {
+   "word": "l",
+   "start": 122.094,
+   "end": 122.134,
+   "score": 1.0
+  },
+  {
+   "word": "'arrière.",
+   "start": 122.134,
+   "end": 122.414,
+   "score": 1.0
+  },
+  {
+   "word": "Trois",
+   "start": 123.134,
+   "end": 123.394,
+   "score": 0.998
+  },
+  {
+   "word": "armées,",
+   "start": 123.394,
+   "end": 123.654,
+   "score": 0.997
+  },
+  {
+   "word": "trois",
+   "start": 124.034,
+   "end": 124.194,
+   "score": 0.999
+  },
+  {
+   "word": "langues",
+   "start": 124.194,
+   "end": 124.514,
+   "score": 1.0
+  },
+  {
+   "word": "et",
+   "start": 124.514,
+   "end": 124.714,
+   "score": 0.996
+  },
+  {
+   "word": "la",
+   "start": 124.714,
+   "end": 124.834,
+   "score": 1.0
+  },
+  {
+   "word": "même",
+   "start": 124.834,
+   "end": 124.994,
+   "score": 1.0
+  },
+  {
+   "word": "misère.",
+   "start": 124.994,
+   "end": 125.394,
+   "score": 1.0
+  },
+  {
+   "word": "Le",
+   "start": 126.094,
+   "end": 126.534,
+   "score": 1.0
+  },
+  {
+   "word": "7",
+   "start": 126.534,
+   "end": 126.714,
+   "score": 1.0
+  },
+  {
+   "word": "décembre,",
+   "start": 126.714,
+   "end": 127.114,
+   "score": 1.0
+  },
+  {
+   "word": "le",
+   "start": 127.354,
+   "end": 127.614,
+   "score": 1.0
+  },
+  {
+   "word": "pape",
+   "start": 127.614,
+   "end": 127.774,
+   "score": 0.993
+  },
+  {
+   "word": "Benoît",
+   "start": 127.774,
+   "end": 128.034,
+   "score": 0.989
+  },
+  {
+   "word": "XV",
+   "start": 128.034,
+   "end": 128.334,
+   "score": 0.986
+  },
+  {
+   "word": "demande",
+   "start": 128.334,
+   "end": 128.794,
+   "score": 0.998
+  },
+  {
+   "word": "une",
+   "start": 128.794,
+   "end": 128.954,
+   "score": 1.0
+  },
+  {
+   "word": "trêve",
+   "start": 128.954,
+   "end": 129.254,
+   "score": 0.998
+  },
+  {
+   "word": "pour",
+   "start": 129.254,
+   "end": 129.394,
+   "score": 1.0
+  },
+  {
+   "word": "Noël,",
+   "start": 129.394,
+   "end": 129.654,
+   "score": 1.0
+  },
+  {
+   "word": "mais",
+   "start": 129.854,
+   "end": 130.254,
+   "score": 1.0
+  },
+  {
+   "word": "les",
+   "start": 130.254,
+   "end": 130.374,
+   "score": 1.0
+  },
+  {
+   "word": "gouvernements",
+   "start": 130.374,
+   "end": 130.814,
+   "score": 0.999
+  },
+  {
+   "word": "refusent.",
+   "start": 130.814,
+   "end": 131.294,
+   "score": 0.999
+  },
+  {
+   "word": "Les",
+   "start": 131.554,
+   "end": 132.074,
+   "score": 0.999
+  },
+  {
+   "word": "soldats",
+   "start": 132.074,
+   "end": 132.374,
+   "score": 1.0
+  },
+  {
+   "word": "vont",
+   "start": 132.374,
+   "end": 132.574,
+   "score": 0.973
+  },
+  {
+   "word": "en",
+   "start": 132.574,
+   "end": 132.714,
+   "score": 0.991
+  },
+  {
+   "word": "décider",
+   "start": 132.714,
+   "end": 132.954,
+   "score": 0.999
+  },
+  {
+   "word": "autrement.",
+   "start": 132.954,
+   "end": 133.334,
+   "score": 1.0
+  },
+  {
+   "word": "Le",
+   "start": 134.436,
+   "end": 134.606,
+   "score": 0.508
+  },
+  {
+   "word": "24",
+   "start": 134.606,
+   "end": 134.906,
+   "score": 0.984
+  },
+  {
+   "word": "décembre",
+   "start": 134.906,
+   "end": 135.566,
+   "score": 0.999
+  },
+  {
+   "word": "au",
+   "start": 135.566,
+   "end": 135.686,
+   "score": 0.989
+  },
+  {
+   "word": "soir,",
+   "start": 135.686,
+   "end": 135.986,
+   "score": 1.0
+  },
+  {
+   "word": "particulièrement",
+   "start": 136.266,
+   "end": 137.026,
+   "score": 0.999
+  },
+  {
+   "word": "en",
+   "start": 137.026,
+   "end": 137.186,
+   "score": 1.0
+  },
+  {
+   "word": "Flandre",
+   "start": 137.186,
+   "end": 137.546,
+   "score": 0.986
+  },
+  {
+   "word": "et",
+   "start": 137.546,
+   "end": 137.746,
+   "score": 0.994
+  },
+  {
+   "word": "face",
+   "start": 137.746,
+   "end": 137.926,
+   "score": 1.0
+  },
+  {
+   "word": "aux",
+   "start": 137.926,
+   "end": 138.026,
+   "score": 0.997
+  },
+  {
+   "word": "Britanniques,",
+   "start": 138.026,
+   "end": 138.486,
+   "score": 0.927
+  },
+  {
+   "word": "des",
+   "start": 138.726,
+   "end": 139.046,
+   "score": 1.0
+  },
+  {
+   "word": "lanternes",
+   "start": 139.046,
+   "end": 139.486,
+   "score": 1.0
+  },
+  {
+   "word": "apparaissent",
+   "start": 139.486,
+   "end": 139.806,
+   "score": 0.999
+  },
+  {
+   "word": "sur",
+   "start": 139.806,
+   "end": 139.946,
+   "score": 1.0
+  },
+  {
+   "word": "les",
+   "start": 139.946,
+   "end": 140.046,
+   "score": 1.0
+  },
+  {
+   "word": "parapets",
+   "start": 140.046,
+   "end": 140.406,
+   "score": 0.965
+  },
+  {
+   "word": "allemands.",
+   "start": 140.406,
+   "end": 140.646,
+   "score": 0.996
+  },
+  {
+   "word": "Les",
+   "start": 140.966,
+   "end": 141.486,
+   "score": 0.997
+  },
+  {
+   "word": "sapins",
+   "start": 141.486,
+   "end": 141.746,
+   "score": 0.998
+  },
+  {
+   "word": "sont",
+   "start": 141.746,
+   "end": 141.906,
+   "score": 1.0
+  },
+  {
+   "word": "allumés",
+   "start": 141.906,
+   "end": 142.266,
+   "score": 1.0
+  },
+  {
+   "word": "et",
+   "start": 142.266,
+   "end": 142.486,
+   "score": 0.998
+  },
+  {
+   "word": "on",
+   "start": 142.486,
+   "end": 142.646,
+   "score": 0.987
+  },
+  {
+   "word": "chante.",
+   "start": 142.646,
+   "end": 143.026,
+   "score": 0.996
+  },
+  {
+   "word": "Des",
+   "start": 143.366,
+   "end": 143.706,
+   "score": 0.943
+  },
+  {
+   "word": "Britanniques",
+   "start": 143.706,
+   "end": 144.126,
+   "score": 0.997
+  },
+  {
+   "word": "répondent",
+   "start": 144.126,
+   "end": 144.466,
+   "score": 0.998
+  },
+  {
+   "word": "par",
+   "start": 144.466,
+   "end": 144.566,
+   "score": 0.999
+  },
+  {
+   "word": "leur",
+   "start": 144.566,
+   "end": 144.726,
+   "score": 0.956
+  },
+  {
+   "word": "chant",
+   "start": 144.726,
+   "end": 144.846,
+   "score": 0.958
+  },
+  {
+   "word": "de",
+   "start": 144.846,
+   "end": 144.946,
+   "score": 0.999
+  },
+  {
+   "word": "Noël.",
+   "start": 144.946,
+   "end": 145.186,
+   "score": 0.999
+  },
+  {
+   "word": "On",
+   "start": 145.446,
+   "end": 145.846,
+   "score": 0.999
+  },
+  {
+   "word": "s",
+   "start": 145.846,
+   "end": 145.986,
+   "score": 1.0
+  },
+  {
+   "word": "'interpelle",
+   "start": 145.986,
+   "end": 146.406,
+   "score": 0.996
+  },
+  {
+   "word": "d",
+   "start": 146.406,
+   "end": 146.566,
+   "score": 0.979
+  },
+  {
+   "word": "'une",
+   "start": 146.566,
+   "end": 146.646,
+   "score": 1.0
+  },
+  {
+   "word": "tranche",
+   "start": 146.646,
+   "end": 146.906,
+   "score": 0.974
+  },
+  {
+   "word": "à",
+   "start": 146.906,
+   "end": 147.006,
+   "score": 1.0
+  },
+  {
+   "word": "l",
+   "start": 147.006,
+   "end": 147.066,
+   "score": 1.0
+  },
+  {
+   "word": "'autre.",
+   "start": 147.066,
+   "end": 147.226,
+   "score": 1.0
+  },
+  {
+   "word": "Froelich",
+   "start": 147.766,
+   "end": 148.206,
+   "score": 0.614
+  },
+  {
+   "word": "Weihnachten",
+   "start": 148.206,
+   "end": 148.806,
+   "score": 0.709
+  },
+  {
+   "word": "!",
+   "start": 148.806,
+   "end": 149.326,
+   "score": 0.397
+  },
+  {
+   "word": "Joyeux",
+   "start": 149.326,
+   "end": 149.966,
+   "score": 0.999
+  },
+  {
+   "word": "Noël",
+   "start": 149.966,
+   "end": 150.266,
+   "score": 1.0
+  },
+  {
+   "word": "!",
+   "start": 150.266,
+   "end": 150.626,
+   "score": 0.996
+  },
+  {
+   "word": "Merry",
+   "start": 150.626,
+   "end": 151.046,
+   "score": 0.996
+  },
+  {
+   "word": "Christmas",
+   "start": 151.046,
+   "end": 151.386,
+   "score": 0.999
+  },
+  {
+   "word": "!",
+   "start": 151.386,
+   "end": 151.946,
+   "score": 0.997
+  },
+  {
+   "word": "Le",
+   "start": 151.946,
+   "end": 152.506,
+   "score": 0.999
+  },
+  {
+   "word": "lendemain",
+   "start": 152.506,
+   "end": 152.766,
+   "score": 1.0
+  },
+  {
+   "word": "matin,",
+   "start": 152.766,
+   "end": 153.026,
+   "score": 1.0
+  },
+  {
+   "word": "des",
+   "start": 153.446,
+   "end": 153.746,
+   "score": 0.999
+  },
+  {
+   "word": "hommes",
+   "start": 153.746,
+   "end": 153.886,
+   "score": 1.0
+  },
+  {
+   "word": "se",
+   "start": 153.886,
+   "end": 154.066,
+   "score": 1.0
+  },
+  {
+   "word": "risquent",
+   "start": 154.066,
+   "end": 154.346,
+   "score": 1.0
+  },
+  {
+   "word": "hors",
+   "start": 154.346,
+   "end": 154.566,
+   "score": 0.999
+  },
+  {
+   "word": "des",
+   "start": 154.566,
+   "end": 154.706,
+   "score": 0.998
+  },
+  {
+   "word": "tranchées,",
+   "start": 154.706,
+   "end": 155.066,
+   "score": 0.996
+  },
+  {
+   "word": "les",
+   "start": 155.206,
+   "end": 155.306,
+   "score": 0.999
+  },
+  {
+   "word": "mains",
+   "start": 155.306,
+   "end": 155.446,
+   "score": 0.999
+  },
+  {
+   "word": "levées",
+   "start": 155.446,
+   "end": 155.726,
+   "score": 0.998
+  },
+  {
+   "word": "et",
+   "start": 155.726,
+   "end": 155.846,
+   "score": 0.977
+  },
+  {
+   "word": "sans",
+   "start": 155.846,
+   "end": 155.986,
+   "score": 1.0
+  },
+  {
+   "word": "armes.",
+   "start": 155.986,
+   "end": 156.306,
+   "score": 0.811
+  },
+  {
+   "word": "Personne",
+   "start": 156.766,
+   "end": 157.326,
+   "score": 0.999
+  },
+  {
+   "word": "ne",
+   "start": 157.326,
+   "end": 157.486,
+   "score": 1.0
+  },
+  {
+   "word": "tire.",
+   "start": 157.486,
+   "end": 157.686,
+   "score": 0.997
+  },
+  {
+   "word": "Alors",
+   "start": 157.686,
+   "end": 158.506,
+   "score": 0.91
+  },
+  {
+   "word": "d",
+   "start": 158.506,
+   "end": 158.686,
+   "score": 0.776
+  },
+  {
+   "word": "'autre",
+   "start": 158.686,
+   "end": 158.806,
+   "score": 0.966
+  },
+  {
+   "word": "sorte,",
+   "start": 158.806,
+   "end": 159.166,
+   "score": 0.961
+  },
+  {
+   "word": "on",
+   "start": 159.406,
+   "end": 159.786,
+   "score": 0.999
+  },
+  {
+   "word": "se",
+   "start": 159.786,
+   "end": 159.906,
+   "score": 1.0
+  },
+  {
+   "word": "retrouve",
+   "start": 159.906,
+   "end": 160.146,
+   "score": 1.0
+  },
+  {
+   "word": "au",
+   "start": 160.146,
+   "end": 160.266,
+   "score": 0.999
+  },
+  {
+   "word": "milieu",
+   "start": 160.266,
+   "end": 160.446,
+   "score": 1.0
+  },
+  {
+   "word": "du",
+   "start": 160.446,
+   "end": 160.586,
+   "score": 0.981
+  },
+  {
+   "word": "No",
+   "start": 160.586,
+   "end": 160.666,
+   "score": 0.439
+  },
+  {
+   "word": "Man's",
+   "start": 160.666,
+   "end": 160.926,
+   "score": 0.66
+  },
+  {
+   "word": "Land",
+   "start": 160.926,
+   "end": 161.086,
+   "score": 0.997
+  },
+  {
+   "word": "et",
+   "start": 161.086,
+   "end": 161.186,
+   "score": 0.993
+  },
+  {
+   "word": "on",
+   "start": 161.186,
+   "end": 161.286,
+   "score": 1.0
+  },
+  {
+   "word": "se",
+   "start": 161.286,
+   "end": 161.426,
+   "score": 1.0
+  },
+  {
+   "word": "rencontre.",
+   "start": 161.426,
+   "end": 161.866,
+   "score": 1.0
+  },
+  {
+   "word": "On",
+   "start": 162.126,
+   "end": 162.646,
+   "score": 1.0
+  },
+  {
+   "word": "échange",
+   "start": 162.646,
+   "end": 162.966,
+   "score": 1.0
+  },
+  {
+   "word": "des",
+   "start": 162.966,
+   "end": 163.106,
+   "score": 1.0
+  },
+  {
+   "word": "cigarettes,",
+   "start": 163.106,
+   "end": 163.486,
+   "score": 0.999
+  },
+  {
+   "word": "du",
+   "start": 163.906,
+   "end": 164.186,
+   "score": 1.0
+  },
+  {
+   "word": "chocolat,",
+   "start": 164.186,
+   "end": 164.606,
+   "score": 1.0
+  },
+  {
+   "word": "des",
+   "start": 164.866,
+   "end": 165.006,
+   "score": 1.0
+  },
+  {
+   "word": "boutons",
+   "start": 165.006,
+   "end": 165.246,
+   "score": 0.999
+  },
+  {
+   "word": "d",
+   "start": 165.246,
+   "end": 165.346,
+   "score": 1.0
+  },
+  {
+   "word": "'uniforme,",
+   "start": 165.346,
+   "end": 165.746,
+   "score": 0.971
+  },
+  {
+   "word": "des",
+   "start": 165.806,
+   "end": 165.886,
+   "score": 1.0
+  },
+  {
+   "word": "photos",
+   "start": 165.886,
+   "end": 166.106,
+   "score": 1.0
+  },
+  {
+   "word": "de",
+   "start": 166.106,
+   "end": 166.206,
+   "score": 1.0
+  },
+  {
+   "word": "famille.",
+   "start": 166.206,
+   "end": 166.466,
+   "score": 0.997
+  },
+  {
+   "word": "On",
+   "start": 166.986,
+   "end": 167.506,
+   "score": 1.0
+  },
+  {
+   "word": "enterre",
+   "start": 167.506,
+   "end": 167.826,
+   "score": 0.999
+  },
+  {
+   "word": "enfin",
+   "start": 167.826,
+   "end": 167.986,
+   "score": 1.0
+  },
+  {
+   "word": "les",
+   "start": 167.986,
+   "end": 168.146,
+   "score": 1.0
+  },
+  {
+   "word": "morts,",
+   "start": 168.146,
+   "end": 168.446,
+   "score": 0.999
+  },
+  {
+   "word": "côte",
+   "start": 168.786,
+   "end": 168.906,
+   "score": 0.999
+  },
+  {
+   "word": "à",
+   "start": 168.906,
+   "end": 168.986,
+   "score": 1.0
+  },
+  {
+   "word": "côte",
+   "start": 168.986,
+   "end": 169.186,
+   "score": 0.999
+  },
+  {
+   "word": "et",
+   "start": 169.186,
+   "end": 169.286,
+   "score": 0.786
+  },
+  {
+   "word": "parfois",
+   "start": 169.286,
+   "end": 169.586,
+   "score": 1.0
+  },
+  {
+   "word": "en",
+   "start": 169.586,
+   "end": 169.886,
+   "score": 0.706
+  },
+  {
+   "word": "priant",
+   "start": 169.886,
+   "end": 170.146,
+   "score": 0.515
+  },
+  {
+   "word": "ensemble.",
+   "start": 170.146,
+   "end": 170.466,
+   "score": 0.987
+  },
+  {
+   "word": "On",
+   "start": 171.146,
+   "end": 171.666,
+   "score": 0.999
+  },
+  {
+   "word": "raconte",
+   "start": 171.666,
+   "end": 171.986,
+   "score": 1.0
+  },
+  {
+   "word": "qu",
+   "start": 171.986,
+   "end": 172.106,
+   "score": 1.0
+  },
+  {
+   "word": "'un",
+   "start": 172.106,
+   "end": 172.186,
+   "score": 0.986
+  },
+  {
+   "word": "ténor",
+   "start": 172.186,
+   "end": 172.506,
+   "score": 0.996
+  },
+  {
+   "word": "de",
+   "start": 172.506,
+   "end": 172.626,
+   "score": 1.0
+  },
+  {
+   "word": "l",
+   "start": 172.626,
+   "end": 172.706,
+   "score": 1.0
+  },
+  {
+   "word": "'Opéra",
+   "start": 172.706,
+   "end": 172.986,
+   "score": 0.877
+  },
+  {
+   "word": "de",
+   "start": 172.986,
+   "end": 173.106,
+   "score": 1.0
+  },
+  {
+   "word": "Berlin,",
+   "start": 173.106,
+   "end": 173.386,
+   "score": 0.999
+  },
+  {
+   "word": "Walter",
+   "start": 173.826,
+   "end": 174.086,
+   "score": 0.993
+  },
+  {
+   "word": "Kirchhoff,",
+   "start": 174.086,
+   "end": 174.786,
+   "score": 0.98
+  },
+  {
+   "word": "alors",
+   "start": 175.186,
+   "end": 175.406,
+   "score": 0.999
+  },
+  {
+   "word": "officier,",
+   "start": 175.406,
+   "end": 175.926,
+   "score": 0.999
+  },
+  {
+   "word": "est",
+   "start": 176.306,
+   "end": 176.446,
+   "score": 1.0
+  },
+  {
+   "word": "venu",
+   "start": 176.446,
+   "end": 176.666,
+   "score": 1.0
+  },
+  {
+   "word": "chanter",
+   "start": 176.666,
+   "end": 177.126,
+   "score": 0.999
+  },
+  {
+   "word": "dans",
+   "start": 177.126,
+   "end": 177.286,
+   "score": 1.0
+  },
+  {
+   "word": "les",
+   "start": 177.286,
+   "end": 177.446,
+   "score": 1.0
+  },
+  {
+   "word": "tranchées",
+   "start": 177.446,
+   "end": 177.866,
+   "score": 0.998
+  },
+  {
+   "word": "allemandes.",
+   "start": 177.866,
+   "end": 178.306,
+   "score": 0.998
+  },
+  {
+   "word": "Sa",
+   "start": 179.006,
+   "end": 179.446,
+   "score": 0.998
+  },
+  {
+   "word": "voix",
+   "start": 179.446,
+   "end": 179.606,
+   "score": 0.998
+  },
+  {
+   "word": "porte",
+   "start": 179.606,
+   "end": 179.926,
+   "score": 0.999
+  },
+  {
+   "word": "jusqu",
+   "start": 179.926,
+   "end": 180.126,
+   "score": 1.0
+  },
+  {
+   "word": "'aux",
+   "start": 180.126,
+   "end": 180.266,
+   "score": 0.999
+  },
+  {
+   "word": "lignes",
+   "start": 180.266,
+   "end": 180.526,
+   "score": 0.993
+  },
+  {
+   "word": "françaises",
+   "start": 180.526,
+   "end": 181.026,
+   "score": 0.999
+  },
+  {
+   "word": "qui",
+   "start": 181.026,
+   "end": 181.146,
+   "score": 0.997
+  },
+  {
+   "word": "applaudissent",
+   "start": 181.146,
+   "end": 181.586,
+   "score": 0.999
+  },
+  {
+   "word": "le",
+   "start": 181.586,
+   "end": 181.706,
+   "score": 0.995
+  },
+  {
+   "word": "chanteur.",
+   "start": 181.706,
+   "end": 182.166,
+   "score": 1.0
+  },
+  {
+   "word": "Et",
+   "start": 182.646,
+   "end": 183.006,
+   "score": 0.993
+  },
+  {
+   "word": "près",
+   "start": 183.006,
+   "end": 183.146,
+   "score": 0.999
+  },
+  {
+   "word": "de",
+   "start": 183.146,
+   "end": 183.306,
+   "score": 0.999
+  },
+  {
+   "word": "Plogester,",
+   "start": 183.306,
+   "end": 183.906,
+   "score": 0.646
+  },
+  {
+   "word": "en",
+   "start": 184.266,
+   "end": 184.606,
+   "score": 1.0
+  },
+  {
+   "word": "Belgique,",
+   "start": 184.606,
+   "end": 185.006,
+   "score": 1.0
+  },
+  {
+   "word": "des",
+   "start": 185.206,
+   "end": 185.326,
+   "score": 0.999
+  },
+  {
+   "word": "Britanniques",
+   "start": 185.326,
+   "end": 185.786,
+   "score": 0.977
+  },
+  {
+   "word": "et",
+   "start": 185.786,
+   "end": 185.886,
+   "score": 1.0
+  },
+  {
+   "word": "des",
+   "start": 185.886,
+   "end": 186.026,
+   "score": 1.0
+  },
+  {
+   "word": "Allemands",
+   "start": 186.026,
+   "end": 186.266,
+   "score": 0.998
+  },
+  {
+   "word": "jouent",
+   "start": 186.266,
+   "end": 186.546,
+   "score": 0.997
+  },
+  {
+   "word": "au",
+   "start": 186.546,
+   "end": 186.666,
+   "score": 1.0
+  },
+  {
+   "word": "foot",
+   "start": 186.666,
+   "end": 186.886,
+   "score": 0.996
+  },
+  {
+   "word": "au",
+   "start": 186.886,
+   "end": 187.186,
+   "score": 0.837
+  },
+  {
+   "word": "milieu",
+   "start": 187.186,
+   "end": 187.386,
+   "score": 0.997
+  },
+  {
+   "word": "des",
+   "start": 187.386,
+   "end": 187.546,
+   "score": 0.997
+  },
+  {
+   "word": "trous",
+   "start": 187.546,
+   "end": 187.706,
+   "score": 0.993
+  },
+  {
+   "word": "d",
+   "start": 187.706,
+   "end": 187.786,
+   "score": 0.992
+  },
+  {
+   "word": "'obus.",
+   "start": 187.786,
+   "end": 188.026,
+   "score": 0.997
+  },
+  {
+   "word": "Un",
+   "start": 188.746,
+   "end": 189.206,
+   "score": 0.991
+  },
+  {
+   "word": "lieutenant",
+   "start": 189.206,
+   "end": 189.446,
+   "score": 0.999
+  },
+  {
+   "word": "écrira",
+   "start": 189.446,
+   "end": 189.826,
+   "score": 0.997
+  },
+  {
+   "word": "que",
+   "start": 189.826,
+   "end": 189.986,
+   "score": 0.999
+  },
+  {
+   "word": "les",
+   "start": 189.986,
+   "end": 190.146,
+   "score": 0.999
+  },
+  {
+   "word": "Allemands",
+   "start": 190.146,
+   "end": 190.366,
+   "score": 0.943
+  },
+  {
+   "word": "ont",
+   "start": 190.366,
+   "end": 190.486,
+   "score": 0.999
+  },
+  {
+   "word": "gagné",
+   "start": 190.486,
+   "end": 190.766,
+   "score": 1.0
+  },
+  {
+   "word": "3",
+   "start": 190.766,
+   "end": 190.966,
+   "score": 0.95
+  },
+  {
+   "word": "à",
+   "start": 190.966,
+   "end": 191.106,
+   "score": 0.741
+  },
+  {
+   "word": "2.",
+   "start": 191.106,
+   "end": 191.186,
+   "score": 0.997
+  },
+  {
+   "word": "Côté",
+   "start": 191.966,
+   "end": 192.426,
+   "score": 0.997
+  },
+  {
+   "word": "français,",
+   "start": 192.426,
+   "end": 192.686,
+   "score": 0.986
+  },
+  {
+   "word": "c",
+   "start": 192.786,
+   "end": 192.806,
+   "score": 0.999
+  },
+  {
+   "word": "'est",
+   "start": 192.806,
+   "end": 192.866,
+   "score": 1.0
+  },
+  {
+   "word": "plus",
+   "start": 192.866,
+   "end": 192.966,
+   "score": 0.999
+  },
+  {
+   "word": "rare.",
+   "start": 192.966,
+   "end": 193.206,
+   "score": 0.999
+  },
+  {
+   "word": "Les",
+   "start": 193.446,
+   "end": 193.886,
+   "score": 0.998
+  },
+  {
+   "word": "Allemands",
+   "start": 193.886,
+   "end": 194.146,
+   "score": 0.999
+  },
+  {
+   "word": "occupent",
+   "start": 194.146,
+   "end": 194.486,
+   "score": 0.999
+  },
+  {
+   "word": "une",
+   "start": 194.486,
+   "end": 194.586,
+   "score": 1.0
+  },
+  {
+   "word": "partie",
+   "start": 194.586,
+   "end": 194.786,
+   "score": 1.0
+  },
+  {
+   "word": "du",
+   "start": 194.786,
+   "end": 194.926,
+   "score": 1.0
+  },
+  {
+   "word": "territoire",
+   "start": 194.926,
+   "end": 195.266,
+   "score": 1.0
+  },
+  {
+   "word": "national",
+   "start": 195.266,
+   "end": 195.626,
+   "score": 0.999
+  },
+  {
+   "word": "et",
+   "start": 195.626,
+   "end": 195.806,
+   "score": 0.904
+  },
+  {
+   "word": "la",
+   "start": 195.806,
+   "end": 195.926,
+   "score": 1.0
+  },
+  {
+   "word": "colère",
+   "start": 195.926,
+   "end": 196.206,
+   "score": 0.999
+  },
+  {
+   "word": "est",
+   "start": 196.206,
+   "end": 196.326,
+   "score": 1.0
+  },
+  {
+   "word": "forte.",
+   "start": 196.326,
+   "end": 196.746,
+   "score": 0.996
+  },
+  {
+   "word": "Il",
+   "start": 197.086,
+   "end": 197.506,
+   "score": 0.999
+  },
+  {
+   "word": "y",
+   "start": 197.506,
+   "end": 197.586,
+   "score": 0.995
+  },
+  {
+   "word": "a",
+   "start": 197.586,
+   "end": 197.626,
+   "score": 1.0
+  },
+  {
+   "word": "pourtant",
+   "start": 197.626,
+   "end": 197.846,
+   "score": 1.0
+  },
+  {
+   "word": "eu",
+   "start": 197.846,
+   "end": 197.966,
+   "score": 0.999
+  },
+  {
+   "word": "des",
+   "start": 197.966,
+   "end": 198.086,
+   "score": 1.0
+  },
+  {
+   "word": "fraternisations.",
+   "start": 198.086,
+   "end": 198.786,
+   "score": 0.969
+  },
+  {
+   "word": "Dans",
+   "start": 199.106,
+   "end": 199.506,
+   "score": 0.997
+  },
+  {
+   "word": "la",
+   "start": 199.506,
+   "end": 199.646,
+   "score": 0.979
+  },
+  {
+   "word": "Somme,",
+   "start": 199.646,
+   "end": 199.946,
+   "score": 0.998
+  },
+  {
+   "word": "en",
+   "start": 200.186,
+   "end": 200.386,
+   "score": 0.999
+  },
+  {
+   "word": "Artois,",
+   "start": 200.386,
+   "end": 200.766,
+   "score": 0.94
+  },
+  {
+   "word": "près",
+   "start": 201.066,
+   "end": 201.206,
+   "score": 0.999
+  },
+  {
+   "word": "de",
+   "start": 201.206,
+   "end": 201.346,
+   "score": 1.0
+  },
+  {
+   "word": "Reims.",
+   "start": 201.346,
+   "end": 201.626,
+   "score": 0.995
+  },
+  {
+   "word": "Et",
+   "start": 202.106,
+   "end": 202.526,
+   "score": 0.997
+  },
+  {
+   "word": "puis",
+   "start": 202.526,
+   "end": 202.666,
+   "score": 0.999
+  },
+  {
+   "word": "la",
+   "start": 202.666,
+   "end": 202.946,
+   "score": 0.763
+  },
+  {
+   "word": "guerre",
+   "start": 202.946,
+   "end": 203.166,
+   "score": 1.0
+  },
+  {
+   "word": "reprend",
+   "start": 203.166,
+   "end": 203.446,
+   "score": 0.982
+  },
+  {
+   "word": "ses",
+   "start": 203.446,
+   "end": 203.586,
+   "score": 0.997
+  },
+  {
+   "word": "droits.",
+   "start": 203.586,
+   "end": 203.806,
+   "score": 1.0
+  },
+  {
+   "word": "Parmi",
+   "start": 204.886,
+   "end": 205.139,
+   "score": 0.972
+  },
+  {
+   "word": "les",
+   "start": 205.139,
+   "end": 205.239,
+   "score": 0.998
+  },
+  {
+   "word": "poilus,",
+   "start": 205.239,
+   "end": 205.519,
+   "score": 0.96
+  },
+  {
+   "word": "Louis",
+   "start": 205.939,
+   "end": 206.139,
+   "score": 0.995
+  },
+  {
+   "word": "Barthas,",
+   "start": 206.139,
+   "end": 206.619,
+   "score": 0.8
+  },
+  {
+   "word": "âgé",
+   "start": 206.819,
+   "end": 207.079,
+   "score": 0.998
+  },
+  {
+   "word": "de",
+   "start": 207.079,
+   "end": 207.179,
+   "score": 1.0
+  },
+  {
+   "word": "35",
+   "start": 207.179,
+   "end": 207.419,
+   "score": 0.997
+  },
+  {
+   "word": "ans",
+   "start": 207.419,
+   "end": 207.719,
+   "score": 1.0
+  },
+  {
+   "word": "quand",
+   "start": 207.719,
+   "end": 207.839,
+   "score": 0.981
+  },
+  {
+   "word": "la",
+   "start": 207.839,
+   "end": 207.959,
+   "score": 1.0
+  },
+  {
+   "word": "guerre",
+   "start": 207.959,
+   "end": 208.099,
+   "score": 0.999
+  },
+  {
+   "word": "éclate.",
+   "start": 208.099,
+   "end": 208.439,
+   "score": 0.999
+  },
+  {
+   "word": "Il",
+   "start": 208.859,
+   "end": 209.199,
+   "score": 0.998
+  },
+  {
+   "word": "est",
+   "start": 209.199,
+   "end": 209.339,
+   "score": 0.999
+  },
+  {
+   "word": "tonnelier",
+   "start": 209.339,
+   "end": 209.759,
+   "score": 0.933
+  },
+  {
+   "word": "à",
+   "start": 209.759,
+   "end": 210.239,
+   "score": 0.479
+  },
+  {
+   "word": "Pérac",
+   "start": 210.239,
+   "end": 210.559,
+   "score": 0.799
+  },
+  {
+   "word": "-Minervois,",
+   "start": 210.559,
+   "end": 211.099,
+   "score": 0.66
+  },
+  {
+   "word": "un",
+   "start": 211.199,
+   "end": 211.299,
+   "score": 0.982
+  },
+  {
+   "word": "village",
+   "start": 211.299,
+   "end": 211.579,
+   "score": 1.0
+  },
+  {
+   "word": "de",
+   "start": 211.579,
+   "end": 211.739,
+   "score": 0.999
+  },
+  {
+   "word": "vignerons",
+   "start": 211.739,
+   "end": 212.119,
+   "score": 0.949
+  },
+  {
+   "word": "de",
+   "start": 212.119,
+   "end": 212.239,
+   "score": 0.999
+  },
+  {
+   "word": "l",
+   "start": 212.239,
+   "end": 212.339,
+   "score": 0.955
+  },
+  {
+   "word": "'Aude,",
+   "start": 212.339,
+   "end": 212.479,
+   "score": 0.954
+  },
+  {
+   "word": "et",
+   "start": 212.659,
+   "end": 212.979,
+   "score": 0.999
+  },
+  {
+   "word": "il",
+   "start": 212.979,
+   "end": 213.079,
+   "score": 0.997
+  },
+  {
+   "word": "déteste",
+   "start": 213.079,
+   "end": 213.419,
+   "score": 1.0
+  },
+  {
+   "word": "la",
+   "start": 213.419,
+   "end": 213.559,
+   "score": 1.0
+  },
+  {
+   "word": "guerre.",
+   "start": 213.559,
+   "end": 213.819,
+   "score": 1.0
+  },
+  {
+   "word": "mobilisé",
+   "start": 214.882,
+   "end": 215.302,
+   "score": 0.434
+  },
+  {
+   "word": "il",
+   "start": 215.302,
+   "end": 215.442,
+   "score": 0.645
+  },
+  {
+   "word": "devient",
+   "start": 215.442,
+   "end": 215.682,
+   "score": 0.996
+  },
+  {
+   "word": "caporal",
+   "start": 215.682,
+   "end": 216.102,
+   "score": 0.983
+  },
+  {
+   "word": "et",
+   "start": 216.102,
+   "end": 216.522,
+   "score": 0.92
+  },
+  {
+   "word": "pendant",
+   "start": 216.522,
+   "end": 216.742,
+   "score": 0.999
+  },
+  {
+   "word": "quatre",
+   "start": 216.742,
+   "end": 216.982,
+   "score": 0.883
+  },
+  {
+   "word": "ans",
+   "start": 216.982,
+   "end": 217.182,
+   "score": 0.999
+  },
+  {
+   "word": "il",
+   "start": 217.182,
+   "end": 217.602,
+   "score": 0.977
+  },
+  {
+   "word": "fait",
+   "start": 217.602,
+   "end": 217.742,
+   "score": 0.914
+  },
+  {
+   "word": "une",
+   "start": 217.742,
+   "end": 217.842,
+   "score": 0.997
+  },
+  {
+   "word": "chose",
+   "start": 217.842,
+   "end": 218.002,
+   "score": 0.998
+  },
+  {
+   "word": "que",
+   "start": 218.002,
+   "end": 218.162,
+   "score": 0.995
+  },
+  {
+   "word": "peu",
+   "start": 218.162,
+   "end": 218.342,
+   "score": 0.992
+  },
+  {
+   "word": "d",
+   "start": 218.342,
+   "end": 218.422,
+   "score": 0.997
+  },
+  {
+   "word": "'hommes",
+   "start": 218.422,
+   "end": 218.542,
+   "score": 0.996
+  },
+  {
+   "word": "ont",
+   "start": 218.542,
+   "end": 218.682,
+   "score": 0.946
+  },
+  {
+   "word": "fait",
+   "start": 218.682,
+   "end": 218.842,
+   "score": 0.998
+  },
+  {
+   "word": "il",
+   "start": 218.842,
+   "end": 219.422,
+   "score": 0.851
+  },
+  {
+   "word": "écrit",
+   "start": 219.422,
+   "end": 219.642,
+   "score": 0.995
+  },
+  {
+   "word": "tout",
+   "start": 219.642,
+   "end": 219.862,
+   "score": 0.976
+  },
+  {
+   "word": "dans",
+   "start": 219.862,
+   "end": 220.032,
+   "score": 0.94
+  },
+  {
+   "word": "Dans",
+   "start": 220.482,
+   "end": 220.656,
+   "score": 0.906
+  },
+  {
+   "word": "des",
+   "start": 220.656,
+   "end": 220.796,
+   "score": 0.987
+  },
+  {
+   "word": "cahiers",
+   "start": 220.796,
+   "end": 221.076,
+   "score": 0.997
+  },
+  {
+   "word": "d",
+   "start": 221.076,
+   "end": 221.176,
+   "score": 0.793
+  },
+  {
+   "word": "'écoliers,",
+   "start": 221.176,
+   "end": 221.496,
+   "score": 0.982
+  },
+  {
+   "word": "il",
+   "start": 221.736,
+   "end": 222.076,
+   "score": 0.794
+  },
+  {
+   "word": "raconte",
+   "start": 222.076,
+   "end": 222.456,
+   "score": 0.999
+  },
+  {
+   "word": "la",
+   "start": 222.456,
+   "end": 222.616,
+   "score": 0.997
+  },
+  {
+   "word": "boue,",
+   "start": 222.616,
+   "end": 222.916,
+   "score": 0.996
+  },
+  {
+   "word": "la",
+   "start": 223.096,
+   "end": 223.216,
+   "score": 0.999
+  },
+  {
+   "word": "peur,",
+   "start": 223.216,
+   "end": 223.536,
+   "score": 1.0
+  },
+  {
+   "word": "les",
+   "start": 223.916,
+   "end": 224.056,
+   "score": 0.999
+  },
+  {
+   "word": "officiers,",
+   "start": 224.056,
+   "end": 224.556,
+   "score": 0.998
+  },
+  {
+   "word": "les",
+   "start": 224.776,
+   "end": 224.856,
+   "score": 1.0
+  },
+  {
+   "word": "camarades,",
+   "start": 224.856,
+   "end": 225.376,
+   "score": 0.999
+  },
+  {
+   "word": "sans",
+   "start": 225.556,
+   "end": 225.776,
+   "score": 0.999
+  },
+  {
+   "word": "rien",
+   "start": 225.776,
+   "end": 225.956,
+   "score": 1.0
+  },
+  {
+   "word": "embellir.",
+   "start": 225.956,
+   "end": 226.436,
+   "score": 0.997
+  },
+  {
+   "word": "En",
+   "start": 227.426,
+   "end": 227.567,
+   "score": 0.689
+  },
+  {
+   "word": "décembre",
+   "start": 227.567,
+   "end": 227.947,
+   "score": 1.0
+  },
+  {
+   "word": "1915,",
+   "start": 227.947,
+   "end": 228.667,
+   "score": 0.998
+  },
+  {
+   "word": "Barthas",
+   "start": 229.007,
+   "end": 229.307,
+   "score": 0.903
+  },
+  {
+   "word": "est",
+   "start": 229.307,
+   "end": 229.447,
+   "score": 0.999
+  },
+  {
+   "word": "à",
+   "start": 229.447,
+   "end": 229.547,
+   "score": 1.0
+  },
+  {
+   "word": "Neuville",
+   "start": 229.547,
+   "end": 229.807,
+   "score": 0.96
+  },
+  {
+   "word": "-Saint",
+   "start": 229.807,
+   "end": 230.027,
+   "score": 0.904
+  },
+  {
+   "word": "-Vaste,",
+   "start": 230.027,
+   "end": 230.287,
+   "score": 0.867
+  },
+  {
+   "word": "près",
+   "start": 230.387,
+   "end": 230.547,
+   "score": 0.999
+  },
+  {
+   "word": "d",
+   "start": 230.547,
+   "end": 230.627,
+   "score": 0.996
+  },
+  {
+   "word": "'Ara,",
+   "start": 230.627,
+   "end": 230.767,
+   "score": 0.798
+  },
+  {
+   "word": "où",
+   "start": 231.027,
+   "end": 231.327,
+   "score": 0.999
+  },
+  {
+   "word": "il",
+   "start": 231.327,
+   "end": 231.467,
+   "score": 1.0
+  },
+  {
+   "word": "pleut",
+   "start": 231.467,
+   "end": 231.667,
+   "score": 0.999
+  },
+  {
+   "word": "depuis",
+   "start": 231.667,
+   "end": 231.847,
+   "score": 1.0
+  },
+  {
+   "word": "des",
+   "start": 231.847,
+   "end": 232.027,
+   "score": 0.997
+  },
+  {
+   "word": "jours.",
+   "start": 232.027,
+   "end": 232.327,
+   "score": 1.0
+  },
+  {
+   "word": "Les",
+   "start": 232.687,
+   "end": 232.947,
+   "score": 0.999
+  },
+  {
+   "word": "tranchées",
+   "start": 232.947,
+   "end": 233.267,
+   "score": 0.993
+  },
+  {
+   "word": "s",
+   "start": 233.267,
+   "end": 233.407,
+   "score": 1.0
+  },
+  {
+   "word": "'effondrent",
+   "start": 233.407,
+   "end": 233.687,
+   "score": 1.0
+  },
+  {
+   "word": "et",
+   "start": 233.687,
+   "end": 233.767,
+   "score": 1.0
+  },
+  {
+   "word": "se",
+   "start": 233.767,
+   "end": 233.887,
+   "score": 1.0
+  },
+  {
+   "word": "remplissent",
+   "start": 233.887,
+   "end": 234.167,
+   "score": 0.999
+  },
+  {
+   "word": "d",
+   "start": 234.167,
+   "end": 234.247,
+   "score": 1.0
+  },
+  {
+   "word": "'eau.",
+   "start": 234.247,
+   "end": 234.327,
+   "score": 1.0
+  },
+  {
+   "word": "Pour",
+   "start": 234.767,
+   "end": 235.087,
+   "score": 0.999
+  },
+  {
+   "word": "ne",
+   "start": 235.087,
+   "end": 235.187,
+   "score": 1.0
+  },
+  {
+   "word": "pas",
+   "start": 235.187,
+   "end": 235.307,
+   "score": 1.0
+  },
+  {
+   "word": "se",
+   "start": 235.307,
+   "end": 235.407,
+   "score": 1.0
+  },
+  {
+   "word": "noyer,",
+   "start": 235.407,
+   "end": 235.687,
+   "score": 1.0
+  },
+  {
+   "word": "les",
+   "start": 236.067,
+   "end": 236.227,
+   "score": 1.0
+  },
+  {
+   "word": "hommes",
+   "start": 236.227,
+   "end": 236.407,
+   "score": 1.0
+  },
+  {
+   "word": "doivent",
+   "start": 236.407,
+   "end": 236.607,
+   "score": 1.0
+  },
+  {
+   "word": "monter",
+   "start": 236.607,
+   "end": 236.907,
+   "score": 1.0
+  },
+  {
+   "word": "sur",
+   "start": 236.907,
+   "end": 237.087,
+   "score": 1.0
+  },
+  {
+   "word": "les",
+   "start": 237.087,
+   "end": 237.207,
+   "score": 1.0
+  },
+  {
+   "word": "parapets",
+   "start": 237.207,
+   "end": 237.667,
+   "score": 0.99
+  },
+  {
+   "word": "à",
+   "start": 237.667,
+   "end": 237.787,
+   "score": 0.902
+  },
+  {
+   "word": "découvert.",
+   "start": 237.787,
+   "end": 238.207,
+   "score": 0.983
+  },
+  {
+   "word": "En",
+   "start": 238.727,
+   "end": 239.147,
+   "score": 1.0
+  },
+  {
+   "word": "face,",
+   "start": 239.147,
+   "end": 239.407,
+   "score": 0.999
+  },
+  {
+   "word": "les",
+   "start": 239.627,
+   "end": 239.907,
+   "score": 1.0
+  },
+  {
+   "word": "Allemands",
+   "start": 239.907,
+   "end": 240.147,
+   "score": 0.971
+  },
+  {
+   "word": "font",
+   "start": 240.147,
+   "end": 240.347,
+   "score": 0.999
+  },
+  {
+   "word": "exactement",
+   "start": 240.347,
+   "end": 240.887,
+   "score": 1.0
+  },
+  {
+   "word": "la",
+   "start": 240.887,
+   "end": 241.047,
+   "score": 1.0
+  },
+  {
+   "word": "même",
+   "start": 241.047,
+   "end": 241.167,
+   "score": 1.0
+  },
+  {
+   "word": "chose.",
+   "start": 241.167,
+   "end": 241.447,
+   "score": 1.0
+  },
+  {
+   "word": "Alors,",
+   "start": 242.187,
+   "end": 242.527,
+   "score": 0.999
+  },
+  {
+   "word": "entre",
+   "start": 242.787,
+   "end": 242.967,
+   "score": 1.0
+  },
+  {
+   "word": "le",
+   "start": 242.967,
+   "end": 243.147,
+   "score": 1.0
+  },
+  {
+   "word": "10",
+   "start": 243.147,
+   "end": 243.287,
+   "score": 0.999
+  },
+  {
+   "word": "et",
+   "start": 243.287,
+   "end": 243.427,
+   "score": 1.0
+  },
+  {
+   "word": "13",
+   "start": 243.427,
+   "end": 243.687,
+   "score": 0.809
+  },
+  {
+   "word": "décembre,",
+   "start": 243.687,
+   "end": 244.167,
+   "score": 0.999
+  },
+  {
+   "word": "il",
+   "start": 244.547,
+   "end": 244.727,
+   "score": 1.0
+  },
+  {
+   "word": "se",
+   "start": 244.727,
+   "end": 244.847,
+   "score": 0.999
+  },
+  {
+   "word": "passe",
+   "start": 244.847,
+   "end": 245.007,
+   "score": 0.999
+  },
+  {
+   "word": "ce",
+   "start": 245.007,
+   "end": 245.167,
+   "score": 0.999
+  },
+  {
+   "word": "que",
+   "start": 245.167,
+   "end": 245.267,
+   "score": 1.0
+  },
+  {
+   "word": "Barthas",
+   "start": 245.267,
+   "end": 245.607,
+   "score": 1.0
+  },
+  {
+   "word": "raconte",
+   "start": 245.607,
+   "end": 245.947,
+   "score": 0.999
+  },
+  {
+   "word": "dans",
+   "start": 245.947,
+   "end": 246.047,
+   "score": 1.0
+  },
+  {
+   "word": "son",
+   "start": 246.047,
+   "end": 246.207,
+   "score": 1.0
+  },
+  {
+   "word": "cahier.",
+   "start": 246.207,
+   "end": 246.547,
+   "score": 0.999
+  },
+  {
+   "word": "Français",
+   "start": 247.387,
+   "end": 247.827,
+   "score": 0.671
+  },
+  {
+   "word": "et",
+   "start": 247.827,
+   "end": 248.027,
+   "score": 1.0
+  },
+  {
+   "word": "Allemands",
+   "start": 248.027,
+   "end": 248.287,
+   "score": 0.996
+  },
+  {
+   "word": "se",
+   "start": 248.287,
+   "end": 248.447,
+   "score": 1.0
+  },
+  {
+   "word": "regardèrent,",
+   "start": 248.447,
+   "end": 249.007,
+   "score": 1.0
+  },
+  {
+   "word": "virent",
+   "start": 249.507,
+   "end": 249.667,
+   "score": 0.998
+  },
+  {
+   "word": "qu",
+   "start": 249.667,
+   "end": 249.767,
+   "score": 1.0
+  },
+  {
+   "word": "'ils",
+   "start": 249.767,
+   "end": 249.867,
+   "score": 1.0
+  },
+  {
+   "word": "étaient",
+   "start": 249.867,
+   "end": 250.047,
+   "score": 0.999
+  },
+  {
+   "word": "des",
+   "start": 250.047,
+   "end": 250.227,
+   "score": 1.0
+  },
+  {
+   "word": "hommes",
+   "start": 250.227,
+   "end": 250.447,
+   "score": 1.0
+  },
+  {
+   "word": "tout",
+   "start": 250.447,
+   "end": 250.647,
+   "score": 0.976
+  },
+  {
+   "word": "pareils.",
+   "start": 250.647,
+   "end": 251.107,
+   "score": 0.977
+  },
+  {
+   "word": "Personne",
+   "start": 252.127,
+   "end": 252.567,
+   "score": 0.947
+  },
+  {
+   "word": "ne",
+   "start": 252.567,
+   "end": 252.707,
+   "score": 1.0
+  },
+  {
+   "word": "tire.",
+   "start": 252.707,
+   "end": 252.887,
+   "score": 0.998
+  },
+  {
+   "word": "On",
+   "start": 253.147,
+   "end": 253.507,
+   "score": 0.999
+  },
+  {
+   "word": "se",
+   "start": 253.507,
+   "end": 253.667,
+   "score": 1.0
+  },
+  {
+   "word": "sourit,",
+   "start": 253.667,
+   "end": 253.967,
+   "score": 0.993
+  },
+  {
+   "word": "on",
+   "start": 254.047,
+   "end": 254.107,
+   "score": 1.0
+  },
+  {
+   "word": "se",
+   "start": 254.107,
+   "end": 254.287,
+   "score": 1.0
+  },
+  {
+   "word": "parle",
+   "start": 254.287,
+   "end": 254.547,
+   "score": 1.0
+  },
+  {
+   "word": "et",
+   "start": 254.547,
+   "end": 254.927,
+   "score": 0.641
+  },
+  {
+   "word": "des",
+   "start": 254.927,
+   "end": 255.067,
+   "score": 0.993
+  },
+  {
+   "word": "mains",
+   "start": 255.067,
+   "end": 255.167,
+   "score": 1.0
+  },
+  {
+   "word": "se",
+   "start": 255.167,
+   "end": 255.367,
+   "score": 1.0
+  },
+  {
+   "word": "tendent.",
+   "start": 255.367,
+   "end": 255.707,
+   "score": 1.0
+  },
+  {
+   "word": "On",
+   "start": 255.707,
+   "end": 256.407,
+   "score": 0.77
+  },
+  {
+   "word": "échange",
+   "start": 256.407,
+   "end": 256.747,
+   "score": 0.999
+  },
+  {
+   "word": "du",
+   "start": 256.747,
+   "end": 256.847,
+   "score": 1.0
+  },
+  {
+   "word": "pain",
+   "start": 256.847,
+   "end": 257.027,
+   "score": 0.999
+  },
+  {
+   "word": "contre",
+   "start": 257.027,
+   "end": 257.287,
+   "score": 0.999
+  },
+  {
+   "word": "du",
+   "start": 257.287,
+   "end": 257.447,
+   "score": 1.0
+  },
+  {
+   "word": "tabac.",
+   "start": 257.447,
+   "end": 257.787,
+   "score": 1.0
+  },
+  {
+   "word": "Et",
+   "start": 258.339,
+   "end": 258.739,
+   "score": 0.327
+  },
+  {
+   "word": "Barthas",
+   "start": 258.739,
+   "end": 259.079,
+   "score": 0.826
+  },
+  {
+   "word": "a",
+   "start": 259.079,
+   "end": 259.199,
+   "score": 0.931
+  },
+  {
+   "word": "ce",
+   "start": 259.199,
+   "end": 259.299,
+   "score": 0.991
+  },
+  {
+   "word": "regret.",
+   "start": 259.299,
+   "end": 259.579,
+   "score": 0.999
+  },
+  {
+   "word": "Ah,",
+   "start": 259.979,
+   "end": 260.379,
+   "score": 0.967
+  },
+  {
+   "word": "si",
+   "start": 260.779,
+   "end": 261.199,
+   "score": 0.824
+  },
+  {
+   "word": "l",
+   "start": 261.199,
+   "end": 261.299,
+   "score": 0.999
+  },
+  {
+   "word": "'on",
+   "start": 261.299,
+   "end": 261.359,
+   "score": 1.0
+  },
+  {
+   "word": "avait",
+   "start": 261.359,
+   "end": 261.579,
+   "score": 0.992
+  },
+  {
+   "word": "parlé",
+   "start": 261.579,
+   "end": 261.919,
+   "score": 0.999
+  },
+  {
+   "word": "la",
+   "start": 261.919,
+   "end": 262.079,
+   "score": 1.0
+  },
+  {
+   "word": "même",
+   "start": 262.079,
+   "end": 262.239,
+   "score": 1.0
+  },
+  {
+   "word": "langue.",
+   "start": 262.239,
+   "end": 262.519,
+   "score": 1.0
+  },
+  {
+   "word": "Un",
+   "start": 263.219,
+   "end": 263.619,
+   "score": 0.998
+  },
+  {
+   "word": "soldat",
+   "start": 263.619,
+   "end": 263.979,
+   "score": 1.0
+  },
+  {
+   "word": "allemand",
+   "start": 263.979,
+   "end": 264.319,
+   "score": 0.997
+  },
+  {
+   "word": "très",
+   "start": 264.319,
+   "end": 264.539,
+   "score": 0.955
+  },
+  {
+   "word": "grand",
+   "start": 264.539,
+   "end": 264.839,
+   "score": 1.0
+  },
+  {
+   "word": "monte",
+   "start": 264.839,
+   "end": 265.119,
+   "score": 0.987
+  },
+  {
+   "word": "alors",
+   "start": 265.119,
+   "end": 265.339,
+   "score": 0.998
+  },
+  {
+   "word": "sur",
+   "start": 265.339,
+   "end": 265.559,
+   "score": 1.0
+  },
+  {
+   "word": "un",
+   "start": 265.559,
+   "end": 265.659,
+   "score": 0.999
+  },
+  {
+   "word": "petit",
+   "start": 265.659,
+   "end": 265.859,
+   "score": 0.997
+  },
+  {
+   "word": "air",
+   "start": 265.859,
+   "end": 266.079,
+   "score": 0.683
+  },
+  {
+   "word": "très",
+   "start": 266.079,
+   "end": 266.219,
+   "score": 0.652
+  },
+  {
+   "word": "fin",
+   "start": 266.219,
+   "end": 266.399,
+   "score": 0.851
+  },
+  {
+   "word": "discours.",
+   "start": 266.399,
+   "end": 266.779,
+   "score": 0.615
+  },
+  {
+   "word": "Seuls",
+   "start": 267.619,
+   "end": 267.859,
+   "score": 0.999
+  },
+  {
+   "word": "les",
+   "start": 267.859,
+   "end": 267.999,
+   "score": 1.0
+  },
+  {
+   "word": "allemands",
+   "start": 267.999,
+   "end": 268.219,
+   "score": 0.874
+  },
+  {
+   "word": "comprennent",
+   "start": 268.219,
+   "end": 268.619,
+   "score": 1.0
+  },
+  {
+   "word": "les",
+   "start": 268.619,
+   "end": 268.719,
+   "score": 1.0
+  },
+  {
+   "word": "mots,",
+   "start": 268.719,
+   "end": 268.899,
+   "score": 0.998
+  },
+  {
+   "word": "mais",
+   "start": 269.119,
+   "end": 269.419,
+   "score": 1.0
+  },
+  {
+   "word": "tout",
+   "start": 269.419,
+   "end": 269.539,
+   "score": 1.0
+  },
+  {
+   "word": "le",
+   "start": 269.539,
+   "end": 269.619,
+   "score": 1.0
+  },
+  {
+   "word": "monde",
+   "start": 269.619,
+   "end": 269.719,
+   "score": 1.0
+  },
+  {
+   "word": "comprend",
+   "start": 269.719,
+   "end": 269.999,
+   "score": 0.999
+  },
+  {
+   "word": "le",
+   "start": 269.999,
+   "end": 270.139,
+   "score": 1.0
+  },
+  {
+   "word": "sens.",
+   "start": 270.139,
+   "end": 270.379,
+   "score": 1.0
+  },
+  {
+   "word": "A",
+   "start": 270.979,
+   "end": 271.219,
+   "score": 0.693
+  },
+  {
+   "word": "la",
+   "start": 271.219,
+   "end": 271.339,
+   "score": 1.0
+  },
+  {
+   "word": "fin,",
+   "start": 271.339,
+   "end": 271.439,
+   "score": 1.0
+  },
+  {
+   "word": "il",
+   "start": 271.539,
+   "end": 271.559,
+   "score": 0.995
+  },
+  {
+   "word": "prend",
+   "start": 271.559,
+   "end": 271.719,
+   "score": 0.999
+  },
+  {
+   "word": "son",
+   "start": 271.719,
+   "end": 271.879,
+   "score": 1.0
+  },
+  {
+   "word": "fusil",
+   "start": 271.879,
+   "end": 272.179,
+   "score": 1.0
+  },
+  {
+   "word": "et",
+   "start": 272.179,
+   "end": 272.259,
+   "score": 0.998
+  },
+  {
+   "word": "le",
+   "start": 272.259,
+   "end": 272.359,
+   "score": 1.0
+  },
+  {
+   "word": "brise",
+   "start": 272.359,
+   "end": 272.579,
+   "score": 0.997
+  },
+  {
+   "word": "en",
+   "start": 272.579,
+   "end": 272.699,
+   "score": 1.0
+  },
+  {
+   "word": "deux",
+   "start": 272.699,
+   "end": 272.799,
+   "score": 0.999
+  },
+  {
+   "word": "contre",
+   "start": 272.799,
+   "end": 273.039,
+   "score": 1.0
+  },
+  {
+   "word": "un",
+   "start": 273.039,
+   "end": 273.179,
+   "score": 1.0
+  },
+  {
+   "word": "tronc",
+   "start": 273.179,
+   "end": 273.359,
+   "score": 0.999
+  },
+  {
+   "word": "d",
+   "start": 273.359,
+   "end": 273.439,
+   "score": 1.0
+  },
+  {
+   "word": "'arbre,",
+   "start": 273.439,
+   "end": 273.639,
+   "score": 0.998
+  },
+  {
+   "word": "d",
+   "start": 273.859,
+   "end": 274.179,
+   "score": 1.0
+  },
+  {
+   "word": "'un",
+   "start": 274.179,
+   "end": 274.259,
+   "score": 1.0
+  },
+  {
+   "word": "geste",
+   "start": 274.259,
+   "end": 274.539,
+   "score": 1.0
+  },
+  {
+   "word": "de",
+   "start": 274.539,
+   "end": 274.639,
+   "score": 1.0
+  },
+  {
+   "word": "colère.",
+   "start": 274.639,
+   "end": 274.979,
+   "score": 1.0
+  },
+  {
+   "word": "Des",
+   "start": 275.599,
+   "end": 275.759,
+   "score": 0.965
+  },
+  {
+   "word": "deux",
+   "start": 275.759,
+   "end": 275.859,
+   "score": 0.999
+  },
+  {
+   "word": "côtés,",
+   "start": 275.859,
+   "end": 276.099,
+   "score": 1.0
+  },
+  {
+   "word": "on",
+   "start": 276.199,
+   "end": 276.199,
+   "score": 0.995
+  },
+  {
+   "word": "applaudit,",
+   "start": 276.199,
+   "end": 276.679,
+   "score": 0.997
+  },
+  {
+   "word": "et",
+   "start": 276.719,
+   "end": 277.039,
+   "score": 1.0
+  },
+  {
+   "word": "pendant",
+   "start": 277.039,
+   "end": 277.239,
+   "score": 1.0
+  },
+  {
+   "word": "quelques",
+   "start": 277.239,
+   "end": 277.499,
+   "score": 0.999
+  },
+  {
+   "word": "jours,",
+   "start": 277.499,
+   "end": 277.699,
+   "score": 1.0
+  },
+  {
+   "word": "au",
+   "start": 277.819,
+   "end": 277.819,
+   "score": 1.0
+  },
+  {
+   "word": "milieu",
+   "start": 277.819,
+   "end": 278.019,
+   "score": 1.0
+  },
+  {
+   "word": "de",
+   "start": 278.019,
+   "end": 278.179,
+   "score": 1.0
+  },
+  {
+   "word": "la",
+   "start": 278.179,
+   "end": 278.299,
+   "score": 0.994
+  },
+  {
+   "word": "boue",
+   "start": 278.299,
+   "end": 278.499,
+   "score": 0.984
+  },
+  {
+   "word": "d",
+   "start": 278.499,
+   "end": 278.559,
+   "score": 0.999
+  },
+  {
+   "word": "'Artois,",
+   "start": 278.559,
+   "end": 278.859,
+   "score": 0.953
+  },
+  {
+   "word": "la",
+   "start": 279.239,
+   "end": 279.379,
+   "score": 1.0
+  },
+  {
+   "word": "guerre",
+   "start": 279.379,
+   "end": 279.579,
+   "score": 1.0
+  },
+  {
+   "word": "s",
+   "start": 279.579,
+   "end": 279.739,
+   "score": 1.0
+  },
+  {
+   "word": "'arrête.",
+   "start": 279.739,
+   "end": 279.979,
+   "score": 1.0
+  },
+  {
+   "word": "Ce",
+   "start": 280.219,
+   "end": 280.579,
+   "score": 0.999
+  },
+  {
+   "word": "sont",
+   "start": 280.579,
+   "end": 280.699,
+   "score": 1.0
+  },
+  {
+   "word": "les",
+   "start": 280.699,
+   "end": 280.819,
+   "score": 1.0
+  },
+  {
+   "word": "soldats",
+   "start": 280.819,
+   "end": 281.119,
+   "score": 1.0
+  },
+  {
+   "word": "qui",
+   "start": 281.119,
+   "end": 281.239,
+   "score": 0.999
+  },
+  {
+   "word": "l",
+   "start": 281.239,
+   "end": 281.319,
+   "score": 1.0
+  },
+  {
+   "word": "'ont",
+   "start": 281.319,
+   "end": 281.359,
+   "score": 1.0
+  },
+  {
+   "word": "décidé.",
+   "start": 281.359,
+   "end": 281.659,
+   "score": 0.996
+  },
+  {
+   "word": "Barthas",
+   "start": 283.666,
+   "end": 284.026,
+   "score": 0.872
+  },
+  {
+   "word": "sait",
+   "start": 284.026,
+   "end": 284.186,
+   "score": 0.997
+  },
+  {
+   "word": "que",
+   "start": 284.186,
+   "end": 284.306,
+   "score": 1.0
+  },
+  {
+   "word": "cela",
+   "start": 284.306,
+   "end": 284.506,
+   "score": 1.0
+  },
+  {
+   "word": "ne",
+   "start": 284.506,
+   "end": 284.646,
+   "score": 1.0
+  },
+  {
+   "word": "durera",
+   "start": 284.646,
+   "end": 284.966,
+   "score": 1.0
+  },
+  {
+   "word": "pas",
+   "start": 284.966,
+   "end": 285.186,
+   "score": 1.0
+  },
+  {
+   "word": "Mais",
+   "start": 285.626,
+   "end": 285.986,
+   "score": 0.008
+  },
+  {
+   "word": "il",
+   "start": 285.986,
+   "end": 286.166,
+   "score": 1.0
+  },
+  {
+   "word": "formule",
+   "start": 286.166,
+   "end": 286.506,
+   "score": 0.999
+  },
+  {
+   "word": "dans",
+   "start": 286.506,
+   "end": 286.606,
+   "score": 0.999
+  },
+  {
+   "word": "son",
+   "start": 286.606,
+   "end": 286.786,
+   "score": 1.0
+  },
+  {
+   "word": "cahier",
+   "start": 286.786,
+   "end": 287.046,
+   "score": 0.999
+  },
+  {
+   "word": "un",
+   "start": 287.046,
+   "end": 287.206,
+   "score": 0.984
+  },
+  {
+   "word": "vœu",
+   "start": 287.206,
+   "end": 287.466,
+   "score": 0.986
+  },
+  {
+   "word": "Qui",
+   "start": 288.006,
+   "end": 288.366,
+   "score": 0.917
+  },
+  {
+   "word": "sait,",
+   "start": 288.366,
+   "end": 288.606,
+   "score": 1.0
+  },
+  {
+   "word": "peut",
+   "start": 288.826,
+   "end": 289.266,
+   "score": 0.999
+  },
+  {
+   "word": "-être",
+   "start": 289.266,
+   "end": 289.426,
+   "score": 1.0
+  },
+  {
+   "word": "un",
+   "start": 289.426,
+   "end": 289.586,
+   "score": 0.999
+  },
+  {
+   "word": "jour,",
+   "start": 289.586,
+   "end": 289.826,
+   "score": 1.0
+  },
+  {
+   "word": "sur",
+   "start": 289.986,
+   "end": 290.206,
+   "score": 0.997
+  },
+  {
+   "word": "ce",
+   "start": 290.206,
+   "end": 290.326,
+   "score": 1.0
+  },
+  {
+   "word": "coin",
+   "start": 290.326,
+   "end": 290.506,
+   "score": 0.999
+  },
+  {
+   "word": "de",
+   "start": 290.506,
+   "end": 290.626,
+   "score": 0.999
+  },
+  {
+   "word": "l",
+   "start": 290.626,
+   "end": 290.686,
+   "score": 0.96
+  },
+  {
+   "word": "'Artois",
+   "start": 290.686,
+   "end": 290.986,
+   "score": 0.945
+  },
+  {
+   "word": "On",
+   "start": 290.986,
+   "end": 291.546,
+   "score": 0.77
+  },
+  {
+   "word": "élèvera",
+   "start": 291.546,
+   "end": 291.966,
+   "score": 0.999
+  },
+  {
+   "word": "un",
+   "start": 291.966,
+   "end": 292.086,
+   "score": 1.0
+  },
+  {
+   "word": "monument",
+   "start": 292.086,
+   "end": 292.386,
+   "score": 1.0
+  },
+  {
+   "word": "pour",
+   "start": 292.386,
+   "end": 292.686,
+   "score": 0.962
+  },
+  {
+   "word": "commémorer",
+   "start": 292.686,
+   "end": 293.206,
+   "score": 0.999
+  },
+  {
+   "word": "cet",
+   "start": 293.206,
+   "end": 293.426,
+   "score": 0.778
+  },
+  {
+   "word": "élan",
+   "start": 293.426,
+   "end": 293.606,
+   "score": 0.965
+  },
+  {
+   "word": "de",
+   "start": 293.606,
+   "end": 293.686,
+   "score": 0.999
+  },
+  {
+   "word": "fraternité",
+   "start": 293.686,
+   "end": 294.226,
+   "score": 0.999
+  },
+  {
+   "word": "Entre",
+   "start": 294.226,
+   "end": 294.806,
+   "score": 0.945
+  },
+  {
+   "word": "des",
+   "start": 294.806,
+   "end": 294.946,
+   "score": 1.0
+  },
+  {
+   "word": "hommes",
+   "start": 294.946,
+   "end": 295.206,
+   "score": 1.0
+  },
+  {
+   "word": "qui",
+   "start": 295.206,
+   "end": 295.646,
+   "score": 0.997
+  },
+  {
+   "word": "avaient",
+   "start": 295.646,
+   "end": 295.826,
+   "score": 0.998
+  },
+  {
+   "word": "l",
+   "start": 295.826,
+   "end": 295.966,
+   "score": 1.0
+  },
+  {
+   "word": "'horreur",
+   "start": 295.966,
+   "end": 296.246,
+   "score": 1.0
+  },
+  {
+   "word": "de",
+   "start": 296.246,
+   "end": 296.346,
+   "score": 1.0
+  },
+  {
+   "word": "la",
+   "start": 296.346,
+   "end": 296.466,
+   "score": 1.0
+  },
+  {
+   "word": "guerre",
+   "start": 296.466,
+   "end": 296.766,
+   "score": 1.0
+  },
+  {
+   "word": "Et",
+   "start": 296.766,
+   "end": 297.166,
+   "score": 0.979
+  },
+  {
+   "word": "qu",
+   "start": 297.166,
+   "end": 297.286,
+   "score": 0.99
+  },
+  {
+   "word": "'on",
+   "start": 297.286,
+   "end": 297.386,
+   "score": 1.0
+  },
+  {
+   "word": "obligeait",
+   "start": 297.386,
+   "end": 298.026,
+   "score": 0.942
+  },
+  {
+   "word": "à",
+   "start": 298.026,
+   "end": 298.246,
+   "score": 1.0
+  },
+  {
+   "word": "s",
+   "start": 298.246,
+   "end": 298.446,
+   "score": 1.0
+  },
+  {
+   "word": "'entretuer",
+   "start": 298.446,
+   "end": 298.826,
+   "score": 0.996
+  },
+  {
+   "word": "malgré",
+   "start": 298.826,
+   "end": 299.266,
+   "score": 0.999
+  },
+  {
+   "word": "leur",
+   "start": 299.266,
+   "end": 299.426,
+   "score": 0.992
+  },
+  {
+   "word": "volonté",
+   "start": 299.426,
+   "end": 299.846,
+   "score": 1.0
+  },
+  {
+   "word": "Un",
+   "start": 300.846,
+   "end": 301.206,
+   "score": 0.991
+  },
+  {
+   "word": "tonnelier",
+   "start": 301.206,
+   "end": 301.566,
+   "score": 0.949
+  },
+  {
+   "word": "de",
+   "start": 301.566,
+   "end": 301.686,
+   "score": 1.0
+  },
+  {
+   "word": "l",
+   "start": 301.686,
+   "end": 301.786,
+   "score": 0.969
+  },
+  {
+   "word": "'Aude,",
+   "start": 301.786,
+   "end": 301.926,
+   "score": 0.865
+  },
+  {
+   "word": "les",
+   "start": 302.086,
+   "end": 302.326,
+   "score": 0.999
+  },
+  {
+   "word": "pieds",
+   "start": 302.326,
+   "end": 302.566,
+   "score": 0.999
+  },
+  {
+   "word": "dans",
+   "start": 302.566,
+   "end": 302.626,
+   "score": 1.0
+  },
+  {
+   "word": "l",
+   "start": 302.626,
+   "end": 302.706,
+   "score": 0.999
+  },
+  {
+   "word": "'eau",
+   "start": 302.706,
+   "end": 302.766,
+   "score": 0.999
+  },
+  {
+   "word": "qui",
+   "start": 302.766,
+   "end": 302.926,
+   "score": 0.89
+  },
+  {
+   "word": "imaginent",
+   "start": 302.926,
+   "end": 303.246,
+   "score": 0.792
+  },
+  {
+   "word": "un",
+   "start": 303.246,
+   "end": 303.346,
+   "score": 1.0
+  },
+  {
+   "word": "monument",
+   "start": 303.346,
+   "end": 303.626,
+   "score": 1.0
+  },
+  {
+   "word": "Pas",
+   "start": 303.626,
+   "end": 304.346,
+   "score": 0.999
+  },
+  {
+   "word": "à",
+   "start": 304.346,
+   "end": 304.446,
+   "score": 0.978
+  },
+  {
+   "word": "la",
+   "start": 304.446,
+   "end": 304.506,
+   "score": 1.0
+  },
+  {
+   "word": "gloire",
+   "start": 304.506,
+   "end": 304.686,
+   "score": 1.0
+  },
+  {
+   "word": "d",
+   "start": 304.686,
+   "end": 304.766,
+   "score": 1.0
+  },
+  {
+   "word": "'une",
+   "start": 304.766,
+   "end": 304.846,
+   "score": 1.0
+  },
+  {
+   "word": "victoire,",
+   "start": 304.846,
+   "end": 305.146,
+   "score": 1.0
+  },
+  {
+   "word": "mais",
+   "start": 305.226,
+   "end": 305.286,
+   "score": 1.0
+  },
+  {
+   "word": "à",
+   "start": 305.286,
+   "end": 305.386,
+   "score": 1.0
+  },
+  {
+   "word": "la",
+   "start": 305.386,
+   "end": 305.426,
+   "score": 1.0
+  },
+  {
+   "word": "gloire",
+   "start": 305.426,
+   "end": 305.646,
+   "score": 1.0
+  },
+  {
+   "word": "de",
+   "start": 305.646,
+   "end": 305.746,
+   "score": 1.0
+  },
+  {
+   "word": "la",
+   "start": 305.746,
+   "end": 305.866,
+   "score": 1.0
+  },
+  {
+   "word": "fraternité,",
+   "start": 305.866,
+   "end": 306.446,
+   "score": 0.999
+  },
+  {
+   "word": "de",
+   "start": 306.586,
+   "end": 306.766,
+   "score": 1.0
+  },
+  {
+   "word": "la",
+   "start": 306.766,
+   "end": 306.886,
+   "score": 1.0
+  },
+  {
+   "word": "paix",
+   "start": 306.886,
+   "end": 307.086,
+   "score": 0.999
+  },
+  {
+   "word": "Mais",
+   "start": 308.833,
+   "end": 309.273,
+   "score": 0.952
+  },
+  {
+   "word": "pour",
+   "start": 309.273,
+   "end": 309.593,
+   "score": 0.944
+  },
+  {
+   "word": "l",
+   "start": 309.593,
+   "end": 309.693,
+   "score": 1.0
+  },
+  {
+   "word": "'état",
+   "start": 309.693,
+   "end": 309.813,
+   "score": 0.992
+  },
+  {
+   "word": "-major,",
+   "start": 309.813,
+   "end": 310.193,
+   "score": 0.994
+  },
+  {
+   "word": "ces",
+   "start": 310.473,
+   "end": 310.553,
+   "score": 0.972
+  },
+  {
+   "word": "trêves",
+   "start": 310.553,
+   "end": 310.853,
+   "score": 0.993
+  },
+  {
+   "word": "spontanées",
+   "start": 310.853,
+   "end": 311.393,
+   "score": 0.999
+  },
+  {
+   "word": "sont",
+   "start": 311.393,
+   "end": 311.553,
+   "score": 1.0
+  },
+  {
+   "word": "à",
+   "start": 311.553,
+   "end": 311.693,
+   "score": 0.91
+  },
+  {
+   "word": "danger.",
+   "start": 311.693,
+   "end": 311.933,
+   "score": 0.999
+  },
+  {
+   "word": "Dès",
+   "start": 312.353,
+   "end": 312.833,
+   "score": 1.0
+  },
+  {
+   "word": "1914,",
+   "start": 312.833,
+   "end": 313.173,
+   "score": 0.999
+  },
+  {
+   "word": "les",
+   "start": 313.773,
+   "end": 313.993,
+   "score": 0.999
+  },
+  {
+   "word": "ordres",
+   "start": 313.993,
+   "end": 314.253,
+   "score": 0.998
+  },
+  {
+   "word": "tombent,",
+   "start": 314.253,
+   "end": 314.733,
+   "score": 0.997
+  },
+  {
+   "word": "des",
+   "start": 314.773,
+   "end": 315.033,
+   "score": 0.999
+  },
+  {
+   "word": "deux",
+   "start": 315.033,
+   "end": 315.213,
+   "score": 1.0
+  },
+  {
+   "word": "côtés.",
+   "start": 315.213,
+   "end": 315.593,
+   "score": 1.0
+  },
+  {
+   "word": "Toute",
+   "start": 315.953,
+   "end": 316.373,
+   "score": 0.999
+  },
+  {
+   "word": "fraternisation",
+   "start": 316.373,
+   "end": 317.093,
+   "score": 0.998
+  },
+  {
+   "word": "est",
+   "start": 317.093,
+   "end": 317.353,
+   "score": 1.0
+  },
+  {
+   "word": "interdite.",
+   "start": 317.353,
+   "end": 317.833,
+   "score": 1.0
+  },
+  {
+   "word": "Ce",
+   "start": 318.033,
+   "end": 318.433,
+   "score": 1.0
+  },
+  {
+   "word": "qui",
+   "start": 318.433,
+   "end": 318.593,
+   "score": 0.993
+  },
+  {
+   "word": "recommence",
+   "start": 318.593,
+   "end": 319.013,
+   "score": 1.0
+  },
+  {
+   "word": "risque",
+   "start": 319.013,
+   "end": 319.293,
+   "score": 0.998
+  },
+  {
+   "word": "le",
+   "start": 319.293,
+   "end": 319.473,
+   "score": 1.0
+  },
+  {
+   "word": "conseil",
+   "start": 319.473,
+   "end": 319.753,
+   "score": 0.955
+  },
+  {
+   "word": "de",
+   "start": 319.753,
+   "end": 319.853,
+   "score": 1.0
+  },
+  {
+   "word": "guerre.",
+   "start": 319.853,
+   "end": 320.073,
+   "score": 1.0
+  },
+  {
+   "word": "Certaines",
+   "start": 320.573,
+   "end": 321.113,
+   "score": 0.999
+  },
+  {
+   "word": "unités",
+   "start": 321.113,
+   "end": 321.393,
+   "score": 1.0
+  },
+  {
+   "word": "et",
+   "start": 321.393,
+   "end": 321.533,
+   "score": 0.676
+  },
+  {
+   "word": "troupes",
+   "start": 321.533,
+   "end": 321.713,
+   "score": 0.975
+  },
+  {
+   "word": "amicales",
+   "start": 321.713,
+   "end": 322.013,
+   "score": 0.997
+  },
+  {
+   "word": "sont",
+   "start": 322.013,
+   "end": 322.113,
+   "score": 1.0
+  },
+  {
+   "word": "déplacées",
+   "start": 322.113,
+   "end": 322.533,
+   "score": 0.998
+  },
+  {
+   "word": "vers",
+   "start": 322.533,
+   "end": 322.713,
+   "score": 1.0
+  },
+  {
+   "word": "d",
+   "start": 322.713,
+   "end": 322.813,
+   "score": 1.0
+  },
+  {
+   "word": "'autres",
+   "start": 322.813,
+   "end": 322.933,
+   "score": 1.0
+  },
+  {
+   "word": "secteurs",
+   "start": 322.933,
+   "end": 323.393,
+   "score": 1.0
+  },
+  {
+   "word": "et",
+   "start": 323.393,
+   "end": 323.933,
+   "score": 0.39
+  },
+  {
+   "word": "pour",
+   "start": 323.933,
+   "end": 324.113,
+   "score": 0.995
+  },
+  {
+   "word": "Noël",
+   "start": 324.113,
+   "end": 324.413,
+   "score": 0.995
+  },
+  {
+   "word": "1915,",
+   "start": 324.413,
+   "end": 325.173,
+   "score": 0.985
+  },
+  {
+   "word": "les",
+   "start": 325.413,
+   "end": 325.713,
+   "score": 1.0
+  },
+  {
+   "word": "généraux",
+   "start": 325.713,
+   "end": 326.033,
+   "score": 0.997
+  },
+  {
+   "word": "prennent",
+   "start": 326.033,
+   "end": 326.253,
+   "score": 1.0
+  },
+  {
+   "word": "les",
+   "start": 326.253,
+   "end": 326.333,
+   "score": 0.999
+  },
+  {
+   "word": "devants.",
+   "start": 326.333,
+   "end": 326.593,
+   "score": 0.994
+  },
+  {
+   "word": "Pour",
+   "start": 327.093,
+   "end": 327.214,
+   "score": 0.983
+  },
+  {
+   "word": "qu",
+   "start": 327.214,
+   "end": 327.354,
+   "score": 1.0
+  },
+  {
+   "word": "'aucune",
+   "start": 327.354,
+   "end": 327.554,
+   "score": 1.0
+  },
+  {
+   "word": "trêve",
+   "start": 327.554,
+   "end": 327.794,
+   "score": 0.998
+  },
+  {
+   "word": "ne",
+   "start": 327.794,
+   "end": 327.874,
+   "score": 1.0
+  },
+  {
+   "word": "recommence,",
+   "start": 327.874,
+   "end": 328.294,
+   "score": 0.999
+  },
+  {
+   "word": "des",
+   "start": 328.494,
+   "end": 328.654,
+   "score": 1.0
+  },
+  {
+   "word": "tirs",
+   "start": 328.654,
+   "end": 328.894,
+   "score": 0.999
+  },
+  {
+   "word": "d",
+   "start": 328.894,
+   "end": 328.974,
+   "score": 1.0
+  },
+  {
+   "word": "'artillerie",
+   "start": 328.974,
+   "end": 329.434,
+   "score": 0.996
+  },
+  {
+   "word": "sont",
+   "start": 329.434,
+   "end": 329.554,
+   "score": 0.999
+  },
+  {
+   "word": "ordonnés",
+   "start": 329.554,
+   "end": 329.954,
+   "score": 0.996
+  },
+  {
+   "word": "pendant",
+   "start": 329.954,
+   "end": 330.114,
+   "score": 1.0
+  },
+  {
+   "word": "la",
+   "start": 330.114,
+   "end": 330.254,
+   "score": 1.0
+  },
+  {
+   "word": "nuit",
+   "start": 330.254,
+   "end": 330.374,
+   "score": 1.0
+  },
+  {
+   "word": "de",
+   "start": 330.374,
+   "end": 330.454,
+   "score": 1.0
+  },
+  {
+   "word": "Noël",
+   "start": 330.454,
+   "end": 330.654,
+   "score": 0.995
+  },
+  {
+   "word": "et",
+   "start": 330.654,
+   "end": 330.754,
+   "score": 0.999
+  },
+  {
+   "word": "le",
+   "start": 330.754,
+   "end": 330.854,
+   "score": 1.0
+  },
+  {
+   "word": "jour",
+   "start": 330.854,
+   "end": 331.014,
+   "score": 1.0
+  },
+  {
+   "word": "même.",
+   "start": 331.014,
+   "end": 331.254,
+   "score": 0.995
+  },
+  {
+   "word": "Il",
+   "start": 331.674,
+   "end": 332.074,
+   "score": 0.999
+  },
+  {
+   "word": "y",
+   "start": 332.074,
+   "end": 332.134,
+   "score": 1.0
+  },
+  {
+   "word": "aura",
+   "start": 332.134,
+   "end": 332.234,
+   "score": 1.0
+  },
+  {
+   "word": "encore",
+   "start": 332.234,
+   "end": 332.454,
+   "score": 1.0
+  },
+  {
+   "word": "quelques",
+   "start": 332.454,
+   "end": 332.694,
+   "score": 1.0
+  },
+  {
+   "word": "rencontres",
+   "start": 332.694,
+   "end": 333.154,
+   "score": 1.0
+  },
+  {
+   "word": "isolées,",
+   "start": 333.154,
+   "end": 333.494,
+   "score": 0.998
+  },
+  {
+   "word": "mais",
+   "start": 333.654,
+   "end": 334.014,
+   "score": 1.0
+  },
+  {
+   "word": "plus",
+   "start": 334.014,
+   "end": 334.174,
+   "score": 0.999
+  },
+  {
+   "word": "jamais",
+   "start": 334.174,
+   "end": 334.374,
+   "score": 1.0
+  },
+  {
+   "word": "rien",
+   "start": 334.374,
+   "end": 334.534,
+   "score": 1.0
+  },
+  {
+   "word": "de",
+   "start": 334.534,
+   "end": 334.634,
+   "score": 0.996
+  },
+  {
+   "word": "comparable",
+   "start": 334.634,
+   "end": 334.934,
+   "score": 0.999
+  },
+  {
+   "word": "à",
+   "start": 334.934,
+   "end": 335.134,
+   "score": 0.999
+  },
+  {
+   "word": "1914.",
+   "start": 335.134,
+   "end": 335.554,
+   "score": 0.999
+  },
+  {
+   "word": "La",
+   "start": 336.254,
+   "end": 336.654,
+   "score": 0.999
+  },
+  {
+   "word": "guerre",
+   "start": 336.654,
+   "end": 336.834,
+   "score": 1.0
+  },
+  {
+   "word": "va",
+   "start": 336.834,
+   "end": 336.974,
+   "score": 1.0
+  },
+  {
+   "word": "durer",
+   "start": 336.974,
+   "end": 337.194,
+   "score": 1.0
+  },
+  {
+   "word": "encore",
+   "start": 337.194,
+   "end": 337.354,
+   "score": 1.0
+  },
+  {
+   "word": "trois",
+   "start": 337.354,
+   "end": 337.594,
+   "score": 0.823
+  },
+  {
+   "word": "ans.",
+   "start": 337.594,
+   "end": 337.774,
+   "score": 1.0
+  },
+  {
+   "word": "Elle",
+   "start": 338.114,
+   "end": 338.434,
+   "score": 0.999
+  },
+  {
+   "word": "fera",
+   "start": 338.434,
+   "end": 338.614,
+   "score": 1.0
+  },
+  {
+   "word": "près",
+   "start": 338.614,
+   "end": 338.814,
+   "score": 0.999
+  },
+  {
+   "word": "de",
+   "start": 338.814,
+   "end": 338.954,
+   "score": 1.0
+  },
+  {
+   "word": "10",
+   "start": 338.954,
+   "end": 339.054,
+   "score": 0.901
+  },
+  {
+   "word": "millions",
+   "start": 339.054,
+   "end": 339.254,
+   "score": 1.0
+  },
+  {
+   "word": "de",
+   "start": 339.254,
+   "end": 339.374,
+   "score": 1.0
+  },
+  {
+   "word": "morts",
+   "start": 339.374,
+   "end": 339.574,
+   "score": 0.999
+  },
+  {
+   "word": "parmi",
+   "start": 339.574,
+   "end": 339.834,
+   "score": 1.0
+  },
+  {
+   "word": "les",
+   "start": 339.834,
+   "end": 339.954,
+   "score": 1.0
+  },
+  {
+   "word": "soldats.",
+   "start": 339.954,
+   "end": 340.294,
+   "score": 1.0
+  },
+  {
+   "word": "Louis",
+   "start": 341.054,
+   "end": 341.214,
+   "score": 0.992
+  },
+  {
+   "word": "Bartas,",
+   "start": 341.214,
+   "end": 341.614,
+   "score": 0.769
+  },
+  {
+   "word": "lui,",
+   "start": 341.654,
+   "end": 341.774,
+   "score": 1.0
+  },
+  {
+   "word": "survivra.",
+   "start": 342.014,
+   "end": 342.334,
+   "score": 0.956
+  },
+  {
+   "word": "Il",
+   "start": 342.614,
+   "end": 343.014,
+   "score": 1.0
+  },
+  {
+   "word": "rentrera",
+   "start": 343.014,
+   "end": 343.514,
+   "score": 1.0
+  },
+  {
+   "word": "à",
+   "start": 343.514,
+   "end": 343.674,
+   "score": 1.0
+  },
+  {
+   "word": "Perak",
+   "start": 343.674,
+   "end": 344.014,
+   "score": 0.582
+  },
+  {
+   "word": "-Minervois",
+   "start": 344.014,
+   "end": 344.634,
+   "score": 0.676
+  },
+  {
+   "word": "et",
+   "start": 344.634,
+   "end": 345.014,
+   "score": 0.968
+  },
+  {
+   "word": "reprendra",
+   "start": 345.014,
+   "end": 345.434,
+   "score": 0.999
+  },
+  {
+   "word": "ses",
+   "start": 345.434,
+   "end": 345.594,
+   "score": 0.962
+  },
+  {
+   "word": "tonneaux.",
+   "start": 345.594,
+   "end": 345.854,
+   "score": 0.992
+  },
+  {
+   "word": "Ses",
+   "start": 346.554,
+   "end": 346.734,
+   "score": 0.758
+  },
+  {
+   "word": "cahiers",
+   "start": 346.734,
+   "end": 347.154,
+   "score": 0.989
+  },
+  {
+   "word": "paraissent",
+   "start": 347.154,
+   "end": 347.894,
+   "score": 0.992
+  },
+  {
+   "word": "en",
+   "start": 347.894,
+   "end": 348.054,
+   "score": 1.0
+  },
+  {
+   "word": "1978",
+   "start": 348.054,
+   "end": 349.014,
+   "score": 0.998
+  },
+  {
+   "word": "et",
+   "start": 349.014,
+   "end": 349.834,
+   "score": 0.996
+  },
+  {
+   "word": "deviennent",
+   "start": 349.834,
+   "end": 350.154,
+   "score": 1.0
+  },
+  {
+   "word": "l",
+   "start": 350.154,
+   "end": 350.254,
+   "score": 1.0
+  },
+  {
+   "word": "'un",
+   "start": 350.254,
+   "end": 350.314,
+   "score": 1.0
+  },
+  {
+   "word": "des",
+   "start": 350.314,
+   "end": 350.394,
+   "score": 1.0
+  },
+  {
+   "word": "témoignages",
+   "start": 350.394,
+   "end": 350.894,
+   "score": 1.0
+  },
+  {
+   "word": "les",
+   "start": 350.894,
+   "end": 351.014,
+   "score": 0.999
+  },
+  {
+   "word": "plus",
+   "start": 351.014,
+   "end": 351.174,
+   "score": 1.0
+  },
+  {
+   "word": "lus",
+   "start": 351.174,
+   "end": 351.374,
+   "score": 0.988
+  },
+  {
+   "word": "de",
+   "start": 351.374,
+   "end": 351.494,
+   "score": 1.0
+  },
+  {
+   "word": "la",
+   "start": 351.494,
+   "end": 351.654,
+   "score": 1.0
+  },
+  {
+   "word": "Grande",
+   "start": 351.654,
+   "end": 351.874,
+   "score": 0.859
+  },
+  {
+   "word": "Guerre.",
+   "start": 351.874,
+   "end": 352.374,
+   "score": 0.996
+  },
+  {
+   "word": "Le",
+   "start": 353.74,
+   "end": 354.18,
+   "score": 0.989
+  },
+  {
+   "word": "17",
+   "start": 354.18,
+   "end": 354.42,
+   "score": 0.999
+  },
+  {
+   "word": "décembre",
+   "start": 354.42,
+   "end": 354.82,
+   "score": 1.0
+  },
+  {
+   "word": "2015,",
+   "start": 354.82,
+   "end": 355.24,
+   "score": 1.0
+  },
+  {
+   "word": "100",
+   "start": 355.84,
+   "end": 356.02,
+   "score": 0.537
+  },
+  {
+   "word": "ans",
+   "start": 356.02,
+   "end": 356.14,
+   "score": 0.998
+  },
+  {
+   "word": "presque",
+   "start": 356.14,
+   "end": 356.36,
+   "score": 0.99
+  },
+  {
+   "word": "jour",
+   "start": 356.36,
+   "end": 356.58,
+   "score": 0.995
+  },
+  {
+   "word": "pour",
+   "start": 356.58,
+   "end": 356.78,
+   "score": 1.0
+  },
+  {
+   "word": "jour",
+   "start": 356.78,
+   "end": 356.96,
+   "score": 1.0
+  },
+  {
+   "word": "après",
+   "start": 356.96,
+   "end": 357.22,
+   "score": 0.997
+  },
+  {
+   "word": "les",
+   "start": 357.22,
+   "end": 357.36,
+   "score": 0.999
+  },
+  {
+   "word": "fraternisations",
+   "start": 357.36,
+   "end": 358.04,
+   "score": 0.955
+  },
+  {
+   "word": "qu",
+   "start": 358.04,
+   "end": 358.16,
+   "score": 0.999
+  },
+  {
+   "word": "'il",
+   "start": 358.16,
+   "end": 358.22,
+   "score": 1.0
+  },
+  {
+   "word": "avait",
+   "start": 358.22,
+   "end": 358.34,
+   "score": 0.999
+  },
+  {
+   "word": "racontées,",
+   "start": 358.34,
+   "end": 358.78,
+   "score": 0.981
+  },
+  {
+   "word": "un",
+   "start": 359.32,
+   "end": 359.46,
+   "score": 0.999
+  },
+  {
+   "word": "monument",
+   "start": 359.46,
+   "end": 359.74,
+   "score": 1.0
+  },
+  {
+   "word": "est",
+   "start": 359.74,
+   "end": 359.9,
+   "score": 1.0
+  },
+  {
+   "word": "inauguré",
+   "start": 359.9,
+   "end": 360.42,
+   "score": 0.999
+  },
+  {
+   "word": "à",
+   "start": 360.42,
+   "end": 360.8,
+   "score": 0.999
+  },
+  {
+   "word": "Neuville",
+   "start": 360.8,
+   "end": 361.12,
+   "score": 0.979
+  },
+  {
+   "word": "-Saint",
+   "start": 361.12,
+   "end": 361.32,
+   "score": 0.92
+  },
+  {
+   "word": "-Vaste,",
+   "start": 361.32,
+   "end": 361.62,
+   "score": 0.881
+  },
+  {
+   "word": "en",
+   "start": 361.8,
+   "end": 362.08,
+   "score": 1.0
+  },
+  {
+   "word": "présence",
+   "start": 362.08,
+   "end": 362.5,
+   "score": 1.0
+  },
+  {
+   "word": "de",
+   "start": 362.5,
+   "end": 362.62,
+   "score": 1.0
+  },
+  {
+   "word": "son",
+   "start": 362.62,
+   "end": 362.76,
+   "score": 1.0
+  },
+  {
+   "word": "petit",
+   "start": 362.76,
+   "end": 362.98,
+   "score": 0.999
+  },
+  {
+   "word": "-fils.",
+   "start": 362.98,
+   "end": 363.3,
+   "score": 0.997
+  },
+  {
+   "word": "Il",
+   "start": 363.72,
+   "end": 364.16,
+   "score": 1.0
+  },
+  {
+   "word": "est",
+   "start": 364.16,
+   "end": 364.26,
+   "score": 1.0
+  },
+  {
+   "word": "dédié",
+   "start": 364.26,
+   "end": 364.5,
+   "score": 1.0
+  },
+  {
+   "word": "aux",
+   "start": 364.5,
+   "end": 364.58,
+   "score": 1.0
+  },
+  {
+   "word": "fraternisations",
+   "start": 364.58,
+   "end": 365.16,
+   "score": 0.863
+  },
+  {
+   "word": "de",
+   "start": 365.16,
+   "end": 365.26,
+   "score": 1.0
+  },
+  {
+   "word": "la",
+   "start": 365.26,
+   "end": 365.36,
+   "score": 1.0
+  },
+  {
+   "word": "Grande",
+   "start": 365.36,
+   "end": 365.5,
+   "score": 0.945
+  },
+  {
+   "word": "Guerre.",
+   "start": 365.5,
+   "end": 365.88,
+   "score": 0.993
+  },
+  {
+   "word": "Le",
+   "start": 366.1,
+   "end": 366.48,
+   "score": 1.0
+  },
+  {
+   "word": "vœu",
+   "start": 366.48,
+   "end": 366.64,
+   "score": 0.973
+  },
+  {
+   "word": "du",
+   "start": 366.64,
+   "end": 366.74,
+   "score": 1.0
+  },
+  {
+   "word": "tonnelier",
+   "start": 366.74,
+   "end": 367.2,
+   "score": 0.913
+  },
+  {
+   "word": "a",
+   "start": 367.2,
+   "end": 367.42,
+   "score": 1.0
+  },
+  {
+   "word": "été",
+   "start": 367.42,
+   "end": 367.58,
+   "score": 1.0
+  },
+  {
+   "word": "exaucé.",
+   "start": 367.58,
+   "end": 368.0,
+   "score": 0.991
+  },
+  {
+   "word": "Ce",
+   "start": 369.882,
+   "end": 370.242,
+   "score": 0.977
+  },
+  {
+   "word": "que",
+   "start": 370.242,
+   "end": 370.362,
+   "score": 1.0
+  },
+  {
+   "word": "ces",
+   "start": 370.362,
+   "end": 370.502,
+   "score": 0.999
+  },
+  {
+   "word": "hommes",
+   "start": 370.502,
+   "end": 370.682,
+   "score": 0.999
+  },
+  {
+   "word": "nous",
+   "start": 370.682,
+   "end": 370.802,
+   "score": 1.0
+  },
+  {
+   "word": "ont",
+   "start": 370.802,
+   "end": 370.922,
+   "score": 1.0
+  },
+  {
+   "word": "montré,",
+   "start": 370.922,
+   "end": 371.222,
+   "score": 0.999
+  },
+  {
+   "word": "c",
+   "start": 371.462,
+   "end": 372.002,
+   "score": 0.999
+  },
+  {
+   "word": "'est",
+   "start": 372.002,
+   "end": 372.022,
+   "score": 1.0
+  },
+  {
+   "word": "que",
+   "start": 372.022,
+   "end": 372.142,
+   "score": 0.972
+  },
+  {
+   "word": "même",
+   "start": 372.142,
+   "end": 372.282,
+   "score": 1.0
+  },
+  {
+   "word": "au",
+   "start": 372.282,
+   "end": 372.422,
+   "score": 1.0
+  },
+  {
+   "word": "fond",
+   "start": 372.422,
+   "end": 372.542,
+   "score": 1.0
+  },
+  {
+   "word": "de",
+   "start": 372.542,
+   "end": 372.662,
+   "score": 1.0
+  },
+  {
+   "word": "la",
+   "start": 372.662,
+   "end": 372.762,
+   "score": 1.0
+  },
+  {
+   "word": "pierre",
+   "start": 372.762,
+   "end": 373.062,
+   "score": 0.998
+  },
+  {
+   "word": "des",
+   "start": 373.062,
+   "end": 373.182,
+   "score": 0.999
+  },
+  {
+   "word": "guerres,",
+   "start": 373.182,
+   "end": 373.562,
+   "score": 0.996
+  },
+  {
+   "word": "la",
+   "start": 373.722,
+   "end": 373.862,
+   "score": 0.996
+  },
+  {
+   "word": "derre",
+   "start": 373.862,
+   "end": 374.142,
+   "score": 0.752
+  },
+  {
+   "word": "des",
+   "start": 374.142,
+   "end": 374.242,
+   "score": 0.997
+  },
+  {
+   "word": "derres,",
+   "start": 374.242,
+   "end": 374.582,
+   "score": 0.942
+  },
+  {
+   "word": "il",
+   "start": 374.822,
+   "end": 375.162,
+   "score": 0.999
+  },
+  {
+   "word": "suffit",
+   "start": 375.162,
+   "end": 375.442,
+   "score": 1.0
+  },
+  {
+   "word": "d",
+   "start": 375.442,
+   "end": 375.522,
+   "score": 1.0
+  },
+  {
+   "word": "'un",
+   "start": 375.522,
+   "end": 375.622,
+   "score": 1.0
+  },
+  {
+   "word": "champ,",
+   "start": 375.622,
+   "end": 375.782,
+   "score": 0.992
+  },
+  {
+   "word": "d",
+   "start": 376.062,
+   "end": 376.402,
+   "score": 1.0
+  },
+  {
+   "word": "'un",
+   "start": 376.402,
+   "end": 376.442,
+   "score": 1.0
+  },
+  {
+   "word": "sapin",
+   "start": 376.442,
+   "end": 376.722,
+   "score": 0.999
+  },
+  {
+   "word": "ou",
+   "start": 376.722,
+   "end": 376.822,
+   "score": 0.996
+  },
+  {
+   "word": "d",
+   "start": 376.822,
+   "end": 376.922,
+   "score": 1.0
+  },
+  {
+   "word": "'une",
+   "start": 376.922,
+   "end": 377.002,
+   "score": 1.0
+  },
+  {
+   "word": "tranchée",
+   "start": 377.002,
+   "end": 377.362,
+   "score": 0.999
+  },
+  {
+   "word": "qui",
+   "start": 377.362,
+   "end": 377.482,
+   "score": 1.0
+  },
+  {
+   "word": "s",
+   "start": 377.482,
+   "end": 377.602,
+   "score": 1.0
+  },
+  {
+   "word": "'effondre",
+   "start": 377.602,
+   "end": 377.942,
+   "score": 0.961
+  },
+  {
+   "word": "pour",
+   "start": 377.942,
+   "end": 378.482,
+   "score": 0.948
+  },
+  {
+   "word": "que",
+   "start": 378.482,
+   "end": 378.622,
+   "score": 1.0
+  },
+  {
+   "word": "l",
+   "start": 378.622,
+   "end": 378.702,
+   "score": 1.0
+  },
+  {
+   "word": "'ennemi",
+   "start": 378.702,
+   "end": 378.902,
+   "score": 0.999
+  },
+  {
+   "word": "redevienne",
+   "start": 378.902,
+   "end": 379.322,
+   "score": 1.0
+  },
+  {
+   "word": "un",
+   "start": 379.322,
+   "end": 379.442,
+   "score": 1.0
+  },
+  {
+   "word": "homme.",
+   "start": 379.442,
+   "end": 379.642,
+   "score": 1.0
+  },
+  {
+   "word": "Alors,",
+   "start": 380.402,
+   "end": 380.762,
+   "score": 0.999
+  },
+  {
+   "word": "à",
+   "start": 380.822,
+   "end": 380.942,
+   "score": 1.0
+  },
+  {
+   "word": "l",
+   "start": 380.942,
+   "end": 380.942,
+   "score": 0.991
+  },
+  {
+   "word": "'approche",
+   "start": 380.942,
+   "end": 381.162,
+   "score": 1.0
+  },
+  {
+   "word": "de",
+   "start": 381.162,
+   "end": 381.262,
+   "score": 1.0
+  },
+  {
+   "word": "Noël,",
+   "start": 381.262,
+   "end": 381.482,
+   "score": 0.999
+  },
+  {
+   "word": "pensons",
+   "start": 381.742,
+   "end": 382.422,
+   "score": 0.999
+  },
+  {
+   "word": "à",
+   "start": 382.422,
+   "end": 382.542,
+   "score": 1.0
+  },
+  {
+   "word": "eux",
+   "start": 382.542,
+   "end": 382.722,
+   "score": 1.0
+  },
+  {
+   "word": "et",
+   "start": 382.722,
+   "end": 383.202,
+   "score": 0.922
+  },
+  {
+   "word": "à",
+   "start": 383.202,
+   "end": 383.282,
+   "score": 1.0
+  },
+  {
+   "word": "tous",
+   "start": 383.282,
+   "end": 383.402,
+   "score": 0.999
+  },
+  {
+   "word": "ceux",
+   "start": 383.402,
+   "end": 383.542,
+   "score": 1.0
+  },
+  {
+   "word": "qui",
+   "start": 383.542,
+   "end": 383.642,
+   "score": 1.0
+  },
+  {
+   "word": "aujourd",
+   "start": 383.642,
+   "end": 383.802,
+   "score": 0.925
+  },
+  {
+   "word": "'hui",
+   "start": 383.802,
+   "end": 384.002,
+   "score": 1.0
+  },
+  {
+   "word": "encore",
+   "start": 384.002,
+   "end": 384.322,
+   "score": 0.961
+  },
+  {
+   "word": "passent",
+   "start": 384.322,
+   "end": 384.782,
+   "score": 0.999
+  },
+  {
+   "word": "Noël",
+   "start": 384.782,
+   "end": 385.022,
+   "score": 1.0
+  },
+  {
+   "word": "sous",
+   "start": 385.022,
+   "end": 385.142,
+   "score": 1.0
+  },
+  {
+   "word": "les",
+   "start": 385.142,
+   "end": 385.262,
+   "score": 1.0
+  },
+  {
+   "word": "bombes,",
+   "start": 385.262,
+   "end": 385.602,
+   "score": 0.999
+  },
+  {
+   "word": "et",
+   "start": 385.642,
+   "end": 386.182,
+   "score": 1.0
+  },
+  {
+   "word": "faisons",
+   "start": 386.182,
+   "end": 386.422,
+   "score": 1.0
+  },
+  {
+   "word": "le",
+   "start": 386.422,
+   "end": 386.522,
+   "score": 1.0
+  },
+  {
+   "word": "même",
+   "start": 386.522,
+   "end": 386.662,
+   "score": 1.0
+  },
+  {
+   "word": "vœu",
+   "start": 386.662,
+   "end": 386.802,
+   "score": 0.974
+  },
+  {
+   "word": "que",
+   "start": 386.802,
+   "end": 386.922,
+   "score": 1.0
+  },
+  {
+   "word": "les",
+   "start": 386.922,
+   "end": 387.022,
+   "score": 1.0
+  },
+  {
+   "word": "poilus",
+   "start": 387.022,
+   "end": 387.242,
+   "score": 0.978
+  },
+  {
+   "word": "de",
+   "start": 387.242,
+   "end": 387.402,
+   "score": 1.0
+  },
+  {
+   "word": "1914.",
+   "start": 387.402,
+   "end": 387.942,
+   "score": 0.999
+  },
+  {
+   "word": "Que",
+   "start": 388.722,
+   "end": 389.082,
+   "score": 1.0
+  },
+  {
+   "word": "les",
+   "start": 389.082,
+   "end": 389.222,
+   "score": 1.0
+  },
+  {
+   "word": "armes",
+   "start": 389.222,
+   "end": 389.422,
+   "score": 0.999
+  },
+  {
+   "word": "se",
+   "start": 389.422,
+   "end": 389.582,
+   "score": 1.0
+  },
+  {
+   "word": "taisent",
+   "start": 389.582,
+   "end": 389.882,
+   "score": 0.99
+  },
+  {
+   "word": "pour",
+   "start": 389.882,
+   "end": 390.042,
+   "score": 1.0
+  },
+  {
+   "word": "Noël",
+   "start": 390.042,
+   "end": 390.362,
+   "score": 1.0
+  },
+  {
+   "word": "et",
+   "start": 390.362,
+   "end": 390.982,
+   "score": 0.686
+  },
+  {
+   "word": "qu",
+   "start": 390.982,
+   "end": 391.122,
+   "score": 1.0
+  },
+  {
+   "word": "'elles",
+   "start": 391.122,
+   "end": 391.142,
+   "score": 0.999
+  },
+  {
+   "word": "ne",
+   "start": 391.142,
+   "end": 391.242,
+   "score": 1.0
+  },
+  {
+   "word": "reprennent",
+   "start": 391.242,
+   "end": 391.562,
+   "score": 1.0
+  },
+  {
+   "word": "jamais.",
+   "start": 391.562,
+   "end": 391.842,
+   "score": 1.0
+  },
+  {
+   "word": "Joyeux",
+   "start": 392.642,
+   "end": 393.002,
+   "score": 0.998
+  },
+  {
+   "word": "Noël",
+   "start": 393.002,
+   "end": 393.282,
+   "score": 1.0
+  },
+  {
+   "word": "!",
+   "start": 393.282,
+   "end": 393.582,
+   "score": 0.896
+  },
+  {
+   "word": "Pour",
+   "start": 394.002,
+   "end": 394.362,
+   "score": 0.998
+  },
+  {
+   "word": "découvrir",
+   "start": 394.362,
+   "end": 394.722,
+   "score": 1.0
+  },
+  {
+   "word": "d",
+   "start": 394.722,
+   "end": 394.942,
+   "score": 1.0
+  },
+  {
+   "word": "'autres",
+   "start": 394.942,
+   "end": 395.062,
+   "score": 1.0
+  },
+  {
+   "word": "héros",
+   "start": 395.062,
+   "end": 395.342,
+   "score": 0.996
+  },
+  {
+   "word": "oubliés",
+   "start": 395.342,
+   "end": 395.682,
+   "score": 0.999
+  },
+  {
+   "word": "de",
+   "start": 395.682,
+   "end": 395.782,
+   "score": 1.0
+  },
+  {
+   "word": "notre",
+   "start": 395.782,
+   "end": 395.942,
+   "score": 1.0
+  },
+  {
+   "word": "histoire",
+   "start": 395.942,
+   "end": 396.222,
+   "score": 0.999
+  },
+  {
+   "word": "et",
+   "start": 396.222,
+   "end": 396.362,
+   "score": 0.999
+  },
+  {
+   "word": "d",
+   "start": 396.362,
+   "end": 396.442,
+   "score": 1.0
+  },
+  {
+   "word": "'autres",
+   "start": 396.442,
+   "end": 396.582,
+   "score": 1.0
+  },
+  {
+   "word": "récits",
+   "start": 396.582,
+   "end": 396.882,
+   "score": 0.999
+  },
+  {
+   "word": "de",
+   "start": 396.882,
+   "end": 396.942,
+   "score": 0.999
+  },
+  {
+   "word": "bravoure,",
+   "start": 396.942,
+   "end": 397.282,
+   "score": 0.989
+  },
+  {
+   "word": "abonnez",
+   "start": 397.662,
+   "end": 398.022,
+   "score": 0.999
+  },
+  {
+   "word": "-vous.",
+   "start": 398.022,
+   "end": 398.142,
+   "score": 1.0
+  }
+ ]
+}

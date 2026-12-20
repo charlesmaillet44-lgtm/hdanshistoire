@@ -1,0 +1,1423 @@
+{
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 5.46,
+   "text": "Ce que ces hommes ont montré, c'est que même au fond de la pire des guerres, la derre des derres,",
+   "words": [
+    {
+     "word": "Ce",
+     "start": 0.0,
+     "end": 0.78,
+     "score": 0.962
+    },
+    {
+     "word": "que",
+     "start": 0.78,
+     "end": 0.92,
+     "score": 0.998
+    },
+    {
+     "word": "ces",
+     "start": 0.92,
+     "end": 1.06,
+     "score": 0.996
+    },
+    {
+     "word": "hommes",
+     "start": 1.06,
+     "end": 1.24,
+     "score": 0.998
+    },
+    {
+     "word": "ont",
+     "start": 1.24,
+     "end": 1.34,
+     "score": 0.999
+    },
+    {
+     "word": "montré,",
+     "start": 1.34,
+     "end": 1.7,
+     "score": 0.999
+    },
+    {
+     "word": "c",
+     "start": 1.96,
+     "end": 2.44,
+     "score": 0.999
+    },
+    {
+     "word": "'est",
+     "start": 2.44,
+     "end": 2.48,
+     "score": 1.0
+    },
+    {
+     "word": "que",
+     "start": 2.48,
+     "end": 2.6,
+     "score": 0.973
+    },
+    {
+     "word": "même",
+     "start": 2.6,
+     "end": 2.74,
+     "score": 0.999
+    },
+    {
+     "word": "au",
+     "start": 2.74,
+     "end": 2.86,
+     "score": 0.999
+    },
+    {
+     "word": "fond",
+     "start": 2.86,
+     "end": 3.0,
+     "score": 0.999
+    },
+    {
+     "word": "de",
+     "start": 3.0,
+     "end": 3.12,
+     "score": 0.999
+    },
+    {
+     "word": "la",
+     "start": 3.12,
+     "end": 3.24,
+     "score": 0.998
+    },
+    {
+     "word": "pire",
+     "start": 3.24,
+     "end": 3.58,
+     "score": 0.995
+    },
+    {
+     "word": "des",
+     "start": 3.58,
+     "end": 3.72,
+     "score": 0.999
+    },
+    {
+     "word": "guerres,",
+     "start": 3.72,
+     "end": 4.1,
+     "score": 0.999
+    },
+    {
+     "word": "la",
+     "start": 4.46,
+     "end": 4.7,
+     "score": 0.996
+    },
+    {
+     "word": "derre",
+     "start": 4.7,
+     "end": 4.98,
+     "score": 0.594
+    },
+    {
+     "word": "des",
+     "start": 4.98,
+     "end": 5.1,
+     "score": 0.98
+    },
+    {
+     "word": "derres,",
+     "start": 5.1,
+     "end": 5.46,
+     "score": 0.937
+    }
+   ]
+  },
+  {
+   "start": 5.74,
+   "end": 10.64,
+   "text": "il suffit d'un champ, d'un sapin ou d'une tranchée qui s'effondre pour que l'ennemi redevienne un homme.",
+   "words": [
+    {
+     "word": "il",
+     "start": 5.74,
+     "end": 6.12,
+     "score": 0.999
+    },
+    {
+     "word": "suffit",
+     "start": 6.12,
+     "end": 6.42,
+     "score": 1.0
+    },
+    {
+     "word": "d",
+     "start": 6.42,
+     "end": 6.5,
+     "score": 1.0
+    },
+    {
+     "word": "'un",
+     "start": 6.5,
+     "end": 6.6,
+     "score": 1.0
+    },
+    {
+     "word": "champ,",
+     "start": 6.6,
+     "end": 6.76,
+     "score": 0.981
+    },
+    {
+     "word": "d",
+     "start": 7.04,
+     "end": 7.36,
+     "score": 1.0
+    },
+    {
+     "word": "'un",
+     "start": 7.36,
+     "end": 7.44,
+     "score": 1.0
+    },
+    {
+     "word": "sapin",
+     "start": 7.44,
+     "end": 7.74,
+     "score": 1.0
+    },
+    {
+     "word": "ou",
+     "start": 7.74,
+     "end": 7.82,
+     "score": 0.998
+    },
+    {
+     "word": "d",
+     "start": 7.82,
+     "end": 7.9,
+     "score": 1.0
+    },
+    {
+     "word": "'une",
+     "start": 7.9,
+     "end": 7.96,
+     "score": 1.0
+    },
+    {
+     "word": "tranchée",
+     "start": 7.96,
+     "end": 8.32,
+     "score": 0.999
+    },
+    {
+     "word": "qui",
+     "start": 8.32,
+     "end": 8.46,
+     "score": 1.0
+    },
+    {
+     "word": "s",
+     "start": 8.46,
+     "end": 8.6,
+     "score": 1.0
+    },
+    {
+     "word": "'effondre",
+     "start": 8.6,
+     "end": 8.94,
+     "score": 0.937
+    },
+    {
+     "word": "pour",
+     "start": 8.94,
+     "end": 9.52,
+     "score": 0.729
+    },
+    {
+     "word": "que",
+     "start": 9.52,
+     "end": 9.64,
+     "score": 1.0
+    },
+    {
+     "word": "l",
+     "start": 9.64,
+     "end": 9.72,
+     "score": 0.994
+    },
+    {
+     "word": "'ennemi",
+     "start": 9.72,
+     "end": 9.92,
+     "score": 0.998
+    },
+    {
+     "word": "redevienne",
+     "start": 9.92,
+     "end": 10.3,
+     "score": 1.0
+    },
+    {
+     "word": "un",
+     "start": 10.3,
+     "end": 10.42,
+     "score": 0.999
+    },
+    {
+     "word": "homme.",
+     "start": 10.42,
+     "end": 10.64,
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "start": 11.3,
+   "end": 16.64,
+   "text": "Alors à l'approche de Noël, pensons à eux, à tous ceux qui aujourd'hui encore passent Noël sous les bombes,",
+   "words": [
+    {
+     "word": "Alors",
+     "start": 11.3,
+     "end": 11.7,
+     "score": 1.0
+    },
+    {
+     "word": "à",
+     "start": 11.7,
+     "end": 11.86,
+     "score": 0.992
+    },
+    {
+     "word": "l",
+     "start": 11.86,
+     "end": 11.86,
+     "score": 0.982
+    },
+    {
+     "word": "'approche",
+     "start": 11.86,
+     "end": 12.1,
+     "score": 1.0
+    },
+    {
+     "word": "de",
+     "start": 12.1,
+     "end": 12.2,
+     "score": 1.0
+    },
+    {
+     "word": "Noël,",
+     "start": 12.2,
+     "end": 12.42,
+     "score": 0.999
+    },
+    {
+     "word": "pensons",
+     "start": 12.62,
+     "end": 13.44,
+     "score": 0.999
+    },
+    {
+     "word": "à",
+     "start": 13.44,
+     "end": 13.56,
+     "score": 1.0
+    },
+    {
+     "word": "eux,",
+     "start": 13.56,
+     "end": 13.72,
+     "score": 1.0
+    },
+    {
+     "word": "à",
+     "start": 14.0,
+     "end": 14.52,
+     "score": 1.0
+    },
+    {
+     "word": "tous",
+     "start": 14.52,
+     "end": 14.68,
+     "score": 1.0
+    },
+    {
+     "word": "ceux",
+     "start": 14.68,
+     "end": 14.86,
+     "score": 1.0
+    },
+    {
+     "word": "qui",
+     "start": 14.86,
+     "end": 14.98,
+     "score": 1.0
+    },
+    {
+     "word": "aujourd",
+     "start": 14.98,
+     "end": 15.16,
+     "score": 0.993
+    },
+    {
+     "word": "'hui",
+     "start": 15.16,
+     "end": 15.34,
+     "score": 1.0
+    },
+    {
+     "word": "encore",
+     "start": 15.34,
+     "end": 15.62,
+     "score": 1.0
+    },
+    {
+     "word": "passent",
+     "start": 15.62,
+     "end": 15.92,
+     "score": 0.999
+    },
+    {
+     "word": "Noël",
+     "start": 15.92,
+     "end": 16.12,
+     "score": 1.0
+    },
+    {
+     "word": "sous",
+     "start": 16.12,
+     "end": 16.24,
+     "score": 1.0
+    },
+    {
+     "word": "les",
+     "start": 16.24,
+     "end": 16.34,
+     "score": 1.0
+    },
+    {
+     "word": "bombes,",
+     "start": 16.34,
+     "end": 16.64,
+     "score": 0.999
+    }
+   ]
+  },
+  {
+   "start": 16.78,
+   "end": 22.94,
+   "text": "et faisons le même vœu que les poilus de 1914, que les armes se taisent pour Noël, et qu'elles ne reprennent jamais.",
+   "words": [
+    {
+     "word": "et",
+     "start": 16.78,
+     "end": 17.34,
+     "score": 1.0
+    },
+    {
+     "word": "faisons",
+     "start": 17.34,
+     "end": 17.6,
+     "score": 1.0
+    },
+    {
+     "word": "le",
+     "start": 17.6,
+     "end": 17.72,
+     "score": 1.0
+    },
+    {
+     "word": "même",
+     "start": 17.72,
+     "end": 17.9,
+     "score": 1.0
+    },
+    {
+     "word": "vœu",
+     "start": 17.9,
+     "end": 18.06,
+     "score": 0.974
+    },
+    {
+     "word": "que",
+     "start": 18.06,
+     "end": 18.2,
+     "score": 1.0
+    },
+    {
+     "word": "les",
+     "start": 18.2,
+     "end": 18.3,
+     "score": 1.0
+    },
+    {
+     "word": "poilus",
+     "start": 18.3,
+     "end": 18.58,
+     "score": 0.975
+    },
+    {
+     "word": "de",
+     "start": 18.58,
+     "end": 18.72,
+     "score": 1.0
+    },
+    {
+     "word": "1914,",
+     "start": 18.72,
+     "end": 19.3,
+     "score": 0.999
+    },
+    {
+     "word": "que",
+     "start": 19.74,
+     "end": 20.36,
+     "score": 1.0
+    },
+    {
+     "word": "les",
+     "start": 20.36,
+     "end": 20.52,
+     "score": 1.0
+    },
+    {
+     "word": "armes",
+     "start": 20.52,
+     "end": 20.7,
+     "score": 0.999
+    },
+    {
+     "word": "se",
+     "start": 20.7,
+     "end": 20.9,
+     "score": 1.0
+    },
+    {
+     "word": "taisent",
+     "start": 20.9,
+     "end": 21.1,
+     "score": 0.98
+    },
+    {
+     "word": "pour",
+     "start": 21.1,
+     "end": 21.24,
+     "score": 1.0
+    },
+    {
+     "word": "Noël,",
+     "start": 21.24,
+     "end": 21.52,
+     "score": 1.0
+    },
+    {
+     "word": "et",
+     "start": 21.68,
+     "end": 22.04,
+     "score": 1.0
+    },
+    {
+     "word": "qu",
+     "start": 22.04,
+     "end": 22.14,
+     "score": 1.0
+    },
+    {
+     "word": "'elles",
+     "start": 22.14,
+     "end": 22.2,
+     "score": 0.999
+    },
+    {
+     "word": "ne",
+     "start": 22.2,
+     "end": 22.3,
+     "score": 1.0
+    },
+    {
+     "word": "reprennent",
+     "start": 22.3,
+     "end": 22.66,
+     "score": 1.0
+    },
+    {
+     "word": "jamais.",
+     "start": 22.66,
+     "end": 22.94,
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "start": 24.1,
+   "end": 25.14,
+   "text": "Joyeux Noël !",
+   "words": [
+    {
+     "word": "Joyeux",
+     "start": 24.1,
+     "end": 24.5,
+     "score": 0.998
+    },
+    {
+     "word": "Noël",
+     "start": 24.5,
+     "end": 24.76,
+     "score": 1.0
+    },
+    {
+     "word": "!",
+     "start": 24.76,
+     "end": 25.14,
+     "score": 0.681
+    }
+   ]
+  },
+  {
+   "start": 25.14,
+   "end": 29.74,
+   "text": "Pour découvrir d'autres héros oubliés de notre histoire et d'autres récits de bravoure, abonnez-vous.",
+   "words": [
+    {
+     "word": "Pour",
+     "start": 25.14,
+     "end": 25.8,
+     "score": 0.997
+    },
+    {
+     "word": "découvrir",
+     "start": 25.8,
+     "end": 26.2,
+     "score": 0.999
+    },
+    {
+     "word": "d",
+     "start": 26.2,
+     "end": 26.4,
+     "score": 1.0
+    },
+    {
+     "word": "'autres",
+     "start": 26.4,
+     "end": 26.52,
+     "score": 1.0
+    },
+    {
+     "word": "héros",
+     "start": 26.52,
+     "end": 26.76,
+     "score": 0.996
+    },
+    {
+     "word": "oubliés",
+     "start": 26.76,
+     "end": 27.12,
+     "score": 0.999
+    },
+    {
+     "word": "de",
+     "start": 27.12,
+     "end": 27.22,
+     "score": 1.0
+    },
+    {
+     "word": "notre",
+     "start": 27.22,
+     "end": 27.4,
+     "score": 0.999
+    },
+    {
+     "word": "histoire",
+     "start": 27.4,
+     "end": 27.7,
+     "score": 0.999
+    },
+    {
+     "word": "et",
+     "start": 27.7,
+     "end": 27.84,
+     "score": 0.992
+    },
+    {
+     "word": "d",
+     "start": 27.84,
+     "end": 27.94,
+     "score": 1.0
+    },
+    {
+     "word": "'autres",
+     "start": 27.94,
+     "end": 28.08,
+     "score": 1.0
+    },
+    {
+     "word": "récits",
+     "start": 28.08,
+     "end": 28.36,
+     "score": 0.999
+    },
+    {
+     "word": "de",
+     "start": 28.36,
+     "end": 28.44,
+     "score": 0.999
+    },
+    {
+     "word": "bravoure,",
+     "start": 28.44,
+     "end": 28.8,
+     "score": 0.983
+    },
+    {
+     "word": "abonnez",
+     "start": 29.14,
+     "end": 29.62,
+     "score": 0.999
+    },
+    {
+     "word": "-vous.",
+     "start": 29.62,
+     "end": 29.74,
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "start": 30.0,
+   "end": 30.24,
+   "text": "Merci d'avoir regardé cette vidéo !",
+   "words": [
+    {
+     "word": "Merci",
+     "start": 30.0,
+     "end": 30.24,
+     "score": 0.225
+    },
+    {
+     "word": "d",
+     "start": 30.24,
+     "end": 30.24,
+     "score": 0.059
+    },
+    {
+     "word": "'avoir",
+     "start": 30.24,
+     "end": 30.24,
+     "score": 0.988
+    },
+    {
+     "word": "regardé",
+     "start": 30.24,
+     "end": 30.24,
+     "score": 0.994
+    },
+    {
+     "word": "cette",
+     "start": 30.24,
+     "end": 30.24,
+     "score": 0.975
+    },
+    {
+     "word": "vidéo",
+     "start": 30.24,
+     "end": 30.24,
+     "score": 0.992
+    },
+    {
+     "word": "!",
+     "start": 30.24,
+     "end": 30.24,
+     "score": 0.977
+    }
+   ]
+  }
+ ],
+ "word_segments": [
+  {
+   "word": "Ce",
+   "start": 0.0,
+   "end": 0.78,
+   "score": 0.962
+  },
+  {
+   "word": "que",
+   "start": 0.78,
+   "end": 0.92,
+   "score": 0.998
+  },
+  {
+   "word": "ces",
+   "start": 0.92,
+   "end": 1.06,
+   "score": 0.996
+  },
+  {
+   "word": "hommes",
+   "start": 1.06,
+   "end": 1.24,
+   "score": 0.998
+  },
+  {
+   "word": "ont",
+   "start": 1.24,
+   "end": 1.34,
+   "score": 0.999
+  },
+  {
+   "word": "montré,",
+   "start": 1.34,
+   "end": 1.7,
+   "score": 0.999
+  },
+  {
+   "word": "c",
+   "start": 1.96,
+   "end": 2.44,
+   "score": 0.999
+  },
+  {
+   "word": "'est",
+   "start": 2.44,
+   "end": 2.48,
+   "score": 1.0
+  },
+  {
+   "word": "que",
+   "start": 2.48,
+   "end": 2.6,
+   "score": 0.973
+  },
+  {
+   "word": "même",
+   "start": 2.6,
+   "end": 2.74,
+   "score": 0.999
+  },
+  {
+   "word": "au",
+   "start": 2.74,
+   "end": 2.86,
+   "score": 0.999
+  },
+  {
+   "word": "fond",
+   "start": 2.86,
+   "end": 3.0,
+   "score": 0.999
+  },
+  {
+   "word": "de",
+   "start": 3.0,
+   "end": 3.12,
+   "score": 0.999
+  },
+  {
+   "word": "la",
+   "start": 3.12,
+   "end": 3.24,
+   "score": 0.998
+  },
+  {
+   "word": "pire",
+   "start": 3.24,
+   "end": 3.58,
+   "score": 0.995
+  },
+  {
+   "word": "des",
+   "start": 3.58,
+   "end": 3.72,
+   "score": 0.999
+  },
+  {
+   "word": "guerres,",
+   "start": 3.72,
+   "end": 4.1,
+   "score": 0.999
+  },
+  {
+   "word": "la",
+   "start": 4.46,
+   "end": 4.7,
+   "score": 0.996
+  },
+  {
+   "word": "derre",
+   "start": 4.7,
+   "end": 4.98,
+   "score": 0.594
+  },
+  {
+   "word": "des",
+   "start": 4.98,
+   "end": 5.1,
+   "score": 0.98
+  },
+  {
+   "word": "derres,",
+   "start": 5.1,
+   "end": 5.46,
+   "score": 0.937
+  },
+  {
+   "word": "il",
+   "start": 5.74,
+   "end": 6.12,
+   "score": 0.999
+  },
+  {
+   "word": "suffit",
+   "start": 6.12,
+   "end": 6.42,
+   "score": 1.0
+  },
+  {
+   "word": "d",
+   "start": 6.42,
+   "end": 6.5,
+   "score": 1.0
+  },
+  {
+   "word": "'un",
+   "start": 6.5,
+   "end": 6.6,
+   "score": 1.0
+  },
+  {
+   "word": "champ,",
+   "start": 6.6,
+   "end": 6.76,
+   "score": 0.981
+  },
+  {
+   "word": "d",
+   "start": 7.04,
+   "end": 7.36,
+   "score": 1.0
+  },
+  {
+   "word": "'un",
+   "start": 7.36,
+   "end": 7.44,
+   "score": 1.0
+  },
+  {
+   "word": "sapin",
+   "start": 7.44,
+   "end": 7.74,
+   "score": 1.0
+  },
+  {
+   "word": "ou",
+   "start": 7.74,
+   "end": 7.82,
+   "score": 0.998
+  },
+  {
+   "word": "d",
+   "start": 7.82,
+   "end": 7.9,
+   "score": 1.0
+  },
+  {
+   "word": "'une",
+   "start": 7.9,
+   "end": 7.96,
+   "score": 1.0
+  },
+  {
+   "word": "tranchée",
+   "start": 7.96,
+   "end": 8.32,
+   "score": 0.999
+  },
+  {
+   "word": "qui",
+   "start": 8.32,
+   "end": 8.46,
+   "score": 1.0
+  },
+  {
+   "word": "s",
+   "start": 8.46,
+   "end": 8.6,
+   "score": 1.0
+  },
+  {
+   "word": "'effondre",
+   "start": 8.6,
+   "end": 8.94,
+   "score": 0.937
+  },
+  {
+   "word": "pour",
+   "start": 8.94,
+   "end": 9.52,
+   "score": 0.729
+  },
+  {
+   "word": "que",
+   "start": 9.52,
+   "end": 9.64,
+   "score": 1.0
+  },
+  {
+   "word": "l",
+   "start": 9.64,
+   "end": 9.72,
+   "score": 0.994
+  },
+  {
+   "word": "'ennemi",
+   "start": 9.72,
+   "end": 9.92,
+   "score": 0.998
+  },
+  {
+   "word": "redevienne",
+   "start": 9.92,
+   "end": 10.3,
+   "score": 1.0
+  },
+  {
+   "word": "un",
+   "start": 10.3,
+   "end": 10.42,
+   "score": 0.999
+  },
+  {
+   "word": "homme.",
+   "start": 10.42,
+   "end": 10.64,
+   "score": 1.0
+  },
+  {
+   "word": "Alors",
+   "start": 11.3,
+   "end": 11.7,
+   "score": 1.0
+  },
+  {
+   "word": "à",
+   "start": 11.7,
+   "end": 11.86,
+   "score": 0.992
+  },
+  {
+   "word": "l",
+   "start": 11.86,
+   "end": 11.86,
+   "score": 0.982
+  },
+  {
+   "word": "'approche",
+   "start": 11.86,
+   "end": 12.1,
+   "score": 1.0
+  },
+  {
+   "word": "de",
+   "start": 12.1,
+   "end": 12.2,
+   "score": 1.0
+  },
+  {
+   "word": "Noël,",
+   "start": 12.2,
+   "end": 12.42,
+   "score": 0.999
+  },
+  {
+   "word": "pensons",
+   "start": 12.62,
+   "end": 13.44,
+   "score": 0.999
+  },
+  {
+   "word": "à",
+   "start": 13.44,
+   "end": 13.56,
+   "score": 1.0
+  },
+  {
+   "word": "eux,",
+   "start": 13.56,
+   "end": 13.72,
+   "score": 1.0
+  },
+  {
+   "word": "à",
+   "start": 14.0,
+   "end": 14.52,
+   "score": 1.0
+  },
+  {
+   "word": "tous",
+   "start": 14.52,
+   "end": 14.68,
+   "score": 1.0
+  },
+  {
+   "word": "ceux",
+   "start": 14.68,
+   "end": 14.86,
+   "score": 1.0
+  },
+  {
+   "word": "qui",
+   "start": 14.86,
+   "end": 14.98,
+   "score": 1.0
+  },
+  {
+   "word": "aujourd",
+   "start": 14.98,
+   "end": 15.16,
+   "score": 0.993
+  },
+  {
+   "word": "'hui",
+   "start": 15.16,
+   "end": 15.34,
+   "score": 1.0
+  },
+  {
+   "word": "encore",
+   "start": 15.34,
+   "end": 15.62,
+   "score": 1.0
+  },
+  {
+   "word": "passent",
+   "start": 15.62,
+   "end": 15.92,
+   "score": 0.999
+  },
+  {
+   "word": "Noël",
+   "start": 15.92,
+   "end": 16.12,
+   "score": 1.0
+  },
+  {
+   "word": "sous",
+   "start": 16.12,
+   "end": 16.24,
+   "score": 1.0
+  },
+  {
+   "word": "les",
+   "start": 16.24,
+   "end": 16.34,
+   "score": 1.0
+  },
+  {
+   "word": "bombes,",
+   "start": 16.34,
+   "end": 16.64,
+   "score": 0.999
+  },
+  {
+   "word": "et",
+   "start": 16.78,
+   "end": 17.34,
+   "score": 1.0
+  },
+  {
+   "word": "faisons",
+   "start": 17.34,
+   "end": 17.6,
+   "score": 1.0
+  },
+  {
+   "word": "le",
+   "start": 17.6,
+   "end": 17.72,
+   "score": 1.0
+  },
+  {
+   "word": "même",
+   "start": 17.72,
+   "end": 17.9,
+   "score": 1.0
+  },
+  {
+   "word": "vœu",
+   "start": 17.9,
+   "end": 18.06,
+   "score": 0.974
+  },
+  {
+   "word": "que",
+   "start": 18.06,
+   "end": 18.2,
+   "score": 1.0
+  },
+  {
+   "word": "les",
+   "start": 18.2,
+   "end": 18.3,
+   "score": 1.0
+  },
+  {
+   "word": "poilus",
+   "start": 18.3,
+   "end": 18.58,
+   "score": 0.975
+  },
+  {
+   "word": "de",
+   "start": 18.58,
+   "end": 18.72,
+   "score": 1.0
+  },
+  {
+   "word": "1914,",
+   "start": 18.72,
+   "end": 19.3,
+   "score": 0.999
+  },
+  {
+   "word": "que",
+   "start": 19.74,
+   "end": 20.36,
+   "score": 1.0
+  },
+  {
+   "word": "les",
+   "start": 20.36,
+   "end": 20.52,
+   "score": 1.0
+  },
+  {
+   "word": "armes",
+   "start": 20.52,
+   "end": 20.7,
+   "score": 0.999
+  },
+  {
+   "word": "se",
+   "start": 20.7,
+   "end": 20.9,
+   "score": 1.0
+  },
+  {
+   "word": "taisent",
+   "start": 20.9,
+   "end": 21.1,
+   "score": 0.98
+  },
+  {
+   "word": "pour",
+   "start": 21.1,
+   "end": 21.24,
+   "score": 1.0
+  },
+  {
+   "word": "Noël,",
+   "start": 21.24,
+   "end": 21.52,
+   "score": 1.0
+  },
+  {
+   "word": "et",
+   "start": 21.68,
+   "end": 22.04,
+   "score": 1.0
+  },
+  {
+   "word": "qu",
+   "start": 22.04,
+   "end": 22.14,
+   "score": 1.0
+  },
+  {
+   "word": "'elles",
+   "start": 22.14,
+   "end": 22.2,
+   "score": 0.999
+  },
+  {
+   "word": "ne",
+   "start": 22.2,
+   "end": 22.3,
+   "score": 1.0
+  },
+  {
+   "word": "reprennent",
+   "start": 22.3,
+   "end": 22.66,
+   "score": 1.0
+  },
+  {
+   "word": "jamais.",
+   "start": 22.66,
+   "end": 22.94,
+   "score": 1.0
+  },
+  {
+   "word": "Joyeux",
+   "start": 24.1,
+   "end": 24.5,
+   "score": 0.998
+  },
+  {
+   "word": "Noël",
+   "start": 24.5,
+   "end": 24.76,
+   "score": 1.0
+  },
+  {
+   "word": "!",
+   "start": 24.76,
+   "end": 25.14,
+   "score": 0.681
+  },
+  {
+   "word": "Pour",
+   "start": 25.14,
+   "end": 25.8,
+   "score": 0.997
+  },
+  {
+   "word": "découvrir",
+   "start": 25.8,
+   "end": 26.2,
+   "score": 0.999
+  },
+  {
+   "word": "d",
+   "start": 26.2,
+   "end": 26.4,
+   "score": 1.0
+  },
+  {
+   "word": "'autres",
+   "start": 26.4,
+   "end": 26.52,
+   "score": 1.0
+  },
+  {
+   "word": "héros",
+   "start": 26.52,
+   "end": 26.76,
+   "score": 0.996
+  },
+  {
+   "word": "oubliés",
+   "start": 26.76,
+   "end": 27.12,
+   "score": 0.999
+  },
+  {
+   "word": "de",
+   "start": 27.12,
+   "end": 27.22,
+   "score": 1.0
+  },
+  {
+   "word": "notre",
+   "start": 27.22,
+   "end": 27.4,
+   "score": 0.999
+  },
+  {
+   "word": "histoire",
+   "start": 27.4,
+   "end": 27.7,
+   "score": 0.999
+  },
+  {
+   "word": "et",
+   "start": 27.7,
+   "end": 27.84,
+   "score": 0.992
+  },
+  {
+   "word": "d",
+   "start": 27.84,
+   "end": 27.94,
+   "score": 1.0
+  },
+  {
+   "word": "'autres",
+   "start": 27.94,
+   "end": 28.08,
+   "score": 1.0
+  },
+  {
+   "word": "récits",
+   "start": 28.08,
+   "end": 28.36,
+   "score": 0.999
+  },
+  {
+   "word": "de",
+   "start": 28.36,
+   "end": 28.44,
+   "score": 0.999
+  },
+  {
+   "word": "bravoure,",
+   "start": 28.44,
+   "end": 28.8,
+   "score": 0.983
+  },
+  {
+   "word": "abonnez",
+   "start": 29.14,
+   "end": 29.62,
+   "score": 0.999
+  },
+  {
+   "word": "-vous.",
+   "start": 29.62,
+   "end": 29.74,
+   "score": 1.0
+  },
+  {
+   "word": "Merci",
+   "start": 30.0,
+   "end": 30.24,
+   "score": 0.225
+  },
+  {
+   "word": "d",
+   "start": 30.24,
+   "end": 30.24,
+   "score": 0.059
+  },
+  {
+   "word": "'avoir",
+   "start": 30.24,
+   "end": 30.24,
+   "score": 0.988
+  },
+  {
+   "word": "regardé",
+   "start": 30.24,
+   "end": 30.24,
+   "score": 0.994
+  },
+  {
+   "word": "cette",
+   "start": 30.24,
+   "end": 30.24,
+   "score": 0.975
+  },
+  {
+   "word": "vidéo",
+   "start": 30.24,
+   "end": 30.24,
+   "score": 0.992
+  },
+  {
+   "word": "!",
+   "start": 30.24,
+   "end": 30.24,
+   "score": 0.977
+  }
+ ]
+}

@@ -1,0 +1,670 @@
+{
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 5.2,
+   "text": "En août 1914, la guerre éclate. Les âmes partent en pensant être rentrées pour Noël,",
+   "words": [
+    {
+     "word": "En",
+     "start": 0.0,
+     "end": 0.72,
+     "score": 0.939
+    },
+    {
+     "word": "août",
+     "start": 0.72,
+     "end": 0.9,
+     "score": 0.997
+    },
+    {
+     "word": "1914,",
+     "start": 0.9,
+     "end": 1.28,
+     "score": 0.998
+    },
+    {
+     "word": "la",
+     "start": 1.92,
+     "end": 2.0,
+     "score": 1.0
+    },
+    {
+     "word": "guerre",
+     "start": 2.0,
+     "end": 2.18,
+     "score": 0.999
+    },
+    {
+     "word": "éclate.",
+     "start": 2.18,
+     "end": 2.58,
+     "score": 1.0
+    },
+    {
+     "word": "Les",
+     "start": 2.76,
+     "end": 3.24,
+     "score": 1.0
+    },
+    {
+     "word": "âmes",
+     "start": 3.24,
+     "end": 3.48,
+     "score": 0.708
+    },
+    {
+     "word": "partent",
+     "start": 3.48,
+     "end": 3.8,
+     "score": 1.0
+    },
+    {
+     "word": "en",
+     "start": 3.8,
+     "end": 3.98,
+     "score": 0.945
+    },
+    {
+     "word": "pensant",
+     "start": 3.98,
+     "end": 4.24,
+     "score": 1.0
+    },
+    {
+     "word": "être",
+     "start": 4.24,
+     "end": 4.38,
+     "score": 0.999
+    },
+    {
+     "word": "rentrées",
+     "start": 4.38,
+     "end": 4.76,
+     "score": 0.957
+    },
+    {
+     "word": "pour",
+     "start": 4.76,
+     "end": 4.9,
+     "score": 1.0
+    },
+    {
+     "word": "Noël,",
+     "start": 4.9,
+     "end": 5.2,
+     "score": 0.999
+    }
+   ]
+  },
+  {
+   "start": 5.32,
+   "end": 8.94,
+   "text": "mais le 22 août, la France perd 27 000 soldats en une seule journée.",
+   "words": [
+    {
+     "word": "mais",
+     "start": 5.32,
+     "end": 5.88,
+     "score": 1.0
+    },
+    {
+     "word": "le",
+     "start": 5.88,
+     "end": 6.0,
+     "score": 1.0
+    },
+    {
+     "word": "22",
+     "start": 6.0,
+     "end": 6.22,
+     "score": 0.999
+    },
+    {
+     "word": "août,",
+     "start": 6.22,
+     "end": 6.54,
+     "score": 0.999
+    },
+    {
+     "word": "la",
+     "start": 6.82,
+     "end": 6.88,
+     "score": 1.0
+    },
+    {
+     "word": "France",
+     "start": 6.88,
+     "end": 7.12,
+     "score": 1.0
+    },
+    {
+     "word": "perd",
+     "start": 7.12,
+     "end": 7.36,
+     "score": 0.999
+    },
+    {
+     "word": "27",
+     "start": 7.36,
+     "end": 7.68,
+     "score": 0.999
+    },
+    {
+     "word": "000",
+     "start": 7.68,
+     "end": 7.9,
+     "score": 0.954
+    },
+    {
+     "word": "soldats",
+     "start": 7.9,
+     "end": 8.26,
+     "score": 1.0
+    },
+    {
+     "word": "en",
+     "start": 8.26,
+     "end": 8.36,
+     "score": 1.0
+    },
+    {
+     "word": "une",
+     "start": 8.36,
+     "end": 8.5,
+     "score": 1.0
+    },
+    {
+     "word": "seule",
+     "start": 8.5,
+     "end": 8.66,
+     "score": 0.999
+    },
+    {
+     "word": "journée.",
+     "start": 8.66,
+     "end": 8.94,
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "start": 9.38,
+   "end": 11.36,
+   "text": "C'est le jour le plus sanglant de son histoire.",
+   "words": [
+    {
+     "word": "C",
+     "start": 9.38,
+     "end": 9.86,
+     "score": 1.0
+    },
+    {
+     "word": "'est",
+     "start": 9.86,
+     "end": 9.92,
+     "score": 1.0
+    },
+    {
+     "word": "le",
+     "start": 9.92,
+     "end": 10.0,
+     "score": 1.0
+    },
+    {
+     "word": "jour",
+     "start": 10.0,
+     "end": 10.12,
+     "score": 1.0
+    },
+    {
+     "word": "le",
+     "start": 10.12,
+     "end": 10.24,
+     "score": 1.0
+    },
+    {
+     "word": "plus",
+     "start": 10.24,
+     "end": 10.4,
+     "score": 1.0
+    },
+    {
+     "word": "sanglant",
+     "start": 10.4,
+     "end": 10.74,
+     "score": 0.813
+    },
+    {
+     "word": "de",
+     "start": 10.74,
+     "end": 10.86,
+     "score": 1.0
+    },
+    {
+     "word": "son",
+     "start": 10.86,
+     "end": 11.0,
+     "score": 1.0
+    },
+    {
+     "word": "histoire.",
+     "start": 11.0,
+     "end": 11.36,
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "start": 11.74,
+   "end": 15.36,
+   "text": "En septembre, la bataille de la Marne arrête les Allemands aux portes de Paris.",
+   "words": [
+    {
+     "word": "En",
+     "start": 11.74,
+     "end": 12.18,
+     "score": 1.0
+    },
+    {
+     "word": "septembre,",
+     "start": 12.18,
+     "end": 12.64,
+     "score": 1.0
+    },
+    {
+     "word": "la",
+     "start": 12.98,
+     "end": 13.06,
+     "score": 1.0
+    },
+    {
+     "word": "bataille",
+     "start": 13.06,
+     "end": 13.3,
+     "score": 0.999
+    },
+    {
+     "word": "de",
+     "start": 13.3,
+     "end": 13.4,
+     "score": 1.0
+    },
+    {
+     "word": "la",
+     "start": 13.4,
+     "end": 13.52,
+     "score": 0.985
+    },
+    {
+     "word": "Marne",
+     "start": 13.52,
+     "end": 13.8,
+     "score": 0.952
+    },
+    {
+     "word": "arrête",
+     "start": 13.8,
+     "end": 14.2,
+     "score": 0.999
+    },
+    {
+     "word": "les",
+     "start": 14.2,
+     "end": 14.36,
+     "score": 1.0
+    },
+    {
+     "word": "Allemands",
+     "start": 14.36,
+     "end": 14.64,
+     "score": 0.96
+    },
+    {
+     "word": "aux",
+     "start": 14.64,
+     "end": 14.8,
+     "score": 0.99
+    },
+    {
+     "word": "portes",
+     "start": 14.8,
+     "end": 15.04,
+     "score": 0.999
+    },
+    {
+     "word": "de",
+     "start": 15.04,
+     "end": 15.14,
+     "score": 1.0
+    },
+    {
+     "word": "Paris.",
+     "start": 15.14,
+     "end": 15.36,
+     "score": 1.0
+    }
+   ]
+  }
+ ],
+ "word_segments": [
+  {
+   "word": "En",
+   "start": 0.0,
+   "end": 0.72,
+   "score": 0.939
+  },
+  {
+   "word": "août",
+   "start": 0.72,
+   "end": 0.9,
+   "score": 0.997
+  },
+  {
+   "word": "1914,",
+   "start": 0.9,
+   "end": 1.28,
+   "score": 0.998
+  },
+  {
+   "word": "la",
+   "start": 1.92,
+   "end": 2.0,
+   "score": 1.0
+  },
+  {
+   "word": "guerre",
+   "start": 2.0,
+   "end": 2.18,
+   "score": 0.999
+  },
+  {
+   "word": "éclate.",
+   "start": 2.18,
+   "end": 2.58,
+   "score": 1.0
+  },
+  {
+   "word": "Les",
+   "start": 2.76,
+   "end": 3.24,
+   "score": 1.0
+  },
+  {
+   "word": "âmes",
+   "start": 3.24,
+   "end": 3.48,
+   "score": 0.708
+  },
+  {
+   "word": "partent",
+   "start": 3.48,
+   "end": 3.8,
+   "score": 1.0
+  },
+  {
+   "word": "en",
+   "start": 3.8,
+   "end": 3.98,
+   "score": 0.945
+  },
+  {
+   "word": "pensant",
+   "start": 3.98,
+   "end": 4.24,
+   "score": 1.0
+  },
+  {
+   "word": "être",
+   "start": 4.24,
+   "end": 4.38,
+   "score": 0.999
+  },
+  {
+   "word": "rentrées",
+   "start": 4.38,
+   "end": 4.76,
+   "score": 0.957
+  },
+  {
+   "word": "pour",
+   "start": 4.76,
+   "end": 4.9,
+   "score": 1.0
+  },
+  {
+   "word": "Noël,",
+   "start": 4.9,
+   "end": 5.2,
+   "score": 0.999
+  },
+  {
+   "word": "mais",
+   "start": 5.32,
+   "end": 5.88,
+   "score": 1.0
+  },
+  {
+   "word": "le",
+   "start": 5.88,
+   "end": 6.0,
+   "score": 1.0
+  },
+  {
+   "word": "22",
+   "start": 6.0,
+   "end": 6.22,
+   "score": 0.999
+  },
+  {
+   "word": "août,",
+   "start": 6.22,
+   "end": 6.54,
+   "score": 0.999
+  },
+  {
+   "word": "la",
+   "start": 6.82,
+   "end": 6.88,
+   "score": 1.0
+  },
+  {
+   "word": "France",
+   "start": 6.88,
+   "end": 7.12,
+   "score": 1.0
+  },
+  {
+   "word": "perd",
+   "start": 7.12,
+   "end": 7.36,
+   "score": 0.999
+  },
+  {
+   "word": "27",
+   "start": 7.36,
+   "end": 7.68,
+   "score": 0.999
+  },
+  {
+   "word": "000",
+   "start": 7.68,
+   "end": 7.9,
+   "score": 0.954
+  },
+  {
+   "word": "soldats",
+   "start": 7.9,
+   "end": 8.26,
+   "score": 1.0
+  },
+  {
+   "word": "en",
+   "start": 8.26,
+   "end": 8.36,
+   "score": 1.0
+  },
+  {
+   "word": "une",
+   "start": 8.36,
+   "end": 8.5,
+   "score": 1.0
+  },
+  {
+   "word": "seule",
+   "start": 8.5,
+   "end": 8.66,
+   "score": 0.999
+  },
+  {
+   "word": "journée.",
+   "start": 8.66,
+   "end": 8.94,
+   "score": 1.0
+  },
+  {
+   "word": "C",
+   "start": 9.38,
+   "end": 9.86,
+   "score": 1.0
+  },
+  {
+   "word": "'est",
+   "start": 9.86,
+   "end": 9.92,
+   "score": 1.0
+  },
+  {
+   "word": "le",
+   "start": 9.92,
+   "end": 10.0,
+   "score": 1.0
+  },
+  {
+   "word": "jour",
+   "start": 10.0,
+   "end": 10.12,
+   "score": 1.0
+  },
+  {
+   "word": "le",
+   "start": 10.12,
+   "end": 10.24,
+   "score": 1.0
+  },
+  {
+   "word": "plus",
+   "start": 10.24,
+   "end": 10.4,
+   "score": 1.0
+  },
+  {
+   "word": "sanglant",
+   "start": 10.4,
+   "end": 10.74,
+   "score": 0.813
+  },
+  {
+   "word": "de",
+   "start": 10.74,
+   "end": 10.86,
+   "score": 1.0
+  },
+  {
+   "word": "son",
+   "start": 10.86,
+   "end": 11.0,
+   "score": 1.0
+  },
+  {
+   "word": "histoire.",
+   "start": 11.0,
+   "end": 11.36,
+   "score": 1.0
+  },
+  {
+   "word": "En",
+   "start": 11.74,
+   "end": 12.18,
+   "score": 1.0
+  },
+  {
+   "word": "septembre,",
+   "start": 12.18,
+   "end": 12.64,
+   "score": 1.0
+  },
+  {
+   "word": "la",
+   "start": 12.98,
+   "end": 13.06,
+   "score": 1.0
+  },
+  {
+   "word": "bataille",
+   "start": 13.06,
+   "end": 13.3,
+   "score": 0.999
+  },
+  {
+   "word": "de",
+   "start": 13.3,
+   "end": 13.4,
+   "score": 1.0
+  },
+  {
+   "word": "la",
+   "start": 13.4,
+   "end": 13.52,
+   "score": 0.985
+  },
+  {
+   "word": "Marne",
+   "start": 13.52,
+   "end": 13.8,
+   "score": 0.952
+  },
+  {
+   "word": "arrête",
+   "start": 13.8,
+   "end": 14.2,
+   "score": 0.999
+  },
+  {
+   "word": "les",
+   "start": 14.2,
+   "end": 14.36,
+   "score": 1.0
+  },
+  {
+   "word": "Allemands",
+   "start": 14.36,
+   "end": 14.64,
+   "score": 0.96
+  },
+  {
+   "word": "aux",
+   "start": 14.64,
+   "end": 14.8,
+   "score": 0.99
+  },
+  {
+   "word": "portes",
+   "start": 14.8,
+   "end": 15.04,
+   "score": 0.999
+  },
+  {
+   "word": "de",
+   "start": 15.04,
+   "end": 15.14,
+   "score": 1.0
+  },
+  {
+   "word": "Paris.",
+   "start": 15.14,
+   "end": 15.36,
+   "score": 1.0
+  }
+ ]
+}

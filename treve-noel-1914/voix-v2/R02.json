@@ -1,0 +1,1166 @@
+{
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 4.76,
+   "text": "Dans les tranchées allemandes, des petits sapins s'allument un à un et un chant s'élève.",
+   "words": [
+    {
+     "word": "Dans",
+     "start": 0.0,
+     "end": 0.78,
+     "score": 0.965
+    },
+    {
+     "word": "les",
+     "start": 0.78,
+     "end": 0.9,
+     "score": 0.995
+    },
+    {
+     "word": "tranchées",
+     "start": 0.9,
+     "end": 1.22,
+     "score": 0.998
+    },
+    {
+     "word": "allemandes,",
+     "start": 1.22,
+     "end": 1.6,
+     "score": 0.999
+    },
+    {
+     "word": "des",
+     "start": 1.72,
+     "end": 2.08,
+     "score": 0.999
+    },
+    {
+     "word": "petits",
+     "start": 2.08,
+     "end": 2.3,
+     "score": 1.0
+    },
+    {
+     "word": "sapins",
+     "start": 2.3,
+     "end": 2.64,
+     "score": 0.999
+    },
+    {
+     "word": "s",
+     "start": 2.64,
+     "end": 2.82,
+     "score": 1.0
+    },
+    {
+     "word": "'allument",
+     "start": 2.82,
+     "end": 3.06,
+     "score": 0.997
+    },
+    {
+     "word": "un",
+     "start": 3.06,
+     "end": 3.38,
+     "score": 0.69
+    },
+    {
+     "word": "à",
+     "start": 3.38,
+     "end": 3.52,
+     "score": 0.999
+    },
+    {
+     "word": "un",
+     "start": 3.52,
+     "end": 3.74,
+     "score": 1.0
+    },
+    {
+     "word": "et",
+     "start": 3.74,
+     "end": 4.1,
+     "score": 0.714
+    },
+    {
+     "word": "un",
+     "start": 4.1,
+     "end": 4.24,
+     "score": 0.996
+    },
+    {
+     "word": "chant",
+     "start": 4.24,
+     "end": 4.36,
+     "score": 0.715
+    },
+    {
+     "word": "s",
+     "start": 4.36,
+     "end": 4.5,
+     "score": 1.0
+    },
+    {
+     "word": "'élève.",
+     "start": 4.5,
+     "end": 4.76,
+     "score": 0.995
+    }
+   ]
+  },
+  {
+   "start": 5.28,
+   "end": 6.9,
+   "text": "Still en Ascht, douce nuit.",
+   "words": [
+    {
+     "word": "Still",
+     "start": 5.28,
+     "end": 5.56,
+     "score": 0.539
+    },
+    {
+     "word": "en",
+     "start": 5.56,
+     "end": 5.74,
+     "score": 0.26
+    },
+    {
+     "word": "Ascht,",
+     "start": 5.74,
+     "end": 6.0,
+     "score": 0.63
+    },
+    {
+     "word": "douce",
+     "start": 6.34,
+     "end": 6.66,
+     "score": 0.88
+    },
+    {
+     "word": "nuit.",
+     "start": 6.66,
+     "end": 6.9,
+     "score": 0.999
+    }
+   ]
+  },
+  {
+   "start": 7.58,
+   "end": 9.72,
+   "text": "En face, les soldats écoutent, puis répondent.",
+   "words": [
+    {
+     "word": "En",
+     "start": 7.58,
+     "end": 7.9,
+     "score": 0.999
+    },
+    {
+     "word": "face,",
+     "start": 7.9,
+     "end": 8.16,
+     "score": 0.999
+    },
+    {
+     "word": "les",
+     "start": 8.32,
+     "end": 8.4,
+     "score": 1.0
+    },
+    {
+     "word": "soldats",
+     "start": 8.4,
+     "end": 8.68,
+     "score": 1.0
+    },
+    {
+     "word": "écoutent,",
+     "start": 8.68,
+     "end": 9.0,
+     "score": 1.0
+    },
+    {
+     "word": "puis",
+     "start": 9.08,
+     "end": 9.24,
+     "score": 0.999
+    },
+    {
+     "word": "répondent.",
+     "start": 9.24,
+     "end": 9.72,
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "start": 9.92,
+   "end": 13.4,
+   "text": "Et le lendemain, des hommes qui s'entretuaient depuis cinq mois sortent de leurs trous,",
+   "words": [
+    {
+     "word": "Et",
+     "start": 9.92,
+     "end": 10.32,
+     "score": 0.998
+    },
+    {
+     "word": "le",
+     "start": 10.32,
+     "end": 10.42,
+     "score": 1.0
+    },
+    {
+     "word": "lendemain,",
+     "start": 10.42,
+     "end": 10.82,
+     "score": 1.0
+    },
+    {
+     "word": "des",
+     "start": 11.04,
+     "end": 11.18,
+     "score": 1.0
+    },
+    {
+     "word": "hommes",
+     "start": 11.18,
+     "end": 11.36,
+     "score": 1.0
+    },
+    {
+     "word": "qui",
+     "start": 11.36,
+     "end": 11.46,
+     "score": 1.0
+    },
+    {
+     "word": "s",
+     "start": 11.46,
+     "end": 11.6,
+     "score": 0.999
+    },
+    {
+     "word": "'entretuaient",
+     "start": 11.6,
+     "end": 11.98,
+     "score": 0.986
+    },
+    {
+     "word": "depuis",
+     "start": 11.98,
+     "end": 12.16,
+     "score": 1.0
+    },
+    {
+     "word": "cinq",
+     "start": 12.16,
+     "end": 12.4,
+     "score": 0.943
+    },
+    {
+     "word": "mois",
+     "start": 12.4,
+     "end": 12.58,
+     "score": 1.0
+    },
+    {
+     "word": "sortent",
+     "start": 12.58,
+     "end": 12.96,
+     "score": 0.999
+    },
+    {
+     "word": "de",
+     "start": 12.96,
+     "end": 13.06,
+     "score": 1.0
+    },
+    {
+     "word": "leurs",
+     "start": 13.06,
+     "end": 13.2,
+     "score": 0.677
+    },
+    {
+     "word": "trous,",
+     "start": 13.2,
+     "end": 13.4,
+     "score": 0.998
+    }
+   ]
+  },
+  {
+   "start": 13.88,
+   "end": 16.5,
+   "text": "sans armes, et se serrent la main en milieu des cadavres.",
+   "words": [
+    {
+     "word": "sans",
+     "start": 13.88,
+     "end": 14.08,
+     "score": 1.0
+    },
+    {
+     "word": "armes,",
+     "start": 14.08,
+     "end": 14.46,
+     "score": 0.985
+    },
+    {
+     "word": "et",
+     "start": 14.56,
+     "end": 14.92,
+     "score": 1.0
+    },
+    {
+     "word": "se",
+     "start": 14.92,
+     "end": 15.12,
+     "score": 1.0
+    },
+    {
+     "word": "serrent",
+     "start": 15.12,
+     "end": 15.38,
+     "score": 0.993
+    },
+    {
+     "word": "la",
+     "start": 15.38,
+     "end": 15.5,
+     "score": 1.0
+    },
+    {
+     "word": "main",
+     "start": 15.5,
+     "end": 15.64,
+     "score": 1.0
+    },
+    {
+     "word": "en",
+     "start": 15.64,
+     "end": 15.74,
+     "score": 0.609
+    },
+    {
+     "word": "milieu",
+     "start": 15.74,
+     "end": 15.92,
+     "score": 1.0
+    },
+    {
+     "word": "des",
+     "start": 15.92,
+     "end": 16.06,
+     "score": 0.998
+    },
+    {
+     "word": "cadavres.",
+     "start": 16.06,
+     "end": 16.5,
+     "score": 1.0
+    }
+   ]
+  },
+  {
+   "start": 16.8,
+   "end": 18.34,
+   "text": "C'est l'histoire de la trêve de Noël.",
+   "words": [
+    {
+     "word": "C",
+     "start": 16.8,
+     "end": 17.2,
+     "score": 1.0
+    },
+    {
+     "word": "'est",
+     "start": 17.2,
+     "end": 17.24,
+     "score": 1.0
+    },
+    {
+     "word": "l",
+     "start": 17.24,
+     "end": 17.32,
+     "score": 1.0
+    },
+    {
+     "word": "'histoire",
+     "start": 17.32,
+     "end": 17.52,
+     "score": 1.0
+    },
+    {
+     "word": "de",
+     "start": 17.52,
+     "end": 17.64,
+     "score": 1.0
+    },
+    {
+     "word": "la",
+     "start": 17.64,
+     "end": 17.74,
+     "score": 1.0
+    },
+    {
+     "word": "trêve",
+     "start": 17.74,
+     "end": 17.96,
+     "score": 0.992
+    },
+    {
+     "word": "de",
+     "start": 17.96,
+     "end": 18.06,
+     "score": 1.0
+    },
+    {
+     "word": "Noël.",
+     "start": 18.06,
+     "end": 18.34,
+     "score": 0.999
+    }
+   ]
+  },
+  {
+   "start": 18.7,
+   "end": 22.02,
+   "text": "C'est aussi l'histoire d'un tonnelier français qui, un an plus tard, a fait un vœu.",
+   "words": [
+    {
+     "word": "C",
+     "start": 18.7,
+     "end": 19.1,
+     "score": 0.998
+    },
+    {
+     "word": "'est",
+     "start": 19.1,
+     "end": 19.18,
+     "score": 1.0
+    },
+    {
+     "word": "aussi",
+     "start": 19.18,
+     "end": 19.28,
+     "score": 0.998
+    },
+    {
+     "word": "l",
+     "start": 19.28,
+     "end": 19.36,
+     "score": 1.0
+    },
+    {
+     "word": "'histoire",
+     "start": 19.36,
+     "end": 19.58,
+     "score": 1.0
+    },
+    {
+     "word": "d",
+     "start": 19.58,
+     "end": 19.7,
+     "score": 1.0
+    },
+    {
+     "word": "'un",
+     "start": 19.7,
+     "end": 19.76,
+     "score": 1.0
+    },
+    {
+     "word": "tonnelier",
+     "start": 19.76,
+     "end": 20.12,
+     "score": 0.964
+    },
+    {
+     "word": "français",
+     "start": 20.12,
+     "end": 20.46,
+     "score": 0.999
+    },
+    {
+     "word": "qui,",
+     "start": 20.46,
+     "end": 20.8,
+     "score": 0.982
+    },
+    {
+     "word": "un",
+     "start": 20.82,
+     "end": 20.94,
+     "score": 1.0
+    },
+    {
+     "word": "an",
+     "start": 20.94,
+     "end": 21.06,
+     "score": 0.999
+    },
+    {
+     "word": "plus",
+     "start": 21.06,
+     "end": 21.22,
+     "score": 1.0
+    },
+    {
+     "word": "tard,",
+     "start": 21.22,
+     "end": 21.38,
+     "score": 1.0
+    },
+    {
+     "word": "a",
+     "start": 21.44,
+     "end": 21.56,
+     "score": 0.997
+    },
+    {
+     "word": "fait",
+     "start": 21.56,
+     "end": 21.68,
+     "score": 0.999
+    },
+    {
+     "word": "un",
+     "start": 21.68,
+     "end": 21.8,
+     "score": 1.0
+    },
+    {
+     "word": "vœu.",
+     "start": 21.8,
+     "end": 22.02,
+     "score": 0.985
+    }
+   ]
+  },
+  {
+   "start": 22.24,
+   "end": 24.18,
+   "text": "Il a fallu cent ans pour qu'il soit exaucé.",
+   "words": [
+    {
+     "word": "Il",
+     "start": 22.24,
+     "end": 22.6,
+     "score": 0.999
+    },
+    {
+     "word": "a",
+     "start": 22.6,
+     "end": 22.68,
+     "score": 0.999
+    },
+    {
+     "word": "fallu",
+     "start": 22.68,
+     "end": 22.9,
+     "score": 0.999
+    },
+    {
+     "word": "cent",
+     "start": 22.9,
+     "end": 23.08,
+     "score": 0.813
+    },
+    {
+     "word": "ans",
+     "start": 23.08,
+     "end": 23.26,
+     "score": 0.997
+    },
+    {
+     "word": "pour",
+     "start": 23.26,
+     "end": 23.44,
+     "score": 1.0
+    },
+    {
+     "word": "qu",
+     "start": 23.44,
+     "end": 23.56,
+     "score": 1.0
+    },
+    {
+     "word": "'il",
+     "start": 23.56,
+     "end": 23.6,
+     "score": 0.98
+    },
+    {
+     "word": "soit",
+     "start": 23.6,
+     "end": 23.76,
+     "score": 0.999
+    },
+    {
+     "word": "exaucé.",
+     "start": 23.76,
+     "end": 24.18,
+     "score": 0.995
+    }
+   ]
+  }
+ ],
+ "word_segments": [
+  {
+   "word": "Dans",
+   "start": 0.0,
+   "end": 0.78,
+   "score": 0.965
+  },
+  {
+   "word": "les",
+   "start": 0.78,
+   "end": 0.9,
+   "score": 0.995
+  },
+  {
+   "word": "tranchées",
+   "start": 0.9,
+   "end": 1.22,
+   "score": 0.998
+  },
+  {
+   "word": "allemandes,",
+   "start": 1.22,
+   "end": 1.6,
+   "score": 0.999
+  },
+  {
+   "word": "des",
+   "start": 1.72,
+   "end": 2.08,
+   "score": 0.999
+  },
+  {
+   "word": "petits",
+   "start": 2.08,
+   "end": 2.3,
+   "score": 1.0
+  },
+  {
+   "word": "sapins",
+   "start": 2.3,
+   "end": 2.64,
+   "score": 0.999
+  },
+  {
+   "word": "s",
+   "start": 2.64,
+   "end": 2.82,
+   "score": 1.0
+  },
+  {
+   "word": "'allument",
+   "start": 2.82,
+   "end": 3.06,
+   "score": 0.997
+  },
+  {
+   "word": "un",
+   "start": 3.06,
+   "end": 3.38,
+   "score": 0.69
+  },
+  {
+   "word": "à",
+   "start": 3.38,
+   "end": 3.52,
+   "score": 0.999
+  },
+  {
+   "word": "un",
+   "start": 3.52,
+   "end": 3.74,
+   "score": 1.0
+  },
+  {
+   "word": "et",
+   "start": 3.74,
+   "end": 4.1,
+   "score": 0.714
+  },
+  {
+   "word": "un",
+   "start": 4.1,
+   "end": 4.24,
+   "score": 0.996
+  },
+  {
+   "word": "chant",
+   "start": 4.24,
+   "end": 4.36,
+   "score": 0.715
+  },
+  {
+   "word": "s",
+   "start": 4.36,
+   "end": 4.5,
+   "score": 1.0
+  },
+  {
+   "word": "'élève.",
+   "start": 4.5,
+   "end": 4.76,
+   "score": 0.995
+  },
+  {
+   "word": "Still",
+   "start": 5.28,
+   "end": 5.56,
+   "score": 0.539
+  },
+  {
+   "word": "en",
+   "start": 5.56,
+   "end": 5.74,
+   "score": 0.26
+  },
+  {
+   "word": "Ascht,",
+   "start": 5.74,
+   "end": 6.0,
+   "score": 0.63
+  },
+  {
+   "word": "douce",
+   "start": 6.34,
+   "end": 6.66,
+   "score": 0.88
+  },
+  {
+   "word": "nuit.",
+   "start": 6.66,
+   "end": 6.9,
+   "score": 0.999
+  },
+  {
+   "word": "En",
+   "start": 7.58,
+   "end": 7.9,
+   "score": 0.999
+  },
+  {
+   "word": "face,",
+   "start": 7.9,
+   "end": 8.16,
+   "score": 0.999
+  },
+  {
+   "word": "les",
+   "start": 8.32,
+   "end": 8.4,
+   "score": 1.0
+  },
+  {
+   "word": "soldats",
+   "start": 8.4,
+   "end": 8.68,
+   "score": 1.0
+  },
+  {
+   "word": "écoutent,",
+   "start": 8.68,
+   "end": 9.0,
+   "score": 1.0
+  },
+  {
+   "word": "puis",
+   "start": 9.08,
+   "end": 9.24,
+   "score": 0.999
+  },
+  {
+   "word": "répondent.",
+   "start": 9.24,
+   "end": 9.72,
+   "score": 1.0
+  },
+  {
+   "word": "Et",
+   "start": 9.92,
+   "end": 10.32,
+   "score": 0.998
+  },
+  {
+   "word": "le",
+   "start": 10.32,
+   "end": 10.42,
+   "score": 1.0
+  },
+  {
+   "word": "lendemain,",
+   "start": 10.42,
+   "end": 10.82,
+   "score": 1.0
+  },
+  {
+   "word": "des",
+   "start": 11.04,
+   "end": 11.18,
+   "score": 1.0
+  },
+  {
+   "word": "hommes",
+   "start": 11.18,
+   "end": 11.36,
+   "score": 1.0
+  },
+  {
+   "word": "qui",
+   "start": 11.36,
+   "end": 11.46,
+   "score": 1.0
+  },
+  {
+   "word": "s",
+   "start": 11.46,
+   "end": 11.6,
+   "score": 0.999
+  },
+  {
+   "word": "'entretuaient",
+   "start": 11.6,
+   "end": 11.98,
+   "score": 0.986
+  },
+  {
+   "word": "depuis",
+   "start": 11.98,
+   "end": 12.16,
+   "score": 1.0
+  },
+  {
+   "word": "cinq",
+   "start": 12.16,
+   "end": 12.4,
+   "score": 0.943
+  },
+  {
+   "word": "mois",
+   "start": 12.4,
+   "end": 12.58,
+   "score": 1.0
+  },
+  {
+   "word": "sortent",
+   "start": 12.58,
+   "end": 12.96,
+   "score": 0.999
+  },
+  {
+   "word": "de",
+   "start": 12.96,
+   "end": 13.06,
+   "score": 1.0
+  },
+  {
+   "word": "leurs",
+   "start": 13.06,
+   "end": 13.2,
+   "score": 0.677
+  },
+  {
+   "word": "trous,",
+   "start": 13.2,
+   "end": 13.4,
+   "score": 0.998
+  },
+  {
+   "word": "sans",
+   "start": 13.88,
+   "end": 14.08,
+   "score": 1.0
+  },
+  {
+   "word": "armes,",
+   "start": 14.08,
+   "end": 14.46,
+   "score": 0.985
+  },
+  {
+   "word": "et",
+   "start": 14.56,
+   "end": 14.92,
+   "score": 1.0
+  },
+  {
+   "word": "se",
+   "start": 14.92,
+   "end": 15.12,
+   "score": 1.0
+  },
+  {
+   "word": "serrent",
+   "start": 15.12,
+   "end": 15.38,
+   "score": 0.993
+  },
+  {
+   "word": "la",
+   "start": 15.38,
+   "end": 15.5,
+   "score": 1.0
+  },
+  {
+   "word": "main",
+   "start": 15.5,
+   "end": 15.64,
+   "score": 1.0
+  },
+  {
+   "word": "en",
+   "start": 15.64,
+   "end": 15.74,
+   "score": 0.609
+  },
+  {
+   "word": "milieu",
+   "start": 15.74,
+   "end": 15.92,
+   "score": 1.0
+  },
+  {
+   "word": "des",
+   "start": 15.92,
+   "end": 16.06,
+   "score": 0.998
+  },
+  {
+   "word": "cadavres.",
+   "start": 16.06,
+   "end": 16.5,
+   "score": 1.0
+  },
+  {
+   "word": "C",
+   "start": 16.8,
+   "end": 17.2,
+   "score": 1.0
+  },
+  {
+   "word": "'est",
+   "start": 17.2,
+   "end": 17.24,
+   "score": 1.0
+  },
+  {
+   "word": "l",
+   "start": 17.24,
+   "end": 17.32,
+   "score": 1.0
+  },
+  {
+   "word": "'histoire",
+   "start": 17.32,
+   "end": 17.52,
+   "score": 1.0
+  },
+  {
+   "word": "de",
+   "start": 17.52,
+   "end": 17.64,
+   "score": 1.0
+  },
+  {
+   "word": "la",
+   "start": 17.64,
+   "end": 17.74,
+   "score": 1.0
+  },
+  {
+   "word": "trêve",
+   "start": 17.74,
+   "end": 17.96,
+   "score": 0.992
+  },
+  {
+   "word": "de",
+   "start": 17.96,
+   "end": 18.06,
+   "score": 1.0
+  },
+  {
+   "word": "Noël.",
+   "start": 18.06,
+   "end": 18.34,
+   "score": 0.999
+  },
+  {
+   "word": "C",
+   "start": 18.7,
+   "end": 19.1,
+   "score": 0.998
+  },
+  {
+   "word": "'est",
+   "start": 19.1,
+   "end": 19.18,
+   "score": 1.0
+  },
+  {
+   "word": "aussi",
+   "start": 19.18,
+   "end": 19.28,
+   "score": 0.998
+  },
+  {
+   "word": "l",
+   "start": 19.28,
+   "end": 19.36,
+   "score": 1.0
+  },
+  {
+   "word": "'histoire",
+   "start": 19.36,
+   "end": 19.58,
+   "score": 1.0
+  },
+  {
+   "word": "d",
+   "start": 19.58,
+   "end": 19.7,
+   "score": 1.0
+  },
+  {
+   "word": "'un",
+   "start": 19.7,
+   "end": 19.76,
+   "score": 1.0
+  },
+  {
+   "word": "tonnelier",
+   "start": 19.76,
+   "end": 20.12,
+   "score": 0.964
+  },
+  {
+   "word": "français",
+   "start": 20.12,
+   "end": 20.46,
+   "score": 0.999
+  },
+  {
+   "word": "qui,",
+   "start": 20.46,
+   "end": 20.8,
+   "score": 0.982
+  },
+  {
+   "word": "un",
+   "start": 20.82,
+   "end": 20.94,
+   "score": 1.0
+  },
+  {
+   "word": "an",
+   "start": 20.94,
+   "end": 21.06,
+   "score": 0.999
+  },
+  {
+   "word": "plus",
+   "start": 21.06,
+   "end": 21.22,
+   "score": 1.0
+  },
+  {
+   "word": "tard,",
+   "start": 21.22,
+   "end": 21.38,
+   "score": 1.0
+  },
+  {
+   "word": "a",
+   "start": 21.44,
+   "end": 21.56,
+   "score": 0.997
+  },
+  {
+   "word": "fait",
+   "start": 21.56,
+   "end": 21.68,
+   "score": 0.999
+  },
+  {
+   "word": "un",
+   "start": 21.68,
+   "end": 21.8,
+   "score": 1.0
+  },
+  {
+   "word": "vœu.",
+   "start": 21.8,
+   "end": 22.02,
+   "score": 0.985
+  },
+  {
+   "word": "Il",
+   "start": 22.24,
+   "end": 22.6,
+   "score": 0.999
+  },
+  {
+   "word": "a",
+   "start": 22.6,
+   "end": 22.68,
+   "score": 0.999
+  },
+  {
+   "word": "fallu",
+   "start": 22.68,
+   "end": 22.9,
+   "score": 0.999
+  },
+  {
+   "word": "cent",
+   "start": 22.9,
+   "end": 23.08,
+   "score": 0.813
+  },
+  {
+   "word": "ans",
+   "start": 23.08,
+   "end": 23.26,
+   "score": 0.997
+  },
+  {
+   "word": "pour",
+   "start": 23.26,
+   "end": 23.44,
+   "score": 1.0
+  },
+  {
+   "word": "qu",
+   "start": 23.44,
+   "end": 23.56,
+   "score": 1.0
+  },
+  {
+   "word": "'il",
+   "start": 23.56,
+   "end": 23.6,
+   "score": 0.98
+  },
+  {
+   "word": "soit",
+   "start": 23.6,
+   "end": 23.76,
+   "score": 0.999
+  },
+  {
+   "word": "exaucé.",
+   "start": 23.76,
+   "end": 24.18,
+   "score": 0.995
+  }
+ ]
+}

@@ -1,0 +1,97 @@
+{
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 3.96,
+   "text": "Frohlich & Weihnachten! Joyeux Noël! Merry Christmas!",
+   "words": [
+    {
+     "word": "Frohlich",
+     "start": 0.0,
+     "end": 0.98,
+     "score": 0.656
+    },
+    {
+     "word": "&",
+     "start": 0.98,
+     "end": 1.18,
+     "score": 0.359
+    },
+    {
+     "word": "Weihnachten!",
+     "start": 1.18,
+     "end": 1.76,
+     "score": 0.663
+    },
+    {
+     "word": "Joyeux",
+     "start": 2.1,
+     "end": 2.6,
+     "score": 0.999
+    },
+    {
+     "word": "Noël!",
+     "start": 2.6,
+     "end": 2.86,
+     "score": 0.998
+    },
+    {
+     "word": "Merry",
+     "start": 3.22,
+     "end": 3.62,
+     "score": 0.99
+    },
+    {
+     "word": "Christmas!",
+     "start": 3.62,
+     "end": 3.96,
+     "score": 0.998
+    }
+   ]
+  }
+ ],
+ "word_segments": [
+  {
+   "word": "Frohlich",
+   "start": 0.0,
+   "end": 0.98,
+   "score": 0.656
+  },
+  {
+   "word": "&",
+   "start": 0.98,
+   "end": 1.18,
+   "score": 0.359
+  },
+  {
+   "word": "Weihnachten!",
+   "start": 1.18,
+   "end": 1.76,
+   "score": 0.663
+  },
+  {
+   "word": "Joyeux",
+   "start": 2.1,
+   "end": 2.6,
+   "score": 0.999
+  },
+  {
+   "word": "Noël!",
+   "start": 2.6,
+   "end": 2.86,
+   "score": 0.998
+  },
+  {
+   "word": "Merry",
+   "start": 3.22,
+   "end": 3.62,
+   "score": 0.99
+  },
+  {
+   "word": "Christmas!",
+   "start": 3.62,
+   "end": 3.96,
+   "score": 0.998
+  }
+ ]
+}

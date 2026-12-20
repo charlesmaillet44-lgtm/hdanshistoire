@@ -18,6 +18,8 @@ export type Piste = {
   /** Volume (linéaire) sous la voix et sans voix, calculés d'après le niveau du morceau. */
   sousVoix: number;
   seule: number;
+  /** Facteur de volume en plus (t en s depuis le début de la piste), pour compenser un passage plus faible du morceau. */
+  correction?: (t: number) => number;
   /** Passages (temps vidéo) où la musique est encore baissée : facteur linéaire, rampes de 0,5 s. */
   creux?: { de: number; a: number; facteur: number }[];
 };
@@ -51,7 +53,7 @@ export const Musique: React.FC<{
                   (k, c) => k * interpolate(p.debut + t, [c.de - 0.5, c.de, c.a, c.a + 0.5], [1, c.facteur, c.facteur, 1], borne),
                   1,
                 );
-                return enveloppe * creux * (p.seule + (p.sousVoix - p.seule) * v);
+                return enveloppe * creux * (p.correction?.(t) ?? 1) * (p.seule + (p.sousVoix - p.seule) * v);
               }}
             />
           </Sequence>
