@@ -29,3 +29,11 @@ treve-noel-1914/voix*/*.wav
 treve-noel-1914/voix*/norm/
 treve-noel-1914/voix*/*-complete.mp3
 treve-noel-1914/tests/
+
+# Rendus Auerstaedt (vidéos finales, aperçus, shorts) et extraits de travail des shorts
+auerstaedt/*.mp4
+auerstaedt/shorts/*.mp4
+public/auerstaedt/shorts/
+# Cocherel : copie de la voix déjà présente dans public/cocherel/voix/
+cocherel/voix/voix-cocherel.wav
+__pycache__/

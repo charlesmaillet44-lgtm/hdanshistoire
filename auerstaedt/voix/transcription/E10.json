@@ -1,0 +1,1061 @@
+{
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 2.58,
+   "text": "Sur ce plateau, le plan prussien est simple."
+  },
+  {
+   "start": 2.84,
+   "end": 5.94,
+   "text": "Avec deux fois plus d'hommes, déborder les Français des deux côtés à la fois."
+  },
+  {
+   "start": 6.56,
+   "end": 7.72,
+   "text": "Celui de Davoulé aussi."
+  },
+  {
+   "start": 8.22,
+   "end": 13.28,
+   "text": "Tenir le centre avec Gudin et boucher de chaque côté avec les divisions qui montent de la vallée l'une après l'autre."
+  },
+  {
+   "start": 13.86,
+   "end": 17.88,
+   "text": "Les carrés de Gudin tiennent héroïquement, mais ils forment une cible parfaite pour les fusils et les canons."
+  },
+  {
+   "start": 18.5,
+   "end": 20.12,
+   "text": "Alors les Prussiens envoient leur infanterie."
+  },
+  {
+   "start": 20.48,
+   "end": 23.96,
+   "text": "Les divisions avancent en ligne impeccable, comme à la parade au son des tambours."
+  },
+  {
+   "start": 24.3,
+   "end": 26.26,
+   "text": "Elles s'arrêtent à découvert et tirent par salve."
+  },
+  {
+   "start": 27.14,
+   "end": 30.8,
+   "text": "Mais c'est là qu'arrive la division Friand, encore essoufflée par sa marche forcée."
+  },
+  {
+   "start": 31.28,
+   "end": 36.64,
+   "text": "Ses bataillons montent sur la droite, traversent le bois du Spielberg et s'emparent du village de Poppel."
+  },
+  {
+   "start": 37.24,
+   "end": 39.08,
+   "text": "Le flanc prussien est débordé."
+  },
+  {
+   "start": 39.44,
+   "end": 44.24,
+   "text": "Dans cette mêlée, le duc de Brunswick, qui mène lui-même ses grenadiers, reçoit une balle qui lui traverse les yeux."
+  },
+  {
+   "start": 44.760000000000005,
+   "end": 48.46,
+   "text": "Le général Schmetto tombe à son tour, mortellement blessé."
+  }
+ ],
+ "word_segments": [
+  {
+   "word": "Sur",
+   "start": 0.0,
+   "end": 0.62,
+   "score": 0.979
+  },
+  {
+   "word": "ce",
+   "start": 0.62,
+   "end": 0.76,
+   "score": 0.999
+  },
+  {
+   "word": "plateau,",
+   "start": 0.76,
+   "end": 1.0,
+   "score": 1.0
+  },
+  {
+   "word": "le",
+   "start": 1.34,
+   "end": 1.76,
+   "score": 0.999
+  },
+  {
+   "word": "plan",
+   "start": 1.76,
+   "end": 1.92,
+   "score": 0.999
+  },
+  {
+   "word": "prussien",
+   "start": 1.92,
+   "end": 2.24,
+   "score": 0.996
+  },
+  {
+   "word": "est",
+   "start": 2.24,
+   "end": 2.34,
+   "score": 0.999
+  },
+  {
+   "word": "simple.",
+   "start": 2.34,
+   "end": 2.58,
+   "score": 1.0
+  },
+  {
+   "word": "Avec",
+   "start": 2.84,
+   "end": 3.28,
+   "score": 0.998
+  },
+  {
+   "word": "deux",
+   "start": 3.28,
+   "end": 3.42,
+   "score": 0.989
+  },
+  {
+   "word": "fois",
+   "start": 3.42,
+   "end": 3.62,
+   "score": 1.0
+  },
+  {
+   "word": "plus",
+   "start": 3.62,
+   "end": 3.78,
+   "score": 1.0
+  },
+  {
+   "word": "d",
+   "start": 3.78,
+   "end": 3.96,
+   "score": 1.0
+  },
+  {
+   "word": "'hommes,",
+   "start": 3.96,
+   "end": 4.1,
+   "score": 0.997
+  },
+  {
+   "word": "déborder",
+   "start": 4.46,
+   "end": 4.76,
+   "score": 0.986
+  },
+  {
+   "word": "les",
+   "start": 4.76,
+   "end": 4.88,
+   "score": 1.0
+  },
+  {
+   "word": "Français",
+   "start": 4.88,
+   "end": 5.12,
+   "score": 0.64
+  },
+  {
+   "word": "des",
+   "start": 5.12,
+   "end": 5.28,
+   "score": 0.999
+  },
+  {
+   "word": "deux",
+   "start": 5.28,
+   "end": 5.38,
+   "score": 1.0
+  },
+  {
+   "word": "côtés",
+   "start": 5.38,
+   "end": 5.64,
+   "score": 1.0
+  },
+  {
+   "word": "à",
+   "start": 5.64,
+   "end": 5.72,
+   "score": 1.0
+  },
+  {
+   "word": "la",
+   "start": 5.72,
+   "end": 5.78,
+   "score": 1.0
+  },
+  {
+   "word": "fois.",
+   "start": 5.78,
+   "end": 5.94,
+   "score": 1.0
+  },
+  {
+   "word": "Celui",
+   "start": 6.56,
+   "end": 7.0,
+   "score": 0.999
+  },
+  {
+   "word": "de",
+   "start": 7.0,
+   "end": 7.12,
+   "score": 0.999
+  },
+  {
+   "word": "Davoulé",
+   "start": 7.12,
+   "end": 7.48,
+   "score": 0.905
+  },
+  {
+   "word": "aussi.",
+   "start": 7.48,
+   "end": 7.72,
+   "score": 1.0
+  },
+  {
+   "word": "Tenir",
+   "start": 8.22,
+   "end": 8.58,
+   "score": 0.997
+  },
+  {
+   "word": "le",
+   "start": 8.58,
+   "end": 8.68,
+   "score": 1.0
+  },
+  {
+   "word": "centre",
+   "start": 8.68,
+   "end": 8.92,
+   "score": 0.999
+  },
+  {
+   "word": "avec",
+   "start": 8.92,
+   "end": 9.08,
+   "score": 1.0
+  },
+  {
+   "word": "Gudin",
+   "start": 9.08,
+   "end": 9.4,
+   "score": 0.949
+  },
+  {
+   "word": "et",
+   "start": 9.4,
+   "end": 9.88,
+   "score": 0.535
+  },
+  {
+   "word": "boucher",
+   "start": 9.88,
+   "end": 10.28,
+   "score": 0.918
+  },
+  {
+   "word": "de",
+   "start": 10.28,
+   "end": 10.6,
+   "score": 0.895
+  },
+  {
+   "word": "chaque",
+   "start": 10.6,
+   "end": 10.84,
+   "score": 1.0
+  },
+  {
+   "word": "côté",
+   "start": 10.84,
+   "end": 11.12,
+   "score": 1.0
+  },
+  {
+   "word": "avec",
+   "start": 11.12,
+   "end": 11.36,
+   "score": 0.999
+  },
+  {
+   "word": "les",
+   "start": 11.36,
+   "end": 11.52,
+   "score": 1.0
+  },
+  {
+   "word": "divisions",
+   "start": 11.52,
+   "end": 11.8,
+   "score": 0.999
+  },
+  {
+   "word": "qui",
+   "start": 11.8,
+   "end": 12.0,
+   "score": 1.0
+  },
+  {
+   "word": "montent",
+   "start": 12.0,
+   "end": 12.22,
+   "score": 0.997
+  },
+  {
+   "word": "de",
+   "start": 12.22,
+   "end": 12.28,
+   "score": 1.0
+  },
+  {
+   "word": "la",
+   "start": 12.28,
+   "end": 12.38,
+   "score": 0.998
+  },
+  {
+   "word": "vallée",
+   "start": 12.38,
+   "end": 12.64,
+   "score": 0.999
+  },
+  {
+   "word": "l",
+   "start": 12.64,
+   "end": 12.8,
+   "score": 0.998
+  },
+  {
+   "word": "'une",
+   "start": 12.8,
+   "end": 12.86,
+   "score": 0.999
+  },
+  {
+   "word": "après",
+   "start": 12.86,
+   "end": 13.04,
+   "score": 1.0
+  },
+  {
+   "word": "l",
+   "start": 13.04,
+   "end": 13.14,
+   "score": 1.0
+  },
+  {
+   "word": "'autre.",
+   "start": 13.14,
+   "end": 13.28,
+   "score": 1.0
+  },
+  {
+   "word": "Les",
+   "start": 13.86,
+   "end": 14.18,
+   "score": 0.999
+  },
+  {
+   "word": "carrés",
+   "start": 14.18,
+   "end": 14.42,
+   "score": 0.995
+  },
+  {
+   "word": "de",
+   "start": 14.42,
+   "end": 14.52,
+   "score": 1.0
+  },
+  {
+   "word": "Gudin",
+   "start": 14.52,
+   "end": 14.78,
+   "score": 0.999
+  },
+  {
+   "word": "tiennent",
+   "start": 14.78,
+   "end": 15.02,
+   "score": 0.994
+  },
+  {
+   "word": "héroïquement,",
+   "start": 15.02,
+   "end": 15.44,
+   "score": 0.988
+  },
+  {
+   "word": "mais",
+   "start": 15.6,
+   "end": 15.9,
+   "score": 1.0
+  },
+  {
+   "word": "ils",
+   "start": 15.9,
+   "end": 16.04,
+   "score": 0.995
+  },
+  {
+   "word": "forment",
+   "start": 16.04,
+   "end": 16.26,
+   "score": 1.0
+  },
+  {
+   "word": "une",
+   "start": 16.26,
+   "end": 16.36,
+   "score": 1.0
+  },
+  {
+   "word": "cible",
+   "start": 16.36,
+   "end": 16.58,
+   "score": 1.0
+  },
+  {
+   "word": "parfaite",
+   "start": 16.58,
+   "end": 17.0,
+   "score": 0.999
+  },
+  {
+   "word": "pour",
+   "start": 17.0,
+   "end": 17.14,
+   "score": 1.0
+  },
+  {
+   "word": "les",
+   "start": 17.14,
+   "end": 17.26,
+   "score": 1.0
+  },
+  {
+   "word": "fusils",
+   "start": 17.26,
+   "end": 17.5,
+   "score": 0.995
+  },
+  {
+   "word": "et",
+   "start": 17.5,
+   "end": 17.58,
+   "score": 1.0
+  },
+  {
+   "word": "les",
+   "start": 17.58,
+   "end": 17.68,
+   "score": 0.999
+  },
+  {
+   "word": "canons.",
+   "start": 17.68,
+   "end": 17.88,
+   "score": 0.984
+  },
+  {
+   "word": "Alors",
+   "start": 18.5,
+   "end": 18.82,
+   "score": 0.997
+  },
+  {
+   "word": "les",
+   "start": 18.82,
+   "end": 19.0,
+   "score": 0.952
+  },
+  {
+   "word": "Prussiens",
+   "start": 19.0,
+   "end": 19.34,
+   "score": 0.932
+  },
+  {
+   "word": "envoient",
+   "start": 19.34,
+   "end": 19.56,
+   "score": 0.994
+  },
+  {
+   "word": "leur",
+   "start": 19.56,
+   "end": 19.68,
+   "score": 0.992
+  },
+  {
+   "word": "infanterie.",
+   "start": 19.68,
+   "end": 20.12,
+   "score": 0.997
+  },
+  {
+   "word": "Les",
+   "start": 20.48,
+   "end": 20.74,
+   "score": 0.999
+  },
+  {
+   "word": "divisions",
+   "start": 20.74,
+   "end": 21.06,
+   "score": 0.999
+  },
+  {
+   "word": "avancent",
+   "start": 21.06,
+   "end": 21.38,
+   "score": 0.999
+  },
+  {
+   "word": "en",
+   "start": 21.38,
+   "end": 21.54,
+   "score": 1.0
+  },
+  {
+   "word": "ligne",
+   "start": 21.54,
+   "end": 21.68,
+   "score": 0.974
+  },
+  {
+   "word": "impeccable,",
+   "start": 21.68,
+   "end": 22.36,
+   "score": 0.999
+  },
+  {
+   "word": "comme",
+   "start": 22.56,
+   "end": 22.72,
+   "score": 1.0
+  },
+  {
+   "word": "à",
+   "start": 22.72,
+   "end": 22.82,
+   "score": 1.0
+  },
+  {
+   "word": "la",
+   "start": 22.82,
+   "end": 22.88,
+   "score": 1.0
+  },
+  {
+   "word": "parade",
+   "start": 22.88,
+   "end": 23.16,
+   "score": 0.999
+  },
+  {
+   "word": "au",
+   "start": 23.16,
+   "end": 23.32,
+   "score": 0.972
+  },
+  {
+   "word": "son",
+   "start": 23.32,
+   "end": 23.42,
+   "score": 0.992
+  },
+  {
+   "word": "des",
+   "start": 23.42,
+   "end": 23.56,
+   "score": 1.0
+  },
+  {
+   "word": "tambours.",
+   "start": 23.56,
+   "end": 23.96,
+   "score": 0.991
+  },
+  {
+   "word": "Elles",
+   "start": 24.3,
+   "end": 24.56,
+   "score": 0.979
+  },
+  {
+   "word": "s",
+   "start": 24.56,
+   "end": 24.68,
+   "score": 1.0
+  },
+  {
+   "word": "'arrêtent",
+   "start": 24.68,
+   "end": 24.86,
+   "score": 1.0
+  },
+  {
+   "word": "à",
+   "start": 24.86,
+   "end": 24.94,
+   "score": 0.999
+  },
+  {
+   "word": "découvert",
+   "start": 24.94,
+   "end": 25.3,
+   "score": 0.987
+  },
+  {
+   "word": "et",
+   "start": 25.3,
+   "end": 25.62,
+   "score": 0.998
+  },
+  {
+   "word": "tirent",
+   "start": 25.62,
+   "end": 25.82,
+   "score": 0.991
+  },
+  {
+   "word": "par",
+   "start": 25.82,
+   "end": 25.94,
+   "score": 1.0
+  },
+  {
+   "word": "salve.",
+   "start": 25.94,
+   "end": 26.26,
+   "score": 0.998
+  },
+  {
+   "word": "Mais",
+   "start": 27.14,
+   "end": 27.58,
+   "score": 0.99
+  },
+  {
+   "word": "c",
+   "start": 27.58,
+   "end": 27.68,
+   "score": 1.0
+  },
+  {
+   "word": "'est",
+   "start": 27.68,
+   "end": 27.76,
+   "score": 1.0
+  },
+  {
+   "word": "là",
+   "start": 27.76,
+   "end": 27.82,
+   "score": 1.0
+  },
+  {
+   "word": "qu",
+   "start": 27.82,
+   "end": 27.94,
+   "score": 1.0
+  },
+  {
+   "word": "'arrive",
+   "start": 27.94,
+   "end": 28.14,
+   "score": 0.999
+  },
+  {
+   "word": "la",
+   "start": 28.14,
+   "end": 28.26,
+   "score": 1.0
+  },
+  {
+   "word": "division",
+   "start": 28.26,
+   "end": 28.54,
+   "score": 0.997
+  },
+  {
+   "word": "Friand,",
+   "start": 28.54,
+   "end": 28.94,
+   "score": 0.839
+  },
+  {
+   "word": "encore",
+   "start": 29.12,
+   "end": 29.38,
+   "score": 0.988
+  },
+  {
+   "word": "essoufflée",
+   "start": 29.38,
+   "end": 29.88,
+   "score": 0.995
+  },
+  {
+   "word": "par",
+   "start": 29.88,
+   "end": 30.04,
+   "score": 1.0
+  },
+  {
+   "word": "sa",
+   "start": 30.04,
+   "end": 30.2,
+   "score": 1.0
+  },
+  {
+   "word": "marche",
+   "start": 30.2,
+   "end": 30.4,
+   "score": 0.999
+  },
+  {
+   "word": "forcée.",
+   "start": 30.4,
+   "end": 30.8,
+   "score": 0.999
+  },
+  {
+   "word": "Ses",
+   "start": 31.28,
+   "end": 31.6,
+   "score": 0.939
+  },
+  {
+   "word": "bataillons",
+   "start": 31.6,
+   "end": 32.04,
+   "score": 1.0
+  },
+  {
+   "word": "montent",
+   "start": 32.04,
+   "end": 32.78,
+   "score": 0.999
+  },
+  {
+   "word": "sur",
+   "start": 32.78,
+   "end": 32.92,
+   "score": 1.0
+  },
+  {
+   "word": "la",
+   "start": 32.92,
+   "end": 33.02,
+   "score": 1.0
+  },
+  {
+   "word": "droite,",
+   "start": 33.02,
+   "end": 33.34,
+   "score": 1.0
+  },
+  {
+   "word": "traversent",
+   "start": 33.8,
+   "end": 34.16,
+   "score": 1.0
+  },
+  {
+   "word": "le",
+   "start": 34.16,
+   "end": 34.24,
+   "score": 1.0
+  },
+  {
+   "word": "bois",
+   "start": 34.24,
+   "end": 34.36,
+   "score": 0.999
+  },
+  {
+   "word": "du",
+   "start": 34.36,
+   "end": 34.5,
+   "score": 0.987
+  },
+  {
+   "word": "Spielberg",
+   "start": 34.5,
+   "end": 34.98,
+   "score": 0.99
+  },
+  {
+   "word": "et",
+   "start": 34.98,
+   "end": 35.52,
+   "score": 0.937
+  },
+  {
+   "word": "s",
+   "start": 35.52,
+   "end": 35.64,
+   "score": 1.0
+  },
+  {
+   "word": "'emparent",
+   "start": 35.64,
+   "end": 35.86,
+   "score": 0.993
+  },
+  {
+   "word": "du",
+   "start": 35.86,
+   "end": 35.96,
+   "score": 1.0
+  },
+  {
+   "word": "village",
+   "start": 35.96,
+   "end": 36.18,
+   "score": 0.993
+  },
+  {
+   "word": "de",
+   "start": 36.18,
+   "end": 36.34,
+   "score": 1.0
+  },
+  {
+   "word": "Poppel.",
+   "start": 36.34,
+   "end": 36.64,
+   "score": 0.975
+  },
+  {
+   "word": "Le",
+   "start": 37.24,
+   "end": 37.68,
+   "score": 0.999
+  },
+  {
+   "word": "flanc",
+   "start": 37.68,
+   "end": 37.94,
+   "score": 0.987
+  },
+  {
+   "word": "prussien",
+   "start": 37.94,
+   "end": 38.56,
+   "score": 0.992
+  },
+  {
+   "word": "est",
+   "start": 38.56,
+   "end": 38.66,
+   "score": 1.0
+  },
+  {
+   "word": "débordé.",
+   "start": 38.66,
+   "end": 39.08,
+   "score": 0.999
+  },
+  {
+   "word": "Dans",
+   "start": 39.44,
+   "end": 39.72,
+   "score": 0.999
+  },
+  {
+   "word": "cette",
+   "start": 39.72,
+   "end": 39.94,
+   "score": 1.0
+  },
+  {
+   "word": "mêlée,",
+   "start": 39.94,
+   "end": 40.24,
+   "score": 0.996
+  },
+  {
+   "word": "le",
+   "start": 40.4,
+   "end": 40.62,
+   "score": 1.0
+  },
+  {
+   "word": "duc",
+   "start": 40.62,
+   "end": 40.76,
+   "score": 0.97
+  },
+  {
+   "word": "de",
+   "start": 40.76,
+   "end": 40.86,
+   "score": 1.0
+  },
+  {
+   "word": "Brunswick,",
+   "start": 40.86,
+   "end": 41.34,
+   "score": 0.979
+  },
+  {
+   "word": "qui",
+   "start": 41.5,
+   "end": 41.58,
+   "score": 0.999
+  },
+  {
+   "word": "mène",
+   "start": 41.58,
+   "end": 41.78,
+   "score": 0.998
+  },
+  {
+   "word": "lui",
+   "start": 41.78,
+   "end": 41.92,
+   "score": 1.0
+  },
+  {
+   "word": "-même",
+   "start": 41.92,
+   "end": 42.12,
+   "score": 1.0
+  },
+  {
+   "word": "ses",
+   "start": 42.12,
+   "end": 42.26,
+   "score": 0.994
+  },
+  {
+   "word": "grenadiers,",
+   "start": 42.26,
+   "end": 42.64,
+   "score": 0.983
+  },
+  {
+   "word": "reçoit",
+   "start": 42.76,
+   "end": 42.96,
+   "score": 0.998
+  },
+  {
+   "word": "une",
+   "start": 42.96,
+   "end": 43.06,
+   "score": 1.0
+  },
+  {
+   "word": "balle",
+   "start": 43.06,
+   "end": 43.3,
+   "score": 0.999
+  },
+  {
+   "word": "qui",
+   "start": 43.3,
+   "end": 43.38,
+   "score": 0.999
+  },
+  {
+   "word": "lui",
+   "start": 43.38,
+   "end": 43.5,
+   "score": 1.0
+  },
+  {
+   "word": "traverse",
+   "start": 43.5,
+   "end": 43.86,
+   "score": 1.0
+  },
+  {
+   "word": "les",
+   "start": 43.86,
+   "end": 44.06,
+   "score": 1.0
+  },
+  {
+   "word": "yeux.",
+   "start": 44.06,
+   "end": 44.24,
+   "score": 1.0
+  },
+  {
+   "word": "Le",
+   "start": 44.76,
+   "end": 45.2,
+   "score": 1.0
+  },
+  {
+   "word": "général",
+   "start": 45.2,
+   "end": 45.48,
+   "score": 0.998
+  },
+  {
+   "word": "Schmetto",
+   "start": 45.48,
+   "end": 45.98,
+   "score": 0.947
+  },
+  {
+   "word": "tombe",
+   "start": 45.98,
+   "end": 46.64,
+   "score": 0.985
+  },
+  {
+   "word": "à",
+   "start": 46.64,
+   "end": 46.7,
+   "score": 1.0
+  },
+  {
+   "word": "son",
+   "start": 46.7,
+   "end": 46.84,
+   "score": 1.0
+  },
+  {
+   "word": "tour,",
+   "start": 46.84,
+   "end": 47.12,
+   "score": 1.0
+  },
+  {
+   "word": "mortellement",
+   "start": 47.8,
+   "end": 48.14,
+   "score": 0.999
+  },
+  {
+   "word": "blessé.",
+   "start": 48.14,
+   "end": 48.46,
+   "score": 1.0
+  }
+ ]
+}

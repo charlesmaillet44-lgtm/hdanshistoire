@@ -1,0 +1,41 @@
+{
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 2.08,
+   "text": "Le flanc prussien est débordé."
+  }
+ ],
+ "word_segments": [
+  {
+   "word": "Le",
+   "start": 0.0,
+   "end": 0.98,
+   "score": 0.855
+  },
+  {
+   "word": "flanc",
+   "start": 0.98,
+   "end": 1.22,
+   "score": 0.96
+  },
+  {
+   "word": "prussien",
+   "start": 1.22,
+   "end": 1.56,
+   "score": 0.975
+  },
+  {
+   "word": "est",
+   "start": 1.56,
+   "end": 1.68,
+   "score": 0.981
+  },
+  {
+   "word": "débordé.",
+   "start": 1.68,
+   "end": 2.08,
+   "score": 0.978
+  }
+ ]
+}
