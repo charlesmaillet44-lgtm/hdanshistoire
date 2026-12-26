@@ -70,3 +70,19 @@
 - **2 à 5 mots en majuscules énormes**, souvent le nom du héros ou une citation entre guillemets (« JAMAIS BATTU »).
 - **Un repère de date ou de lieu** dans un coin (« KSAR GHILANE, 10 mars 1943 », « 1940 »).
 - **Couleurs contrastées** : orange et feu contre bleu froid ou gris tempête, souvent avec un drapeau tricolore.
+
+## Sujets gardés pour plus tard (noté le 16 décembre 2026)
+
+| Sujet | Époque | Héros | Angle ou phrase | Notes |
+|---|---|---|---|---|
+| **Narvik** | Mai 1940 | Béthouart (commandant en chef), Monclar (13e DBLE) | Première victoire alliée contre l'Allemagne, dans la neige | Même 13e DBLE que Bir Hakeim, deux ans avant. vidIQ : « narvik » ~47 800/mois (surtout hors France), aucun outlier en français : un vide à prendre. |
+| **Diên Biên Phu, point d'appui Isabelle** | Mai 1954 | Lt-colonel André Lalande | Après la chute du centre, la garnison sabote ses canons et tente une percée vers le Laos plutôt que de se rendre | Outlier : 28 500 vues sur une chaîne de 1 880 abonnés. « indochine » ~97 700/mois, dont 22 % en France. |
+| **Camerone** | 30 avril 1863 | Capitaine Danjou | 62 légionnaires contre ~2 000 soldats mexicains. Phrase attribuée à l'officier mexicain : « Ce ne sont pas des hommes, ce sont des démons. » | Mythe fondateur de la Légion. Publier autour du 30 avril. |
+| **Patay** | 18 juin 1429 | La Hire et Xaintrailles (avant-garde) | Un cerf débusqué trahit la position des archers anglais. La charge française les surprend avant qu'ils aient planté leurs pieux. | Revanche d'Azincourt. Se combine avec l'idée n° 9 (La Hire). |
+| **Fort de Vaux** | Juin 1916 | Commandant Raynal | « C'est mon dernier pigeon. » Le Kronprinz lui rend une épée en hommage | Accrocher le titre au mot-clé « verdun » (~199 000/mois). Vérifier le texte exact du message. |
+| **Kolwezi** | Mai 1978 | Colonel Erulin, 2e REP | Saut sur la ville pour libérer les otages | Forte demande, mais déjà très couvert fin 2026. Pas de phrase. Vérifier la zone de saut. |
+| **Île de Sein** | Juin 1940 | Les hommes de l'île | Presque tous les hommes en âge de se battre partent rejoindre de Gaulle. Phrase attribuée à de Gaulle : « L'île de Sein est donc le quart de la France. » | Vérifier les chiffres et la citation exacte. |
+| **Alger, 8 novembre 1942** | Novembre 1942 | José Aboulker | Environ 400 jeunes résistants neutralisent les autorités de Vichy la nuit du débarquement allié | Sujet presque inconnu. Peut se faire sans aucun symbole nazi. |
+| **Glières** | Mars 1944 | Tom Morel | Devise du maquis : « Vivre libre ou mourir » | « glières » : 0 recherche mesurée par vidIQ, découverte par les suggestions. |
+| **Siège de Lille** | Mai 1940 | Général Molinié | Environ 40 000 Français retiennent plusieurs divisions allemandes, ce qui aide l'évacuation de Dunkerque. Ils auraient reçu les honneurs de la guerre | Respect imposé à l'ennemi. Effacer les insignes nazis des soldats allemands. |
+| **Leclerc, de Koufra à Strasbourg** | 1941-1944 | Philippe Leclerc de Hauteclocque | Serment de Koufra, 2 mars 1941 : « Jurez de ne déposer les armes que lorsque nos couleurs, nos belles couleurs, flotteront sur la cathédrale de Strasbourg. » Tenu le 23 novembre 1944 | Noté le 17 décembre 2026. Fil : du désert de Libye (Koufra, Fezzan) à la Normandie, Paris puis Strasbourg. Fait suite à la vidéo sur la libération de Paris, et les fiches Leclerc peuvent resservir. Maréchal à titre posthume (1952). Vérifier le texte exact du serment. |
