@@ -4,10 +4,12 @@
 
 ## Calendrier 2027 (validé le 2 janvier 2027)
 
-*27 vidéos, le dimanche à 17 h, sauf Camerone le vendredi 30 avril. Programme de préparation semaine par semaine : `calendrier-2027.docx`.*
+*27 vidéos, le dimanche à 17 h, sauf Hastings (vendredi 8 janvier), 1940 (vendredi 29 janvier) et Camerone (vendredi 30 avril). Programme de préparation semaine par semaine : `calendrier-2027.docx`.*
 
 | Date | Sujet | Anniversaire | Changement |
 |---|---|---|---|
+| ven. 8 janvier | La bataille d'Hastings | Couronnement d'Harold, 6 janvier 1066 | Avancé (était le 10 octobre) |
+| ven. 29 janvier | 1940, ceux qui ont voulu tenir : Marin la Meslée, Narvik, Lille, Sein | Mort de Marin la Meslée, 4 février 1945 | Avancé (était le 16 mai) |
 | dim. 7 février | Marbot, l'héroïsme sous Napoléon | Eylau, 8 février 1807 | Nouveau |
 | dim. 21 février | Spécial poilus : Péricard, puis Raynal à Verdun | Début de Verdun, 21 février 1916 | Inchangé |
 | dim. 28 février | Leclerc, de Koufra à Strasbourg | Serment de Koufra, 2 mars 1941 | Inchangé |
@@ -16,7 +18,6 @@
 | dim. 18 avril | Jean Gabin : la star qui a quitté Hollywood pour un char | Libération de Royan, 14-17 avril 1945 | Nouveau |
 | ven. 30 avril | Danjou à Camerone | 30 avril 1863, jour même | Inchangé |
 | dim. 9 mai | Diên Biên Phu : Pouget et ceux qui ont tenu | Chute du camp, 7 mai 1954 | Inchangé |
-| dim. 16 mai | 1940, ceux qui ont voulu tenir : Marin la Meslée, Narvik, Lille, Sein | Combat de Marin la Meslée, 12 mai 1940 | Déplacé (était le 30 mai) |
 | dim. 23 mai | Les résistants : Aboulker, Tom Morel | Journée nationale de la Résistance, 27 mai | Inchangé |
 | dim. 30 mai | Dunkerque : les Français que le film de Nolan oublie | Évacuation, 26 mai - 4 juin 1940 | Nouveau |
 | dim. 6 juin | Les espions : René Duchez | Débarquement, 6 juin 1944, jour même | Inchangé |
@@ -31,12 +32,11 @@
 | dim. 5 septembre | Gallieni et les taxis de la Marne | Nuits du 6 au 8 septembre 1914 | Inchangé |
 | dim. 19 septembre | L'enlèvement de Jean V de Bretagne (à confirmer) | Pas d'anniversaire proche ; angle à trouver | Nouveau |
 | dim. 3 octobre | Lépante : Romegas et les Français absents | 7 octobre 1571 | Nouveau |
-| dim. 10 octobre | La bataille d'Hastings | 14 octobre 1066 | Nouveau |
 | dim. 17 octobre | Bonchamps et la grâce des prisonniers | 18 octobre 1793 | Nouveau |
 | dim. 31 octobre | Richelieu au siège de La Rochelle | Capitulation, 28 octobre 1628 | Nouveau |
 | dim. 21 novembre | Lasalle, Murat, Ney : les hommes d'exception de Napoléon | Ney rejoint Napoléon à Orcha, 20 novembre 1812 | Déplacé (était le 7 février) |
 
-**Dimanches libres :** 10, 17, 24, 31 janvier ; 14 février ; 7, 21 mars ; 4, 11, 25 avril ; 2 mai ; 18, 25 juillet ; 8, 22 août ; 12, 26 septembre ; 24 octobre ; 7, 14, 28 novembre ; 5, 12, 19, 26 décembre.
+**Dimanches libres :** 10, 17, 24, 31 janvier ; 14 février ; 7, 21 mars ; 4, 11, 25 avril ; 2, 16 mai ; 18, 25 juillet ; 8, 22 août ; 12, 26 septembre ; 10, 24 octobre ; 7, 14, 28 novembre ; 5, 12, 19, 26 décembre.
 
 ## Groupe 1 : sujets forts, à traiter
 
@@ -218,7 +218,7 @@
 - **Actualité** : tapisserie de Bayeux exposée à Londres jusqu'au 11 juillet 2027, retour prévu à l'automne ; millénaire de la naissance de Guillaume en 2027.
 - **YouTube** : « guillaume le conquérant » moins de 750/mois. Vidéos françaises de 352 000 vues (La Folle Histoire) et 698 000 vues (Questions d'Histoire) ; en anglais, plus de 2 millions.
 - **Sources** : Guillaume de Poitiers, Gutenberg n° 64008 (p. 400 à 410) ; Wace, Gutenberg n° 41163.
-- **Date possible** : autour du 14 octobre.
+- **Date** : placé le vendredi 8 janvier 2027, première vidéo de l'année (couronnement d'Harold, 6 janvier 1066, à sourcer ; tapisserie exposée à Londres).
 
 **La prise du Kent par Surcouf : la leçon des Français aux Anglais** (7 octobre 1800)
 
