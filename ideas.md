@@ -2,27 +2,41 @@
 
 *Tri du 30 décembre 2026. Déjà réalisées et retirées : Bir Hakeim et Cocherel. Résumés écrits de mémoire : vérifier faits, chiffres et citations avant tout script. Volumes de recherche : vidIQ, décembre 2026.*
 
-## Calendrier 2027 (30 décembre 2026)
+## Calendrier 2027 (validé le 2 janvier 2027)
 
-*Sujets placés à leur date idéale, le dimanche à 17 h, sauf Camerone le vendredi 30 avril. Les semaines libres seront remplies plus tard.*
+*27 vidéos, le dimanche à 17 h, sauf Camerone le vendredi 30 avril. Programme de préparation semaine par semaine : `calendrier-2027.docx`.*
 
-| Date | Groupe | Sujet | Anniversaire |
+| Date | Sujet | Anniversaire | Changement |
 |---|---|---|---|
-| dim. 7 février | Groupe 2 | Lasalle, Murat, Ney : les hommes d'exception de Napoléon | Eylau, 8 février 1807 |
-| dim. 21 février | Groupe 2 | Spécial poilus : Péricard, puis Raynal à Verdun | Début de Verdun, 21 février 1916 |
-| dim. 28 février | Groupe 1 | Leclerc, de Koufra à Strasbourg | Serment de Koufra, 2 mars 1941 |
-| ven. 30 avril | Groupe 1 | Danjou à Camerone | 30 avril 1863 |
-| dim. 9 mai | Groupe 2 | Diên Biên Phu : Pouget et ceux qui ont tenu | Chute du camp, 7 mai 1954 |
-| dim. 23 mai | Groupe 2 | Les résistants de la Seconde Guerre mondiale : Aboulker, Morel | Journée nationale de la Résistance, 27 mai |
-| dim. 30 mai | Groupe 2 | 1940, ceux qui ont voulu tenir : Narvik, Lille, Sein | Narvik, 28 mai ; Lille, 31 mai 1940 |
-| dim. 6 juin | Groupe 2 | Les espions de la Seconde Guerre mondiale : René Duchez | Débarquement, 6 juin 1944 |
-| dim. 13 juin | Groupe 1 | Desaix à Marengo | 14 juin 1800 |
-| dim. 20 juin | Groupe 1 | La Hire à Patay | 18 juin 1429 |
-| dim. 27 juin | Groupe 2 | Jeanne Hachette à Beauvais | Assaut du 27 juin 1472 |
-| dim. 4 juillet | Groupe 2 | Jean Bart au Texel | 29 juin 1694 |
-| dim. 5 septembre | Groupe 1 | Gallieni et les taxis de la Marne | Nuits du 6 au 8 septembre 1914 |
+| dim. 7 février | Marbot, l'héroïsme sous Napoléon | Eylau, 8 février 1807 | Nouveau |
+| dim. 21 février | Spécial poilus : Péricard, puis Raynal à Verdun | Début de Verdun, 21 février 1916 | Inchangé |
+| dim. 28 février | Leclerc, de Koufra à Strasbourg | Serment de Koufra, 2 mars 1941 | Inchangé |
+| dim. 14 mars | Les Dardanelles : les Français oubliés de Gallipoli | Attaque navale du 18 mars 1915 | Nouveau |
+| dim. 28 mars | Charette, le dernier chef vendéen | Fusillé le 29 mars 1796 | Nouveau |
+| dim. 18 avril | Jean Gabin : la star qui a quitté Hollywood pour un char | Libération de Royan, 14-17 avril 1945 | Nouveau |
+| ven. 30 avril | Danjou à Camerone | 30 avril 1863, jour même | Inchangé |
+| dim. 9 mai | Diên Biên Phu : Pouget et ceux qui ont tenu | Chute du camp, 7 mai 1954 | Inchangé |
+| dim. 16 mai | 1940, ceux qui ont voulu tenir : Marin la Meslée, Narvik, Lille, Sein | Combat de Marin la Meslée, 12 mai 1940 | Déplacé (était le 30 mai) |
+| dim. 23 mai | Les résistants : Aboulker, Tom Morel | Journée nationale de la Résistance, 27 mai | Inchangé |
+| dim. 30 mai | Dunkerque : les Français que le film de Nolan oublie | Évacuation, 26 mai - 4 juin 1940 | Nouveau |
+| dim. 6 juin | Les espions : René Duchez | Débarquement, 6 juin 1944, jour même | Inchangé |
+| dim. 13 juin | Desaix à Marengo | 14 juin 1800 | Inchangé |
+| dim. 20 juin | La Hire à Patay | 18 juin 1429 | Inchangé |
+| dim. 27 juin | Jeanne Hachette à Beauvais | 27 juin 1472, jour même | Inchangé |
+| dim. 4 juillet | Jean Bart au Texel | 29 juin 1694 | Inchangé |
+| dim. 11 juillet | Surcouf et la prise du Kent | Bicentenaire de sa mort, 8 juillet 1827 | Nouveau |
+| dim. 1er août | Saint-Exupéry, jusqu'au bout pour la France | Disparition, 31 juillet 1944 | Nouveau |
+| dim. 15 août | Provence 1944 et la libération de Marseille | Débarquement, 15 août 1944, jour même | Nouveau |
+| dim. 29 août | Napoléon III | Bataille de Sedan, 1er septembre 1870 | Nouveau |
+| dim. 5 septembre | Gallieni et les taxis de la Marne | Nuits du 6 au 8 septembre 1914 | Inchangé |
+| dim. 19 septembre | L'enlèvement de Jean V de Bretagne (à confirmer) | Pas d'anniversaire proche ; angle à trouver | Nouveau |
+| dim. 3 octobre | Lépante : Romegas et les Français absents | 7 octobre 1571 | Nouveau |
+| dim. 10 octobre | La bataille d'Hastings | 14 octobre 1066 | Nouveau |
+| dim. 17 octobre | Bonchamps et la grâce des prisonniers | 18 octobre 1793 | Nouveau |
+| dim. 31 octobre | Richelieu au siège de La Rochelle | Capitulation, 28 octobre 1628 | Nouveau |
+| dim. 21 novembre | Lasalle, Murat, Ney : les hommes d'exception de Napoléon | Ney rejoint Napoléon à Orcha, 20 novembre 1812 | Déplacé (était le 7 février) |
 
-**Dimanches libres :** 10, 17, 24, 31 janvier ; 14 février ; 7, 14, 21, 28 mars ; 4, 11, 18, 25 avril ; 16 mai ; 11, 18, 25 juillet ; 1, 8, 15, 22, 29 août ; 12, 19, 26 septembre ; 3, 10, 17, 24, 31 octobre ; 7 novembre.
+**Dimanches libres :** 10, 17, 24, 31 janvier ; 14 février ; 7, 21 mars ; 4, 11, 25 avril ; 2 mai ; 18, 25 juillet ; 8, 22 août ; 12, 26 septembre ; 24 octobre ; 7, 14, 28 novembre ; 5, 12, 19, 26 décembre.
 
 ## Groupe 1 : sujets forts, à traiter
 
@@ -98,14 +112,14 @@
 - **À vérifier** : transcription exacte de la radio de Pouget, passé de Pouget auprès de Navarre et date de son saut, charge de la mine (1 ou 2 tonnes), nombre de volontaires (680 à 750), pertes et captivité, évadés d'Isabelle.
 - **Contrôle du 2 janvier 2027** : le journal de marche du 7 mai (Theatrum Belli) confirme la radio : Pouget écoute la chanson jusqu'au couplet, puis tire 3 balles dans le poste. « Terminé pour moi » non retrouvé cette fois : ne pas l'utiliser sans source (livre de Pouget, Nous étions à Diên Biên Phu). Mine d'Éliane 2 : 2 tonnes selon Theatrum Belli. Volontaires non brevetés : 680 (Chemins de mémoire) ou 709. Prisonniers : plus de 10 000, dont environ 3 300 libérés (Lumni) ; plus de 60 % de morts (F. Cochet).
 
-### Nouveaux sujets retenus, à placer plus tard dans le calendrier
+### Nouveaux sujets retenus (dates : voir le calendrier 2027)
 
 **Le général Marbot : sa vie, un exemple de l'héroïsme sous Napoléon** (1782-1854)
 
 - **Angle** : sa vie entière, avec Eylau (8 février 1807) comme scène centrale. Étapes : Gênes et la mort de son père, Eylau, Ratisbonne avec Lannes (1809), la flèche de Leipzig (1813), le coup de lance de Waterloo (1815), le legs de Napoléon et les Mémoires. 13 blessures.
 - **Eylau** : le 14e de ligne est encerclé sur un monticule. Deux officiers envoyés avant lui ont disparu. Marbot traverse les Cosaques sabre au fourreau sur sa jument Lisette, reçoit l'aigle du régiment condamné, est paralysé par le vent d'un boulet, et Lisette le sort de la mêlée. Laissé pour mort et dépouillé dans la neige, il est sauvé parce qu'un valet reconnaît sa pelisse.
 - **Phrase** (Mémoires, tome 1) : « Je ne vois aucun moyen de sauver le régiment ; retournez vers l'Empereur, faites-lui les adieux du 14e de ligne, qui a fidèlement exécuté ses ordres. »
-- **Statut** : retenu comme sujet à part entière (30 décembre 2026), sans date.
+- **Statut** : retenu comme sujet à part entière (30 décembre 2026), placé le 7 février 2027.
 - **Prudence** : Mémoires en partie romancés. Marc Bloch conteste la traversée du Danube à Mölk (1809) : ne pas la raconter comme un fait. Attribuer le récit d'Eylau à Marbot (« selon ses Mémoires »).
 - **YouTube** : « général marbot » moins de 750/mois. Christopher Lannes a fait 167 845 vues sur ce récit (décembre 2022, 21 min).
 - **Source** : texte intégral sur gutenberg.org (n° 36909, 36910, 36911).
@@ -115,7 +129,7 @@
 - **Histoire** : les Penthièvre, menés par Marguerite de Clisson, capturent le duc par un guet-apens et l'enferment pour lui arracher son duché. Son épouse Jeanne de France rallie les barons bretons et fait assiéger Champtoceaux (mai à juillet 1420). Le duc est libéré, la forteresse rasée.
 - **Angle à trouver** : Jeanne de France en héroïne ? Lien possible avec Arthur de Richemont, frère de Jean V (Patay, Formigny). Pas de phrase célèbre trouvée.
 
-**Richelieu, le méchant de Dumas au service de la France** (retenu, sans date)
+**Richelieu, le méchant de Dumas au service de la France** (retenu, placé le 31 octobre 2027)
 
 - **Angle** : un homme qui a fait passer l'État avant tout, contre l'image fabriquée par Dumas. Les révoltes paysannes écrasées et les exécutions de grands seigneurs sont dites et replacées dans leur époque.
 - **Plan** : 1. son accession et son rôle dans l'État ; 2. le siège de La Rochelle, au centre ; 3. sa stature d'homme d'État (paix d'Alès, journée des Dupes) ; 4. Corbie et la fin.
@@ -128,7 +142,7 @@
 - **Prudence** : la ville passe de 18 000 ou 28 000 habitants à environ 5 000, selon les sources. Réhabiliter sans blanchir, et donner sa place au maire Jean Guiton.
 - **YouTube** : « cardinal de richelieu » moins de 750/mois ; « histoire de france » ~129 000/mois. Une vidéo de 2 min sur la famine du siège a fait 802 000 vues (horror humanum est).
 
-**Bonchamps, l'homme qui a voulu la paix face à une République sanguinaire** (18 octobre 1793) (retenu, sans date ; titre provisoire, à retravailler)
+**Bonchamps, l'homme qui a voulu la paix face à une République sanguinaire** (18 octobre 1793) (retenu, placé le 17 octobre 2027 ; titre provisoire, à retravailler)
 
 - **Plan voulu par l'utilisateur** :
   1. Un homme qui ne voulait pas reprendre les armes, et les raisons qui l'y ont poussé.
@@ -151,7 +165,7 @@
 - **À vérifier avant le script** : texte original de la lettre de Merlin, ordres de Turreau, nombre de prisonniers (de 4 000 à 7 000 selon les sources).
 - **YouTube** : « guerre de vendée » moins de 750/mois, « vendée » ~37 000/mois, « révolution française » ~44 000/mois. Concurrence très faible sur Bonchamps.
 
-**Charette, le dernier chef vendéen : abattu jamais** (retenu, sans date)
+**Charette, le dernier chef vendéen : abattu jamais** (retenu, placé le 28 mars 2027)
 
 - **Qui** : François-Athanase Charette de La Contrie (1763-1796), chef du Marais breton. À ne pas confondre avec son petit-neveu Athanase (1832-1911).
 - **Plan** :
@@ -170,7 +184,7 @@
 - **Sans doublon avec Bonchamps** : ne pas refaire Cholet, le Marillais ni le débat sur le génocide.
 - **Date possible** : autour du 29 mars.
 
-**Lépante : les Français que le roi n'avait pas envoyés, avec Romegas, le corsaire de Malte** (7 octobre 1571) (retenu, sans date)
+**Lépante : les Français que le roi n'avait pas envoyés, avec Romegas, le corsaire de Malte** (7 octobre 1571) (retenu, placé le 3 octobre 2027)
 
 - **Plan voulu par l'utilisateur** :
   1. La situation globale (Chypre, Famagouste, août 1571) et la France en retrait.
@@ -285,7 +299,7 @@
 - **À ne pas répéter** : Tom Morel et les Glières sont déjà dans la vidéo sur les résistants (23 mai) ; ici, une seule scène.
 - **YouTube** : « débarquement de provence » moins de 750 recherches/mois, mais fortes vues : La Folle Histoire 617 000, Champs de Bataille 236 000 et 103 000, un Short à 126 000. Date idéale : autour du 15 août.
 
-**Napoléon III : l'empereur qu'on nous a appris à détester** (1808-1873) (gardé, sans date ; titre provisoire)
+**Napoléon III : l'empereur qu'on nous a appris à détester** (1808-1873) (gardé, placé le 29 août 2027 ; titre provisoire)
 
 - **Angle** (voulu par l'utilisateur) : montrer avant tout l'évolution du pays sous son règne, de la France qu'il prend en main à celle qu'il laisse. Les critiques trouvent leur réponse au fil du récit, sans excuser le coup d'État.
 - **Phrase** (derniers mots au docteur Conneau, 9 janvier 1873) : « N'est-ce pas que nous n'avons pas été des lâches à Sedan ? » Plusieurs versions : texte exact à vérifier.
