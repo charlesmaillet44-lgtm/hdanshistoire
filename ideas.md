@@ -60,6 +60,11 @@
 | **Narvik** | Mai 1940 | Béthouart, Monclar (13e DBLE) | Un port de l'Arctique est repris aux Allemands, puis évacué car la France s'effondre. | Même 13e DBLE que Bir Hakeim. « narvik » ~47 800/mois (surtout hors France), aucun outlier en français. |
 | **Siège de Lille** | Fin mai 1940 | Général Molinié | Environ 40 000 Français encerclés retiennent plusieurs divisions allemandes pendant Dunkerque, et reçoivent les honneurs de la guerre. | Effacer les insignes nazis. |
 | **Île de Sein** | Juin 1940 | Les hommes de l'île | Plus de 120 hommes partent en bateau rejoindre de Gaulle. | Attribuée à de Gaulle : « L'île de Sein est donc le quart de la France. » |
+| **Marin la Meslée** | 12 mai 1940 | Edmond Marin la Meslée (GC I/5) | Cinq pilotes français sur Curtiss attaquent deux vagues de Stukas près de Sedan. | Accroche du sujet : « Mais où sont nos avions ? » Fiche détaillée plus bas. |
+
+- **Progression** : ceux qui ont gagné des combats en 1940 (Marin la Meslée, Narvik), ceux qui ont tenu pour ralentir l'ennemi (Molinié à Lille), ceux qui sont partis pour reconstruire (île de Sein), ceux qui se sont battus jusqu'au bout (Marin la Meslée, tué en Alsace en février 1945 : il ouvre et ferme la vidéo).
+- **Message** : à partir de 1940, il y a eu la France de Pétain et de la collaboration, celle des pacifistes des années 1930, mais aussi une France qui a voulu résister pendant la défaite et jusqu'au bout.
+- **Prudence** : ne pas confondre pacifistes et collaborateurs, certains pacifistes ont résisté.
 
 **D. Les résistants de la Seconde Guerre mondiale**
 
@@ -91,6 +96,7 @@
 - **Geneviève de Galard** : seule infirmière militaire du camp, à placer entre la Marseillaise et les volontaires.
 - **En réserve** : Lalande (Narvik, Bir Hakeim, puis Isabelle) ; Bigeard et la reprise d'Éliane 1.
 - **À vérifier** : transcription exacte de la radio de Pouget, passé de Pouget auprès de Navarre et date de son saut, charge de la mine (1 ou 2 tonnes), nombre de volontaires (680 à 750), pertes et captivité, évadés d'Isabelle.
+- **Contrôle du 2 janvier 2027** : le journal de marche du 7 mai (Theatrum Belli) confirme la radio : Pouget écoute la chanson jusqu'au couplet, puis tire 3 balles dans le poste. « Terminé pour moi » non retrouvé cette fois : ne pas l'utiliser sans source (livre de Pouget, Nous étions à Diên Biên Phu). Mine d'Éliane 2 : 2 tonnes selon Theatrum Belli. Volontaires non brevetés : 680 (Chemins de mémoire) ou 709. Prisonniers : plus de 10 000, dont environ 3 300 libérés (Lumni) ; plus de 60 % de morts (F. Cochet).
 
 ### Nouveaux sujets retenus, à placer plus tard dans le calendrier
 
@@ -180,6 +186,144 @@
 - **Prudence** : rôle exact de Romegas discuté (galère de Malte, ou galère amirale du pape avec Colonna). Ne pas dire que les Français ont gagné la bataille. Les Ottomans reconstruisent leur flotte et gardent Chypre. Pas de phrase de Romegas trouvée. « Pends-toi, brave Crillon » : billet douteux, sans lien avec Lépante.
 - **YouTube** : « bataille de lépante » moins de 750/mois ; vidéos françaises trouvées de 2 500 à 28 600 vues ; très gros scores à l'étranger (1,4 million en espagnol).
 - **Date possible** : autour du 7 octobre.
+
+**La bataille d'Hastings : le jour où la France et la Bretagne ont soumis l'Angleterre** (14 octobre 1066)
+
+- **Angle** : la minute où tout bascule. L'aile gauche bretonne cède, l'armée croit Guillaume mort et recule. Il ôte son casque, se montre et arrête la fuite.
+- **Phrase** (Guillaume de Poitiers, traduction Guizot) : « Voyez-moi tous. Je vis et je vaincrai, Dieu aidant. »
+- **Déroulé** :
+  1. Accroche : la rumeur de la mort du duc, l'armée recule.
+  2. Les enjeux : la couronne d'Édouard, le serment d'Harold (version normande), la bannière du pape.
+  3. L'attente du vent (Dives, puis Saint-Valery), la traversée, le navire de Guillaume seul en mer ; Harold vainqueur à Stamford Bridge le 25 septembre ; débarquement à Pevensey le 28.
+  4. La bataille : la cuirasse à l'envers, Taillefer, le mur de boucliers, la panique de l'aile bretonne, le casque et la phrase, les poursuivants encerclés.
+  5. La ruse : la vraie fuite inspire deux fuites simulées ; trois chevaux tués sous Guillaume ; mort d'Harold ; Eustache blessé pendant la poursuite.
+  6. La fin : la mère d'Harold offre son poids en or ; couronnement à Noël et incendie ; ravage du nord (hiver 1069-1070) ; la tapisserie de Bayeux.
+- **Participants** : Guillaume, Alain le Roux (Bretons), Eustache de Boulogne (Français et Flamands), Eudes de Bayeux, Taillefer ; en face, Harold et ses deux frères ; au nord, Harald de Norvège et Tostig.
+- **Second rôle** : Taillefer, le jongleur qui demande à frapper le premier coup en chantant Roland (Wace, environ un siècle plus tard : légende possible).
+- **Prudence** : Guillaume de Poitiers est le chapelain du duc, donc partial. Effectifs discutés (environ 7 000 à 8 000 hommes par camp). Flèche dans l'œil d'Harold contestée. Guillaume est duc de Normandie, et son armée compte aussi des Bretons, des Flamands et des Français. Ce n'est pas un inconnu : le moment est oublié, pas l'homme.
+- **Actualité** : tapisserie de Bayeux exposée à Londres jusqu'au 11 juillet 2027, retour prévu à l'automne ; millénaire de la naissance de Guillaume en 2027.
+- **YouTube** : « guillaume le conquérant » moins de 750/mois. Vidéos françaises de 352 000 vues (La Folle Histoire) et 698 000 vues (Questions d'Histoire) ; en anglais, plus de 2 millions.
+- **Sources** : Guillaume de Poitiers, Gutenberg n° 64008 (p. 400 à 410) ; Wace, Gutenberg n° 41163.
+- **Date possible** : autour du 14 octobre.
+
+**La prise du Kent par Surcouf : la leçon des Français aux Anglais** (7 octobre 1800)
+
+- **Angle** : accent sur l'héroïsme et le panache de Surcouf. La traite est dite rapidement et clairement : ce n'est pas un ange.
+- **Phrase** : « Vous, les Français, vous vous battez pour l'argent ; nous, pour l'honneur. — Chacun se bat pour ce qui lui manque. » Prêtée à Surcouf, sans preuve ; aussi attribuée à Duguay-Trouin, un siècle plus tôt. Autre version : un dîner après la paix.
+- **Déroulé** : 1. la réplique, sans la réponse (accroche) ; 2. le gamin de Saint-Malo, et son passage sur les navires négriers (bref) ; 3. le corsaire : le Triton (29 janvier 1796), pris à 19 contre 150 ; 4. le Kent, face à face inégal, l'abordage, la défaite des Anglais ; 5. la phrase complète (et le doute sur son origine) ; 6. l'offre de Bonaparte refusée, l'armateur, la mort en 1827 ; 7. bilan : les navires qui portent son nom, l'héritage et l'imaginaire du corsaire.
+- **À vérifier avant le script** : la liste des navires nommés Surcouf (dont le croiseur sous-marin disparu en 1942 et la frégate actuelle).
+- **Chiffres du Kent** : la Confiance, 18 à 24 canons, 150 à 160 hommes ; le Kent, 26 à 40 canons, jusqu'à 437 personnes à bord. Pertes : anglaises 11 à 15 morts et 30 à 44 blessés ; françaises 3 à 5 morts. Capitaine Rivington tué.
+- **Prudence** : traite négrière avant l'abolition de 1794, puis illégale après 1815 (2 expéditions avérées, 4 soupçonnées selon une source) : à dire clairement. Duel contre les officiers prussiens : probablement une légende.
+- **YouTube** : « surcouf » environ 17 800 recherches/mois, mais en partie pour le sous-marin et le jeu World of Warships. Vidéos françaises de 128 000 à 299 000 vues.
+
+**Jean Gabin : la star qui a quitté Hollywood pour un char** (1904-1976)
+
+- **Angle** : l'homme avant les batailles, qui servent seulement à montrer qui il est et son engagement pour la France. Au centre, sa phrase : être en règle avec lui-même. Ne pas idéaliser le char. Gabin, star connue, symbole du Français qui refuse l'occupation et entre, à sa manière, dans une résistance moins flamboyante que celle de De Gaulle, mais une résistance quand même. Il avait peur du feu et d'être enfermé, et demande pourtant un char, sous son vrai nom, Jean Moncorgé.
+- **Phrase** (confiée à son biographe André Brunelin) : « Je partais avec le sentiment que j'allais laisser ma peau dans cette guerre, que pourtant je voulais faire pour être en règle avec moi-même. »
+- **Déroulé** : 1. un acteur claustrophobe entre dans un char (accroche) ; 2. Moncorgé devient Gabin (Pépé le Moko, La Grande Illusion, Le Quai des brumes) ; 3. 1941, refus de tourner pour les Allemands, Hollywood, Marlene Dietrich ; 4. avril 1943, l'engagement, puis l'Élorn attaqué au large du cap Ténès ; 5. le Souffleur II, Royan, l'Allemagne, Berchtesgaden ; 6. le retour, cheveux blancs, oublié, puis Touchez pas au grisbi (1954) ; 7. les cendres dispersées en mer d'Iroise par la Marine (novembre 1976).
+- **Prudence** : son rôle à Royan fut modeste (nettoyage de la poche, selon le conducteur de son char) ; ne pas dire qu'il a libéré Royan. Cheveux blanchis en quatre jours : récit familial. Date du défilé qu'il regarde du balcon (18 juin ou 14 juillet 1945) et date de la dispersion des cendres (18 ou 19 novembre) discutées.
+- **Droits** : pas d'extraits de films ni d'affiches ; dessins uniquement.
+- **YouTube** : « jean gabin » environ 25 500 recherches/mois (+66 %), concurrence 35. Même angle déjà pris par plusieurs petites chaînes fin décembre 2026.
+
+**Saint-Exupéry : un aviateur, jusqu'au bout pour la France** (1900-1944)
+
+- **Angle** : l'homme. Accent sur sa jeunesse et sur le pionnier, à une époque où les avions étaient encore peu sûrs et très meurtriers. Un Français qui refusait la guerre et refusait Vichy, sans choisir De Gaulle, et qui a lutté à sa manière contre l'occupation et l'Allemagne nazie, d'Arras jusqu'à sa disparition. Garder le mystère, la poésie et l'engagement absolu : l'aviation, les rêves, les écrits, la volonté d'une France libre et débarrassée de la guerre.
+- **Phrase** (lettre à Pierre Dalloz, 30 juillet 1944, trouvée sur sa table après sa disparition) : « Si je suis descendu, je ne regretterai absolument rien. […] Moi, j'étais fait pour être jardinier. »
+- **Déroulé** : 1. la lettre sur la table, 31 juillet 1944 (accroche) ; 2. l'Aéropostale : Cap Juby (1927-1928), les pilotes otages, Guillaumet dans les Andes (juin 1930) ; 3. Arras, 23 mai 1940, avec Dutertre et Mot ; 4. New York : ni Vichy ni De Gaulle, l'appel à l'union de novembre 1942, Le Petit Prince (avril 1943) ; 5. trop vieux, interdit de vol, il obtient cinq missions et en fait neuf ou dix ; 6. la disparition, la gourmette (1998), l'épave près de Riou ; 7. le rayonnement : Le Petit Prince, traduit dans le monde entier. Développer la jeunesse et l'Aéropostale ; aller plus vite sur d'autres parties.
+- **Prudence** : ne pas en faire un gaulliste ni un vichyste (nommé au Conseil national sans son accord, il refuse). Cause de la chute inconnue : témoignage de Horst Rippert non confirmé. Départ de Borgo (Corse).
+- **Droits** : œuvres protégées en France jusqu'en 2032 ou 2033, personnage du Petit Prince déposé comme marque. Ne pas dessiner le Petit Prince ni reprendre les aquarelles ; citations courtes avec la source.
+- **À espacer de Gabin** : même ressort (quitter l'Amérique pour se battre, malgré l'âge).
+- **YouTube** : « antoine de saint-exupéry » environ 17 500 recherches/mois ; « le petit prince » environ 47 500 (+32 %). Référence française : Mamytwink, 1,06 million de vues, sur la disparition.
+
+**Marin la Meslée : l'as oublié de 1940** (12 mai 1940, ciel de Sedan et de Bouillon) (gardé, à traiter dans le sujet C « La débâcle de 1940 et les hommes qui ont voulu tenir »)
+
+- **Angle** : le combat contre les Stukas, au troisième jour de l'offensive allemande. La France perd la bataille au sol, mais des pilotes se battent et gagnent des combats.
+- **Héros** : Edmond Marin la Meslée (Valenciennes, 5 février 1912 - Dessenheim, 4 février 1945), groupe de chasse I/5, sur Curtiss H-75. 16 victoires homologuées, premier as français de la campagne de France.
+- **Phrase** (général Bouscat, éloge funèbre à Dole, 26 février 1945) : « Marin la Meslée, je ne salue pas en vous un mort. » Ce n'est pas une phrase de lui : aucune trouvée pour l'instant, à chercher.
+- **Déroulé** : 1. « Mais où sont nos avions ? » (accroche) ; 2. l'étudiant en droit devenu pilote ; 3. le Curtiss et le capitaine Accart ; 4. le 12 mai 1940, deux vagues de Stukas, avec Rey, Perina, Penzini et Morel ; 5. six semaines, 16 victoires, et pourtant la défaite ; 6. l'Afrique du Nord, novembre 1942, puis le retour au combat ; 7. Alsace, 4 février 1945, abattu par la flak la veille de ses 33 ans ; l'étoile de Dessenheim.
+- **Prudence** : le 12 mai, 11 victoires sûres et 6 probables revendiquées ; pertes réelles allemandes bien plus basses (de 1 à 6 Stukas selon les sources). Pour lui, 2 ou 3 Stukas ce jour-là. En novembre 1942, son groupe, sous Vichy, a combattu les Américains au Maroc : à dire. 218 ou 232 missions. Le combat n'a pas changé l'issue de la bataille.
+- **YouTube** : nom très peu traité (une vidéo française dédiée, 606 vues). Le thème marche : 200 000 vues (D-Mystif), 126 000 vues (LaGloireFrancaise).
+
+**Dunkerque 1940 : les Français que le film de Nolan laisse derrière lui** (26 mai - 4 juin 1940) (gardé)
+
+- **Angle** : au début du film, un soldat français laisse passer le héros anglais à une barricade : « Allez, Anglais. Bon voyage. » Le film suit l'Anglais. La vidéo reste avec le Français.
+- **Héros** : le général Louis Janssen, 12e division d'infanterie motorisée, chargé de tenir l'est de Dunkerque, tué au fort des Dunes le 2 juin 1940. Avec lui, les soldats et marins anonymes.
+- **Phrase** (général von Küchler, 18e armée allemande, citée par Dominique Lormier) : « Dunkerque m'apporte la preuve que le soldat français est l'un des meilleurs du monde. » Texte d'origine à vérifier. En réserve, l'amiral Abrial au général Alexander : « Votre décision déshonore l'Angleterre. »
+- **Déroulé** : 1. la barricade du film, et la question : que sont devenus ces hommes ? (accroche) ; 2. l'évacuation commence ; les Français retiennent les Allemands (partie à développer) ; 3. 31 mai, bastion 32 : la rupture entre Abrial et Alexander ; 4. Janssen tient l'est de Dunkerque, puis meurt au fort des Dunes le 2 juin ; 5. bilan : les marins français morts (Bourrasque, Siroco, Foudroyant), la dernière nuit, 35 000 à 40 000 prisonniers ; 6. les évacués : au 31 mai, environ 150 000 Britanniques et 15 000 Français ; au total 338 226, dont environ 123 000 Français, presque tous partis ensuite ; 7. fin sur la phrase de Küchler.
+- **Abrial et Alexander** : Gort avait promis par lettre à Abrial trois divisions britanniques sous ses ordres. Il rentre en Angleterre le 31 mai et passe le commandement à Alexander, qui dit avoir reçu l'ordre oral de rembarquer et refuse de les laisser. Pour Abrial, c'est une parole rompue : « Votre décision déshonore l'Angleterre. » (phrase trouvée en anglais seulement, texte français à chercher). Alexander retarde ensuite son départ : les derniers Britanniques partent dans la nuit du 2 au 3 juin.
+- **Petits bateaux civils** : oui, environ 700 « little ships » (chalutiers, yachts, vedettes, remorqueurs), une partie avec des équipages civils, d'autres avec des marins de la Royal Navy. Surtout des navettes des plages vers les grands navires. Environ 98 800 hommes partis des plages, 239 400 du port. Des chalutiers français et belges y étaient aussi.
+- **Priorité aux Britanniques** : vrai au début, par les ordres (chacun devait embarquer les siens), pas par un tri selon la langue. Des Français ont été refoulés, parfois sous la menace. Partage à égalité ordonné le 31 mai, appliqué surtout à partir du 1er juin. Ne pas accuser les pêcheurs : rien ne montre qu'ils triaient. Écrire « les Britanniques », pas « les Anglo-Saxons ».
+- **Consigne pour les little ships** : passage court, en hommage aux civils. Évoquer le désaccord : l'Amirauté britannique raisonne pays par pays et pense d'abord aux siens, les Français cherchent à sauver l'ensemble des forces alliées. Dire que le départ à égalité arrive bien plus tard. À vérifier avant le script : des navires français ont-ils bien évacué des Alliés sans distinction (chiffres) ?
+- **Prudence** : le film minimise les Français mais ne les efface pas (barricade, faux Anglais « Gibson », Bolton qui reste « pour les Français »). Nolan raconte un point de vue britannique. Environ 123 000 Français évacués sur 338 226, en grande partie par des navires britanniques ; des Britanniques ont aussi tenu le périmètre. Abrial a ensuite servi Vichy. Ne pas utiliser d'extraits du film.
+- **YouTube** : « dunkerque 1940 » environ 9 650 recherches/mois (+106 %). Concurrence : Cap-hornier, « les Français oubliés de l'opération Dynamo » (82 000 vues, 48 min, février 2026). Le face-à-face avec le film est notre différence.
+
+**Les Dardanelles : les Français oubliés de Gallipoli** (18 mars 1915) (gardé pour l'instant ; angle à préciser si un meilleur apparaît)
+
+- **Angle** : l'attaque navale du 18 mars 1915, vue depuis les cuirassés français. Le monde se souvient des Australiens ; il est mort plus de Français que d'Australiens dans cette campagne.
+- **Héros** : le contre-amiral Émile Guépratte, « le mangeur de feu » (Suffren), et le capitaine de vaisseau Rageot de la Touche, commandant du Bouvet, mort avec son navire.
+- **Phrase** (Guépratte à l'amiral de Robeck, qui lui demande son poste) : « Le premier au danger : l'avant-garde. » Moment exact à vérifier (mémoires de Guépratte, L'expédition des Dardanelles, Payot, 1935). En réserve, attribuée à Rageot de la Touche : « Il y aura trop de morts. Si le commandant n'en était pas, que dirait la France ? »
+- **Déroulé** : 1. Gallipoli, une bataille australienne ? (accroche) ; 2. le plan de Churchill : forcer le détroit, atteindre Constantinople, aider la Russie ; 3. Guépratte et ses quatre vieux cuirassés (Suffren, Bouvet, Gaulois, Charlemagne) ; 4. 18 mars : le duel contre les forts ; 5. le Bouvet touche une mine et coule en deux minutes environ ; 6. Irresistible et Ocean coulés, la flotte se retire ; 7. les Français à terre, d'avril 1915 à janvier 1916 (Koum Kaleh, Sedd-ul-Bahr), dont beaucoup de tirailleurs sénégalais ; 8. bilan et cimetière français.
+- **Contexte** : front bloqué en France ; l'Empire ottoman, allié de l'Allemagne depuis l'automne 1914, ferme le détroit et coupe la Russie de ses alliés par la mer Noire ; la Russie demande de l'aide en janvier 1915 ; Churchill fait adopter le 13 janvier un plan par la mer seule, malgré les réserves de Fisher et de Joffre.
+- **Forces du 18 mars** : amiral de Robeck (qui vient de remplacer Carden), 16 à 18 cuirassés selon les sources, dont 4 français. En face : forts, batteries mobiles et champs de mines ; une ligne d'une vingtaine de mines (20 ou 26) posée le 8 mars par le petit mouilleur Nusret, non repérée.
+- **Enjeu** : passer le détroit, menacer Constantinople, sortir les Ottomans de la guerre, ravitailler la Russie, entraîner les Balkans.
+- **Conséquences** : abandon du passage par la mer, débarquement du 25 avril, évacuation en décembre 1915 et janvier 1916 ; Churchill quitte l'Amirauté en mai 1915 ; les Ottomans restent en guerre et la Russie reste isolée ; essor de Mustafa Kemal ; mémoire nationale en Australie, Nouvelle-Zélande et Turquie ; troupes françaises vers Salonique.
+- **Prudence** : c'est une défaite, Guépratte n'a pas retourné la bataille. Bouvet : 639 à 648 morts, 50 à 75 survivants selon les sources. Français morts dans la campagne : 10 000 à 15 000, contre environ 8 700 Australiens. Dire aussi le courage des Ottomans, qui défendaient leur pays.
+- **YouTube** : « dardanelles » environ 13 250 recherches/mois (concurrence 33) ; « gallipoli » environ 217 000, surtout à l'étranger (sous-titres anglais et turcs utiles). En français : Souvenir Français 40 000 vues (57 min), RTL 27 000, L'Histoire en capsule 24 000 (chaîne de 1 200 abonnés). L'angle « Français oubliés » est peu traité.
+
+**Provence 1944 : le débarquement des Français** (15-28 août 1944) (gardé)
+
+- **Angle** : loin de la Normandie, une opération à majorité française, qui libère Toulon et Marseille avec environ un mois d'avance, pendant que des résistants se soulèvent ou se libèrent seuls (Marseille, Haute-Savoie).
+- **Héros** : le général de Monsabert (3e division d'infanterie algérienne), qui lance ses troupes vers Marseille insurgée malgré les réticences de De Lattre. De Lattre commande l'armée B.
+- **Phrase** (télégramme de De Lattre à De Gaulle, 28 août 1944) : « Aujourd'hui J+13, dans le secteur de mon armée, il ne reste plus un Allemand autre que mort ou captif. » Variantes selon les sources, texte exact à vérifier.
+- **Point sur le résistant Pierre Chaix-Bryan**, guide des tirailleurs vers la basilique.
+- **Consignes** : montrer la volonté des Français de participer eux-mêmes et d'être majoritaires dans un débarquement, sans minimiser les Américains, à qui l'on rend hommage. Hommage aussi aux soldats d'outre-mer et des colonies : pieds-noirs, Algériens, Marocains, Sénégalais. Montrer que le soulèvement existe avant le débarquement.
+- **Déroulé** : 1. tout le monde connaît le 6 juin, qui connaît le 15 août ? (accroche) ; 2. le soulèvement déjà là : les Glières (mars, puis parachutage du 1er août), la Haute-Savoie libérée par ses seules forces le 19 août ; 3. qui débarque : les Américains de Patch, l'armée B et ses hommes venus d'Afrique ; 4. 15 août, côte du Var, de Cavalaire à Saint-Raphaël ; 5. Aix : des résistants prennent la mairie le 20 août, la 3e division américaine entre le 21 ; 6. Marseille se soulève, Monsabert fonce ; 7. Notre-Dame de la Garde, 25 août (point culminant, voir ci-dessous) ; 8. Toulon et Marseille libres, le télégramme, la jonction du 12 septembre, et l'oubli.
+- **Notre-Dame de la Garde, 25 août 1944** : Monsabert engage les 1re et 2e compagnies du 7e régiment de tirailleurs algériens, avec les chars du 2e cuirassiers. Montée par les rues Vauvenargues et Cherchell. Le char Jourdan saute sur une mine ; le char Jeanne d'Arc est touché, trois hommes de l'équipage meurent (le char est toujours exposé sur place). Le résistant Pierre Chaix-Bryan guide des tirailleurs par un passage de la rue Jules-Moulet, inconnu des Allemands. Le tirailleur Ahmed Litim tombe au pied de la colline. Vers 15 h 30 - 16 h, la basilique est prise et le drapeau tricolore hissé. Les Allemands de l'Angélus tirent encore jusqu'au 27 août. À vérifier : chef de la section (Audibert, Ripoll ou Pichavant), cause de la perte du char, mots du capitaine à Mgr Delay (page du diocèse de Marseille).
+- **Aucun autre sujet sur Notre-Dame de la Garde** trouvé dans le dépôt le 2 janvier 2027.
+- **Signal YouTube** : Short « Les étrangers ont libéré Marseille » (27 décembre 2026), 164 000 vues en six jours sur une chaîne de 6 400 abonnés.
+- **Prudence** : majorité française sur l'ensemble (230 000 à 260 000 sur environ 350 000), mais trois divisions américaines forment l'essentiel de la première vague. Les Glières n'ont pas libéré de territoire : défaite en mars, puis symbole et terrain de parachutage. Une grande part de l'armée B venait d'Afrique : tirailleurs algériens, marocains, sénégalais. Effacer les insignes nazis.
+- **À ne pas répéter** : Tom Morel et les Glières sont déjà dans la vidéo sur les résistants (23 mai) ; ici, une seule scène.
+- **YouTube** : « débarquement de provence » moins de 750 recherches/mois, mais fortes vues : La Folle Histoire 617 000, Champs de Bataille 236 000 et 103 000, un Short à 126 000. Date idéale : autour du 15 août.
+
+**Napoléon III : l'empereur qu'on nous a appris à détester** (1808-1873) (gardé, sans date ; titre provisoire)
+
+- **Angle** (voulu par l'utilisateur) : montrer avant tout l'évolution du pays sous son règne, de la France qu'il prend en main à celle qu'il laisse. Les critiques trouvent leur réponse au fil du récit, sans excuser le coup d'État.
+- **Phrase** (derniers mots au docteur Conneau, 9 janvier 1873) : « N'est-ce pas que nous n'avons pas été des lâches à Sedan ? » Plusieurs versions : texte exact à vérifier.
+- **Seconde phrase** (discours de Bordeaux, 9 octobre 1852) : « L'Empire, c'est la paix. » Promesse non tenue, à opposer à ses guerres. La suite du discours énumère son plan : terres à défricher, routes, ports, canaux, chemins de fer (texte sur Wikisource).
+- **Déroulé** : 1. la France de 1848 et l'homme qui la prend en main : élu président le 10 décembre 1848 avec environ 74 % des voix ; 2. le coup d'État du 2 décembre 1851, sans l'excuser ; 3. redresser le pays : les rails, Paris, la grève, les écoles ; 4. les guerres gagnées : Crimée, puis Italie ; 5. le Mexique, en bref : le tournant ; 6. la réforme de l'armée, vidée de son contenu ; 7. Sedan et la chute de l'Empire ; 8. fin : Sedan annonce la Première Guerre mondiale.
+- **Fil du personnage (à partir du point 4, voulu par l'utilisateur)** : un homme ambivalent. Humain, il ne supporte pas le sacrifice des autres ; faible, il hésite et se laisse conduire. Contraste avec Napoléon Ier, qui tenait quoi qu'il arrive. Conclusion de l'auteur : peut-être l'un des chefs les plus humains de la France, mais cette humanité et ces hésitations ont favorisé sa défaite.
+- **Scènes qui montrent ce caractère** : inondations de 1856 (il gagne Tarascon en barque) ; larmes sur le champ de bataille de Solférino (rapportées par Herodote.net et Dunant*) ; paix de Villafranca alors qu'il est vainqueur ; août 1870, malade, il cède le commandement et renonce à rentrer à Paris sous la pression du gouvernement de Palikao ; Sedan.
+- **Phrase clé possible, à Sedan** : « Je ferai tuer 20 000 ou 30 000 soldats de plus. Je n'en ai pas le droit. » Rapportée par une source : texte exact et origine à vérifier avant de la retenir.
+- **Objections à prévoir** : le coup d'État et ses déportés, le Mexique et les conquêtes coloniales contredisent « le plus humain ». Présenter cette idée comme un avis de l'auteur. La défaite de 1870 vient aussi de l'impréparation, du commandement, de l'intendance, de l'absence d'alliés et de la supériorité prussienne.
+- **1848** : révolution de février, ateliers nationaux (environ 117 000 inscrits en juin), insurrection ouvrière du 23 au 26 juin (environ 4 000 morts chez les insurgés selon Larousse).
+- **Crimée (1854-1856)** : avec les Britanniques et les Ottomans, contre la Russie, qui a occupé les Principautés danubiennes en juillet 1853. Alma (20 septembre 1854*), siège de Sébastopol, prise de Malakoff le 8 septembre 1855 par la division de Mac-Mahon, zouaves en tête. « J'y suis, j'y reste » lui est attribué. Traité de Paris, 30 mars 1856 : la paix se signe à Paris, la France redevient une puissance centrale. Prix : environ 95 000 morts français, dont 75 000 de maladie. L'empereur n'est pas sur place*.
+- **Italie (1859)** : avec le Piémont de Cavour, contre l'Autriche. L'empereur commande lui-même. Troupes amenées en train. Magenta (4 juin) : il manque d'être capturé. Solférino (24 juin) : environ 133 000 Franco-Sardes contre 150 000 Autrichiens, près de 40 000 tués, blessés ou disparus en tout. Bouleversé par le carnage et craignant la Prusse sur le Rhin, il arrête la guerre à Villafranca (11 juillet), sans consulter son allié. Cavour démissionne. Henri Dunant en tire l'idée de la Croix-Rouge. Nice et la Savoie deviennent françaises en 1860, après des plébiscites dont la régularité est contestée.
+- **Sedan (1er-2 septembre 1870)** : Mac-Mahon blessé vers 6 h ; Ducrot ordonne le repli, Wimpffen l'annule ; Bazeilles défendu par l'infanterie de marine ; charge de Margueritte ; drapeau blanc, capitulation le 2.
+- **Fin, à formuler avec soin** : Sedan mène à l'Empire allemand, à la perte de l'Alsace-Moselle et à 5 milliards de francs-or (traité de Francfort, 10 mai 1871). Dire que Sedan « annonce » 1914 ou « prépare le terrain », pas qu'il en est la cause directe : l'historien Jean-Jacques Becker conteste ce lien. Sedan est aussi le lieu de la percée allemande de mai 1940 (lien avec Marin la Meslée).
+- **Astérisque** : cité de mémoire, à contrôler.
+- **Critique et réponse** : « Napoléon le Petit » : pamphlet d'un exilé, publié en 1852, avant l'essentiel du règne. « Il n'a rien fait » : environ 3 600 km de voies ferrées fin 1851, plus de 17 000 à la fin ; grève autorisée (25 mai 1864) ; école de filles obligatoire dans les communes de plus de 500 habitants (loi Duruy, 10 avril 1867). « Il n'a pas préparé la guerre » : il lance la réforme de l'armée en septembre 1866, les députés la vident de son contenu en 1868. « Un lâche à Sedan » : il fait hisser le drapeau blanc pour épargner son armée encerclée.
+- **Critiques fondées, à garder** : coup d'État (plusieurs centaines de morts, environ 27 000 arrestations, plus de 6 000 déportés en Algérie) ; presse et opposition surveillées ; Mexique (environ 6 500 Français morts, surtout de maladie) ; guerres coloniales (Kabylie, Cochinchine) ; entrée en guerre en 1870.
+- **Prudence** : ses guerres ne sont pas toutes perdues (Crimée et Italie gagnées ; Mexique et 1870 perdus). Nice et la Savoie deviennent françaises en 1860. La « recherche de la mort » à Sedan est une interprétation. Son rôle personnel dans l'essor économique est discuté par les historiens. L'Algérie comme « royaume arabe » (1863) : projet vite défait.
+- **À vérifier** : pertes de Solférino selon les sources ; état de la France en 1848 (crise économique) ; attitude de l'empereur en juillet 1870 ; résultat du plébiscite du 8 mai 1870 ; rôle d'Eugénie ; « La classe ouvrière ne possède rien, il faut la rendre propriétaire » (*Extinction du paupérisme*, Wikisource ou Gallica).
+- **Lien** : Camerone (30 avril 1863) se passe pendant son expédition du Mexique. Programme du bac : première (1848-1871).
+- **YouTube** : « second empire » environ 20 300 recherches/mois dans le monde, « napoleon iii » environ 13 900 (+44 %), mais moins de 750 avec l'accent. Vidéos françaises trouvées : 2 700 à 5 600 vues ; « L'empereur MAL AIMÉ » (Histoire & histoires, 22 min) : 3 700 vues. Un Short américain : 1,67 million de vues.
+- **Dates possibles** : autour du 24 juin (Solférino), du 2 septembre (Sedan) ou du 9 janvier (sa mort).
+
+### Réserve d'idées : les thèmes du brevet et du bac (2 janvier 2027)
+
+À rouvrir si les idées manquent, si les vidéos deviennent trop semblables ou pour changer de thèmes. Rien n'est au calendrier. Liste complète, avec les sujets déjà tombés : `programmes-bac-brevet.docx`.
+
+**Thèmes du brevet** (* : rien encore chez nous) : Première Guerre mondiale ; révolutions russes* ; régimes totalitaires* ; crise des années 1930 et Front populaire* ; Seconde Guerre mondiale ; génocide des Juifs et des Tsiganes* ; Vichy et la Résistance ; refonder la République, 1944-1946* ; décolonisation (Diên Biên Phu) ; guerre froide* ; construction européenne* ; monde depuis 1989* ; Ve République* ; société française des années 1950 aux années 1980*.
+
+**Pistes de l'utilisateur, à fouiller plus tard**
+
+- **Les régimes totalitaires et la révolution russe** : angle à trouver.
+- **Spécial jeune De Gaulle : le lanceur d'alerte des années 1930.** Les renoncements successifs de la France face à l'Allemagne, et les alertes de De Gaulle : *Vers l'armée de métier* (mai 1934), ses lettres à Paul Reynaud, puis *L'Avènement de la force mécanique*, envoyé à 80 personnalités le 26 janvier 1940. À vérifier : ses réactions à la Rhénanie (1936) et à Munich (1938). Se place juste avant le sujet C (débâcle de 1940).
+- **La décolonisation** : chercher ce qui peut donner des vidéos, en plus de Diên Biên Phu.
+- **De Gaulle et l'indépendance de la France** (une seule vidéo) : la guerre froide et la construction européenne vues par De Gaulle. Souveraineté, course à l'atome, arme nucléaire française, ne pas dépendre de l'OTAN ni des Américains, Ve République qui rayonne face aux deux superpuissances. Couvre aussi le début de la société des années 1950 aux années 1980.
+  - Repères : première bombe à Reggane (13 février 1960), veto au Royaume-Uni (14 janvier 1963), traité de l'Élysée (1963), sortie du commandement intégré de l'OTAN (1966), en restant dans l'Alliance atlantique.
+  - Ouvrages : *C'était de Gaulle* (Alain Peyrefitte), Mémoires de De Gaulle.
+  - À pondérer par ses erreurs, dont les essais nucléaires : **en Algérie (17 essais), puis en Polynésie française (193 essais de 1966 à 1996), pas en Nouvelle-Calédonie**. Parler des conséquences pour les habitants. Une partie des essais a eu lieu après De Gaulle.
 
 **À savoir sur la demande de recherche :** le nom d'un héros oublié fait presque toujours moins de 750 recherches par mois. Ces vidéos seront trouvées par les recommandations YouTube plus que par la recherche : le titre et la miniature compteront plus que le mot-clé.
 
